@@ -91,7 +91,7 @@ function Test-Pack([string]$File) {
     if (-not (Test-Path -LiteralPath $File -PathType Leaf)) { return $false }
     $zip = $null; $reader = $null
     try {
-        Add-Type -AssemblyName System.IO.Compression.FileSystem
+        Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
         $zip = [System.IO.Compression.ZipFile]::OpenRead($File)
         $entry = $zip.GetEntry('manifest.json')
         if (-not $entry) { return $false }
@@ -153,7 +153,7 @@ function Get-Instances {
 # Build an importable CurseForge manifest locally, leaving the base archive intact.
 function Build-AdventurePack {
     Get-Pack
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $lock = @(Read-ModLock)
     $variant = 'Core'
     $dest = Join-Path $Cache ("Minecraft-Friends-AdventurePlus-v1.8-$variant.zip")
@@ -250,7 +250,7 @@ function Audit-Adventure {
     $folder=$null
     foreach ($sub in @('.minecraft\mods','minecraft\mods')) { $p=Join-Path $item.FullName $sub; if (Test-Path -LiteralPath $p -PathType Container) { $folder=$p; break } }
     if (-not $folder) { throw 'Pasta mods nao encontrada.' }
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $ids=@{}; $bad=@(); $jars=@(Get-ChildItem -LiteralPath $folder -File -Filter '*.jar')
     foreach ($jar in $jars) {
         $z=$null; $r=$null
@@ -285,7 +285,7 @@ function Audit-Adventure {
 # Keep the full original archive, remove only these entries from a temporary
 # import copy, then restore the original overrides after the new instance exists.
 function New-ImportArchive([string]$FullPack) {
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $safe = Join-Path $Cache ([IO.Path]::GetFileNameWithoutExtension($FullPack) + '-Import.zip')
     $tmp = "$safe.part"
     $z=$null; $r=$null
@@ -310,7 +310,7 @@ function New-ImportArchive([string]$FullPack) {
     } finally { if($r){$r.Dispose()}; if($z){$z.Dispose()}; if(Test-Path -LiteralPath $tmp){Remove-Item -LiteralPath $tmp -Force} }
 }
 function Restore-ShaderOverrides([string]$FullPack,[string]$Game) {
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $z=[IO.Compression.ZipFile]::OpenRead($FullPack); $r=$null
     $restored=0
     try {
@@ -501,7 +501,7 @@ function Install-Shaders([string]$TargetGame,[switch]$All) {
             $tmp = Join-Path $folder ('.download-' + [guid]::NewGuid().ToString('N') + '.part')
             Invoke-WebRequest -UseBasicParsing -Uri $uri.AbsoluteUri -OutFile $tmp -TimeoutSec 180
             if ((Get-FileHash -LiteralPath $tmp -Algorithm SHA512).Hash -ne $f.hashes.sha512) { throw 'SHA512 divergente; download descartado.' }
-            Add-Type -AssemblyName System.IO.Compression.FileSystem
+            Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
             $archive = [IO.Compression.ZipFile]::OpenRead($tmp)
             try { if (-not @($archive.Entries | Where-Object { $_.FullName -like 'shaders/*' }).Count) { throw 'ZIP nao contem pasta shaders.' } } finally { $archive.Dispose() }
             Move-Item -LiteralPath $tmp -Destination $dest -Force
@@ -538,7 +538,7 @@ if ($SelfTest) {
     $fake += [pscustomobject]@{Name='create-duplicate.jar';Ids=@('create')}
     if (@(Get-ModMatches $create $fake).Count -ne 2) { throw 'Falha: deteccao de duplicidade.' }
     # Regression: Forge permits inline comments after TOML table headers.
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $testJar=Join-Path ([IO.Path]::GetTempPath()) ('mcf-toml-'+[guid]::NewGuid().ToString('N')+'.jar')
     try {
         $testZip=[IO.Compression.ZipFile]::Open($testJar,[IO.Compression.ZipArchiveMode]::Create)

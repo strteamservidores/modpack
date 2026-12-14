@@ -1,6 +1,6 @@
 ﻿# Helpers for updating an already working Forge instance. Windows PowerShell 5.1.
 function Get-ForgeJarInfo([string]$Path) {
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
     $z=[IO.Compression.ZipFile]::OpenRead($Path); $reader=$null
     try {
         $ids=@(); $deps=@()
