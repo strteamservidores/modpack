@@ -1,0 +1,43 @@
+MINECRAFT FRIENDS ADVENTURE+ v1.8 - CORRECAO CREATE + GALOSPHERE
+Windows x64 | Freesm 3.0.0 | BMC4 v63 HF | Forge 1.20.1 | Java 17
+
+Extraia todos os arquivos. Feche Minecraft e execute Instalar.bat, opcao 1.
+A opcao 1 funciona para nova instalacao e para atualizar uma instancia existente.
+Use uma conta licenciada. O assistente inicial do launcher e downloads bloqueados
+pelos autores podem exigir interacao. Nao e uma instalacao silenciosa.
+
+ALTERACOES
+- e4all nao e mais baixado nem instalado. Se estiver ativo, sera movido para
+  backup na etapa de extras quando todos os extras estiverem prontos.
+- Luna e demais mods originais sao preservados.
+- Create Repair 1.1.0 Forge, versao Modrinth hpjarT3P, SHA512 da API oficial.
+  Corrige o crash galosphere:silver_ingot em Create 6.0.8, conforme changelog.
+  https://modrinth.com/mod/create-repair/version/hpjarT3P
+  https://github.com/Creators-of-Create/Create/issues/10156
+- Recuperacao dos 8 arquivos originais relatados ausentes, usando SHA1 informado.
+  Se download publico falhar, baixe da pagina oficial e salve em Downloads do
+  Windows ou %LOCALAPPDATA%\MinecraftFriends\Downloads\BMC4-repair.
+  Rode opcao 1 ou 15 novamente. Nao sobrescreve arquivos divergentes.
+- Atalho Minecraft Friends na area de trabalho, usando o perfil correto.
+- Mantem os 11 mods/bibliotecas anteriores e os tres shaders.
+
+OPCOES: 1 instala/atualiza tudo; 12 confere extras e base; 13 audita;
+14 abre Freesm; 15 recupera os oito arquivos; 7 joga; 8 copia os mundos.
+A opcao 5 importa uma nova instancia; finalize com opcao 1.
+O backup dos mundos e mods substituidos fica em MinecraftFriends\Backups.
+A recuperacao de base apenas acrescenta arquivos ausentes; nao altera mundos.
+A opcao 1 tenta as etapas separadamente e informa pendencias ao final.
+O cache de extras anterior e reaproveitado. Shaders sao selecionados no jogo.
+
+TESTE: execute Testar-Instalador.bat. Apos opcao 1, execute opcao 13 e confira
+os relatorios CSV. Inicie sem shaders, crie um mundo novo, teste a jogabilidade.
+Nao abra mundos antigos com mods alterados antes do teste. Compare inventarios
+SHA256 com amigos; nenhum mod deve ser atualizado individualmente.
+
+LIMITACOES: verificacao estatica de codigo e integridade do ZIP, nao teste real
+Windows/Minecraft. O Create Repair tem correcao documentada, mas seu efeito
+neste pack e suas dependencias em execucao ainda precisam ser confirmados.
+A recuperacao cobre os oito arquivos informados, nao todo o manifesto BMC4.
+O auditor nao resolve todos os intervalos de versoes, JarJar ou conflitos mixin.
+Os arquivos podem estar indisponiveis/restritos; o script nao contorna restricoes.
+Nenhum JAR e distribuido neste ZIP. Nao ha garantia de multiplayer pelo Luna.

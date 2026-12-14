@@ -1,0 +1,5 @@
+dist/
+*.jar
+*.log
+.env
+*.part

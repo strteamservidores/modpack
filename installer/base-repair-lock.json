@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "aether_delight_1.0.0_forge_1.20.1.jar",
+    "fileID": 5029396,
+    "sha1": "06fa2c938df90e4a8220b8bb4168a637b5c15989",
+    "folder": "mods",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether-delight/download/5029396"
+  },
+  {
+    "filename": "Structory_1.20.x_v1.3.5.jar",
+    "fileID": 5351581,
+    "sha1": "88c1d90ac79c98a50e3e4bd3a93c70431c716dd5",
+    "folder": "mods",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/structory/download/5351581"
+  },
+  {
+    "filename": "Stay Clear V1.1 [1.20.1].zip",
+    "fileID": 6612027,
+    "sha1": "80a729de0e696f40a438bf5d829ce17263bce07e",
+    "folder": "resourcepacks",
+    "url": "https://www.curseforge.com/minecraft/texture-packs/stay-clear/download/6612027"
+  },
+  {
+    "filename": "Mandala's GUI - Dark Mode Compat 0.3.2.zip",
+    "fileID": 7063749,
+    "sha1": "2a08521c6db8d119ea74d04704a878bdcfd41cc2",
+    "folder": "resourcepacks",
+    "url": "https://www.curseforge.com/minecraft/texture-packs/unofficial-mandalas-gui-dark-mode-mod/download/7063749"
+  },
+  {
+    "filename": "diagonalwallfix-1.0.0-forge-1.20.1.jar",
+    "fileID": 7107048,
+    "sha1": "4e2b3d921ec83b500a4dc4620aecb72b9e4c467d",
+    "folder": "mods",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fixed-walls/download/7107048"
+  },
+  {
+    "filename": "climate_rivers_language_fix_v1.0 [1.20.1].zip",
+    "fileID": 7127919,
+    "sha1": "4bc2644479077197b986debd2a458532d0235e92",
+    "folder": "resourcepacks",
+    "url": "https://www.curseforge.com/minecraft/texture-packs/cr-lang-fix/download/7127919"
+  },
+  {
+    "filename": "bmcpalegardenpatcher-0.2.0.jar",
+    "fileID": 7219699,
+    "sha1": "d6ead8349cb6efd335b1a70284f57c66bf3d8142",
+    "folder": "mods",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bmc-patcher/download/7219699"
+  },
+  {
+    "filename": "aether-ruined-portal-3.0.jar",
+    "fileID": 7607802,
+    "sha1": "b05a5767f3d25383308e4c4d259fca4abc5f9186",
+    "folder": "mods",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether-ruined-portal/download/7607802"
+  }
+]
