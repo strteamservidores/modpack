@@ -524,6 +524,10 @@ function Install-Shaders([string]$TargetGame,[switch]$All) {
 . (Join-Path $PSScriptRoot 'Repair-BaseFiles.ps1')
 
 if ($SelfTest) {
+    $stabilityScript=Join-Path $PSScriptRoot 'stability\Sync-Stability.ps1'
+    if(!(Test-Path -LiteralPath $stabilityScript -PathType Leaf)){throw 'Payload Stability ausente; publicacao bloqueada.'}
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $stabilityScript -SelfTest
+    if($LASTEXITCODE -ne 0){throw 'Autoteste Stability falhou.'}
     Test-BaseRepairPaths
     $baseRows=@(Read-BaseRepairLock)
     if($baseRows.Count -ne 8){throw 'Falha: lock de recuperacao BMC4.'}
@@ -609,6 +613,7 @@ do {
     Write-Host '[13] Auditar mods e exportar inventario SHA256'
     Write-Host '[14] Abrir Freesm Launcher (perfil Minecraft Friends)'
     Write-Host '[15] Conferir/recuperar 8 arquivos originais do BMC4'
+    Write-Host '[16] Aplicar/conferir Stability cumulativo (R0 a Residual)'
     Write-Host '[0] Sair'
     $option = Read-Host 'Escolha uma opcao'
     try {
@@ -628,6 +633,14 @@ do {
             '13' { Audit-Complete }
             '14' { Open-Freesm }
             '15' { $target=Get-TargetInstance; Repair-BaseFiles (Get-AdventureGame $target) }
+            '16' {
+                $target=Get-TargetInstance
+                $game=Get-AdventureGame $target
+                if(Confirm 'Aplicar fixes somente na instancia selecionada, com jogo fechado e backup do mundo?'){
+                    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'stability\Sync-Stability.ps1') -Game $game
+                    if($LASTEXITCODE -ne 0){throw 'Stability incompleto.'}
+                }
+            }
             '0' { }
             default { Write-Warning 'Opcao invalida.' }
         }
