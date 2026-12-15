@@ -22,7 +22,7 @@ function Read-ModLock {
     # Assign the parsed value first, then enumerate each record explicitly.
     $parsed = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'mods-lock.json') -Raw | ConvertFrom-Json
     $records = @($parsed)
-    if ($records.Count -ne 12) { throw "Lista de mods invalida: esperados 12 registros, encontrados $($records.Count)." }
+    if ($records.Count -ne 13) { throw "Lista de mods invalida: esperados 13 registros, encontrados $($records.Count)." }
     $seen = @{}
     foreach ($record in $records) {
         if ($record -is [array] -or $record.slug -isnot [string] -or $record.name -isnot [string] -or $record.filename -isnot [string] -or $record.projectID -is [array] -or $record.fileID -is [array] -or [long]$record.projectID -le 0 -or [long]$record.fileID -le 0) { throw 'Registro de mod invalido; nenhum download sera iniciado.' }
@@ -181,8 +181,8 @@ function Build-AdventurePack {
             $files.Add($item)
         }
         foreach ($mod in $lock) {
-            # Create Repair is fetched from the author's Modrinth version after import.
-            if ($mod.slug -eq 'create-repair') { continue }
+            # Create Repair and World Host are fetched from their pinned Modrinth versions after import.
+            if ($mod.slug -in @('create-repair','world-host')) { continue }
             $key = [string]$mod.projectID
             $status = 'ADICIONADO'
             if ($seen.ContainsKey($key)) {
@@ -528,7 +528,18 @@ if ($SelfTest) {
     $baseRows=@(Read-BaseRepairLock)
     if($baseRows.Count -ne 8){throw 'Falha: lock de recuperacao BMC4.'}
     $items = @(Read-ModLock)
-    if ($items.Count -ne 12) { throw 'Falha: quantidade de registros.' }
+    if ($items.Count -ne 13) { throw 'Falha: quantidade de registros.' }
+    $worldHost = @($items | Where-Object slug -eq 'world-host')
+    if($worldHost.Count -ne 1 -or $worldHost[0].filename -ne 'world-host-0.5.2+1.20.1-forge.jar'){throw 'Falha: lock World Host.'}
+    $luna = [pscustomobject]@{Name='luna_minecraft-forge-5.3.1.jar';Ids=@('luna')}
+    $netherite = [pscustomobject]@{Name='netherite_tweaks_luna-1.2.3-forge-1.20.1.jar';Ids=@('netherite_tweaks_luna')}
+    $wh = [pscustomobject]@{Name='world-host-0.5.2+1.20.1-forge.jar';Ids=@('world_host')}
+    if(-not (Test-RetiredMultiplayer $luna) -or (Test-RetiredMultiplayer $netherite) -or (Test-RetiredMultiplayer $wh)){throw 'Falha: selecao de mods multiplayer.'}
+    foreach($name in @('Essential-forge.jar','e4all-forge-2.2.0.jar','e4mc-forge.jar')){
+        if(-not (Test-RetiredMultiplayer ([pscustomobject]@{Name=$name;Ids=@()}))){throw 'Falha: selecao de multiplayer anterior.'}
+    }
+    if(@(Get-ModMatches $worldHost[0] @($luna,$netherite,$wh)).Count -ne 1){throw 'Falha: identificacao World Host.'}
+    Say 'AUTOTESTE MULTIPLAYER OK: World Host, Luna e preservacao Netherite Tweaks.'
     $create = @($items | Where-Object slug -eq 'create')[0]
     $fake = @(
         [pscustomobject]@{Name='create-1.20.1-6.0.8.jar';Ids=@('create')},
@@ -570,7 +581,7 @@ mandatory=false
         Say 'AUTOTESTE TOML OK: ID Forge e dependencias com comentarios inline.'
     } finally {if(Test-Path -LiteralPath $testJar){Remove-Item -LiteralPath $testJar -Force}}
     foreach($item in $items){Write-Host "$($item.name) | $($item.fileID)"}
-    Say 'AUTOTESTE OK: 12 registros individuais; correspondencia exata e duplicidade conferidas.'
+    Say 'AUTOTESTE OK: 13 registros individuais; correspondencia exata e duplicidade conferidas.'
     exit 0
 }
 
@@ -579,11 +590,11 @@ do {
     Write-Host '=============================================' -ForegroundColor DarkGreen
     if ($env:MF_ONLINE_VERSION) {
         Write-Host ('   MINECRAFT FRIENDS | ONLINE ' + $env:MF_ONLINE_VERSION) -ForegroundColor Green
-        Write-Host '   Base de instalacao: v1.8 | Use opcao 1 para sincronizar.'
+        Write-Host '   Base BMC4 v63 HF | World Host em homologacao | Use opcao 1.'
     } else { Write-Host '   MINECRAFT FRIENDS | ADVENTURE+ v1.8' -ForegroundColor Green }
     Write-Host '   Freesm 3.0.0 / Minecraft 1.20.1 / BMC4 v63 HF' -ForegroundColor Green
     Write-Host '=============================================' -ForegroundColor DarkGreen
-    Write-Host '[1] INSTALAR TUDO / ATUALIZAR (Better MC + extras + Create Repair + 3 shaders)'
+    Write-Host '[1] INSTALAR TUDO / ATUALIZAR (Better MC + extras + World Host + 3 shaders)'
     Write-Host '[2] Instalar Freesm Launcher 3.0.0 (portatil)'
     Write-Host '[3] Configurar Java 17 / instalar Temurin'
     Write-Host '[4] Importar Adventure+ Core (com validacao)'
@@ -594,7 +605,7 @@ do {
     Write-Host '[9] Conferir atualizacoes do modpack'
     Write-Host '[10] Instalar shaders (baixo / medio / alto / todos)'
     Write-Host '[11] Abrir pasta de dados'
-    Write-Host '[12] Instalar/conferir mods extras + Create Repair na instancia existente'
+    Write-Host '[12] Instalar/conferir mods extras + World Host na instancia existente'
     Write-Host '[13] Auditar mods e exportar inventario SHA256'
     Write-Host '[14] Abrir Freesm Launcher (perfil Minecraft Friends)'
     Write-Host '[15] Conferir/recuperar 8 arquivos originais do BMC4'
