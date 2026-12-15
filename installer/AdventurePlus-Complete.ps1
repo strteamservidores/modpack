@@ -211,6 +211,10 @@ function Install-Complete([switch]$ExtrasOnly){
     try{Complete-Extras $game}catch{$extraError=$_.Exception.Message;Write-Warning $extraError}
     if(-not $ExtrasOnly){try{Install-Shaders -TargetGame $game -All}catch{$shaderError=$_.Exception.Message;Write-Warning $shaderError}}
     if($baseError -or $extraError -or $shaderError){throw "INSTALACAO INCOMPLETA. Base: $baseError | Mods: $extraError | Shaders: $shaderError. Corrija as pendencias e rode novamente."}
+    $stabilityScript=Join-Path $PSScriptRoot 'stability\Sync-Stability.ps1'
+    if(!(Test-Path -LiteralPath $stabilityScript -PathType Leaf)){throw 'Payload Stability ausente; release incompleta.'}
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $stabilityScript -Game $game
+    if($LASTEXITCODE -ne 0){throw 'Stability incompleto; consulte o erro acima. Nao abra o mundo antes de resolver.'}
     Say 'Arquivos solicitados conferidos. Teste Forge primeiro sem shaders; depois escolha o shader no jogo.'
     Write-Host 'Create Repair e World Host incluidos; multiplayer anterior movido para backup. Teste novo mundo sem shaders. Multiplayer ainda em homologacao.'
 }
@@ -394,8 +398,12 @@ function Install-Complete([switch]$ExtrasOnly){
     try{Complete-Extras $game}catch{$extraError=$_.Exception.Message;Write-Warning $extraError}
     if(-not $ExtrasOnly){try{Install-Shaders -TargetGame $game -All}catch{$shaderError=$_.Exception.Message;Write-Warning $shaderError}}
     if($baseError -or $extraError -or $shaderError){throw "INSTALACAO INCOMPLETA. Base: $baseError | Mods: $extraError | Shaders: $shaderError. Corrija as pendencias e rode novamente."}
+    $stabilityScript=Join-Path $PSScriptRoot 'stability\Sync-Stability.ps1'
+    if(!(Test-Path -LiteralPath $stabilityScript -PathType Leaf)){throw 'Payload Stability ausente; release incompleta.'}
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $stabilityScript -Game $game
+    if($LASTEXITCODE -ne 0){throw 'Stability incompleto; consulte o erro acima. Nao abra o mundo antes de resolver.'}
     Say 'Arquivos solicitados conferidos. Teste Forge primeiro sem shaders; depois escolha o shader no jogo.'
-    Write-Host 'Create Repair incluido; Luna preservado; e4all ativo removido. Teste novo mundo sem shaders.'
+    Write-Host 'Create Repair e Stability incluidos; World Host em homologacao. Teste novo mundo sem shaders.'
 }
 
 function Audit-Complete {
