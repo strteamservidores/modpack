@@ -43,7 +43,7 @@ function Get-ModMatches($Mod,$Inventory){
         'playeranimator' {'playeranimator'}; 'bendy-lib' {'bendylib';'bendy_lib'}
         'irons-lib' {'irons_lib'}; 'simple-voice-chat' {'voicechat'}; 'playerrevive' {'playerrevive'}
         'lootr' {'lootr'}; 'create' {'create'}; 'irons-spells-n-spellbooks' {'irons_spellbooks'}
-        'arachnid' {'arachnid';'arachnidmod'}; 'create-repair' {'create_repair'}; 'world-host' {'world_host'}
+        'arachnid' {'arachnid';'arachnidmod'}; 'create-repair' {'create_repair'}; 'world-host' {'world_host'}; 'chunky' {'chunky'}; 'dynamic-fps' {'dynamic_fps'}
     })
     $idMatches=@(foreach($j in $Inventory){
         if(@($j.Ids | Where-Object {$known -contains $_}).Count -gt 0){$j}
@@ -54,6 +54,24 @@ function Get-ModMatches($Mod,$Inventory){
     foreach($j in $Inventory){if($j.Name -eq $Mod.filename -and $j.Ids.Count -gt 0){$j}}
 }
 function Get-PinnedExtra($Mod,[string]$Folder){
+    if($Mod.slug -in @('chunky','dynamic-fps')){
+        $v=Invoke-RestMethod -Uri ('https://api.modrinth.com/v2/version/'+$Mod.modrinthVersion) -UserAgent 'MinecraftFriends-Setup/2.2.1 (personal installer)' -TimeoutSec 60
+        if($v.id -ne $Mod.modrinthVersion -or $v.project_id -ne $Mod.modrinthProject -or $v.game_versions -notcontains '1.20.1' -or $v.loaders -notcontains 'forge'){throw 'Metadados inesperados de Performance Lite.'}
+        $files=@($v.files | Where-Object {$_.primary -and $_.filename -eq $Mod.filename})
+        if($files.Count -ne 1 -or $files[0].hashes.sha512 -notmatch '^[a-fA-F0-9]{128}$' -or $files[0].hashes.sha1 -ne $Mod.sha1){throw 'Arquivo Performance Lite diferente do testado.'}
+        $f=$files[0]
+        if(([uri]$f.url).Scheme -ne 'https' -or ([uri]$f.url).Host -ne 'cdn.modrinth.com'){throw 'Origem inesperada do mod.'}
+        $dest=Join-Path $Folder $Mod.filename
+        if((Test-Path -LiteralPath $dest) -and (Get-FileHash -LiteralPath $dest -Algorithm SHA512).Hash -eq $f.hashes.sha512 -and (Get-ForgeJarInfo $dest).Ids -contains $Mod.forgeId){return $dest}
+        $tmp=Join-Path $Folder ('performance-'+[guid]::NewGuid().ToString('N')+'.part')
+        try {
+            Invoke-WebRequest -UseBasicParsing -Uri $f.url -OutFile $tmp -TimeoutSec 240
+            if((Get-FileHash -LiteralPath $tmp -Algorithm SHA512).Hash -ne $f.hashes.sha512 -or (Get-FileHash -LiteralPath $tmp -Algorithm SHA1).Hash -ne $Mod.sha1){throw 'Hash Performance Lite divergente.'}
+            if((Get-ForgeJarInfo $tmp).Ids -notcontains $Mod.forgeId){throw 'ID Forge inesperado no mod.'}
+            [IO.File]::Copy($tmp,$dest,$true)
+            return $dest
+        } finally {if(Test-Path -LiteralPath $tmp){Remove-Item -LiteralPath $tmp -Force}}
+    }
     if($Mod.slug -eq 'world-host'){
         $v=Invoke-RestMethod -Uri 'https://api.modrinth.com/v2/version/kQaptuIo' -UserAgent 'MinecraftFriends-Setup/2.1.0 (personal installer)' -TimeoutSec 60
         if($v.id -ne 'kQaptuIo' -or $v.project_id -ne '2AIZDfYo' -or $v.game_versions -notcontains '1.20.1' -or $v.loaders -notcontains 'forge'){throw 'Metadados inesperados do World Host.'}
@@ -114,9 +132,9 @@ function Get-PinnedExtra($Mod,[string]$Folder){
 }
 function Write-CompleteReport([string]$Game,$Inventory,$Report){
     $stamp=Get-Date -Format 'yyyyMMdd-HHmmss-fff'
-    $reportFile=Join-Path $Cache "AdventurePlus-v2.1.0-status-$stamp.csv"
+    $reportFile=Join-Path $Cache "AdventurePlus-v2.2.1-status-$stamp.csv"
     $Report | Export-Csv -LiteralPath $reportFile -NoTypeInformation -Encoding UTF8
-    $inventoryFile=Join-Path $Cache "AdventurePlus-v2.1.0-inventario-$stamp.csv"
+    $inventoryFile=Join-Path $Cache "AdventurePlus-v2.2.1-inventario-$stamp.csv"
     $Inventory | ForEach-Object {[pscustomobject]@{File=$_.Name;Ids=($_.Ids -join ';');SHA256=(Get-FileHash -LiteralPath $_.Path -Algorithm SHA256).Hash}} | Export-Csv -LiteralPath $inventoryFile -NoTypeInformation -Encoding UTF8
     Say "Relatorio: $reportFile"
     Say "Inventario: $inventoryFile"
@@ -140,7 +158,7 @@ function Complete-Extras([string]$Game){
     $inventory=@($original | Where-Object {$replace.Path -notcontains $_.Path})
     Assert-NoDuplicateIds $inventory
     $stage=@();$report=@();$failed=@()
-    Say "Lista validada: $($lock.Count) itens individuais (11 mods/bibliotecas + Create Repair + World Host)."
+    Say "Lista validada: $($lock.Count) itens individuais (11 mods/bibliotecas + Create Repair + World Host + Chunky + Dynamic FPS)."
     $step=0
     foreach($m in $lock){
         $step++
@@ -149,7 +167,9 @@ function Complete-Extras([string]$Game){
             $found=@(Get-ModMatches $m $inventory)
             if($found.Count -gt 1){throw ('Mais de um arquivo corresponde ao mod '+$m.name+': '+($found.Name -join ', '))}
             if($found.Count -eq 1){
-                $j=$found[0];if($m.slug -eq 'world-host'){
+                $j=$found[0];if($m.slug -in @('chunky','dynamic-fps')){
+                    if($j.Name -ne $m.filename -or (Get-FileHash -LiteralPath $j.Path -Algorithm SHA1).Hash -ne $m.sha1){throw 'Performance Lite de outra versao ou hash; revise antes de substituir.'}
+                };if($m.slug -eq 'world-host'){
                     if($j.Name -ne $m.filename){throw 'World Host de outra versao instalado; revise antes de substituir.'}
                     $verified=Get-PinnedExtra $m $store
                     if((Get-FileHash -LiteralPath $j.Path -Algorithm SHA512).Hash -ne (Get-FileHash -LiteralPath $verified -Algorithm SHA512).Hash){throw 'World Host existente difere da versao oficial; revise antes de substituir.'}
@@ -190,7 +210,7 @@ function Complete-Extras([string]$Game){
     # Report declared dependencies not visible at top level; Forge may supply bundled JarJar libraries.
     $allIds=@('minecraft','forge')+@($inventory | ForEach-Object {$_.Ids})
     foreach($j in $stage){foreach($dep in $j.Required){if($allIds -notcontains $dep){Write-Warning "Dependencia declarada nao visivel no nivel principal: $($j.Name) => $dep. Pode estar embutida (JarJar); valide no Forge."}}}
-    $backup=Join-Path (Join-Path $Root 'Backups') ('AdventurePlus-v2.1.0-'+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
+    $backup=Join-Path (Join-Path $Root 'Backups') ('AdventurePlus-v2.2.1-'+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
     New-Item -ItemType Directory -Path $backup -Force | Out-Null
     $saves=Join-Path $Game 'saves'
     if(Test-Path -LiteralPath $saves){Copy-Item -LiteralPath $saves -Destination (Join-Path $backup 'saves') -Recurse}
@@ -233,7 +253,7 @@ function Install-Complete([switch]$ExtrasOnly){
     & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $stabilityScript -Game $game
     if($LASTEXITCODE -ne 0){throw 'Stability incompleto; consulte o erro acima. Nao abra o mundo antes de resolver.'}
     Say 'Arquivos solicitados conferidos. Teste Forge primeiro sem shaders; depois escolha o shader no jogo.'
-    Write-Host 'Create Repair e World Host incluidos; multiplayer anterior movido para backup. Teste novo mundo sem shaders. Multiplayer ainda em homologacao.'
+    Write-Host 'Create Repair, World Host, Chunky e Dynamic FPS incluidos; multiplayer anterior movido para backup. Chunky: pre-geracao manual apenas. Teste novo mundo sem shaders. Multiplayer ainda em homologacao.'
 }
 
 function Audit-Complete {
@@ -244,7 +264,7 @@ function Audit-Complete {
     foreach($m in $lock){
         $found=@(Get-ModMatches $m $inventory)
         $status=if($found.Count -eq 1){'PRESENTE'}elseif($found.Count -gt 1){'POSSIVEL DUPLICIDADE'}else{'NAO LOCALIZADO'}
-        if($found.Count -eq 1 -and $m.slug -eq 'world-host' -and $found[0].Name -ne $m.filename){$status='VERSAO DIVERGENTE';$missing++} elseif($found.Count -ne 1){$missing++}
+        if($found.Count -eq 1 -and $m.slug -in @('chunky','dynamic-fps') -and ($found[0].Name -ne $m.filename -or (Get-FileHash -LiteralPath $found[0].Path -Algorithm SHA1).Hash -ne $m.sha1)){$status='VERSAO OU HASH DIVERGENTE';$missing++} elseif($found.Count -eq 1 -and $m.slug -eq 'world-host' -and $found[0].Name -ne $m.filename){$status='VERSAO DIVERGENTE';$missing++} elseif($found.Count -ne 1){$missing++}
         $report+=[pscustomobject]@{Mod=$m.name;Status=$status;Arquivo=($found.Name -join ';');Ids=(($found | ForEach-Object {$_.Ids}) -join ';');Detalhe='Auditoria local'}
         Write-Host "$($m.name): $status ($($found.Name -join ', '))"
     }
