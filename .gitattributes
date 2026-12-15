@@ -1,0 +1,3 @@
+# Stability payload hashes cover the exact committed bytes.
+# Prevent Windows core.autocrlf from changing scripts or manifests on checkout.
+/installer/stability/** -text
