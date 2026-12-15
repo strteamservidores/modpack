@@ -1,3 +1,11 @@
+## v2.2.1 - Performance Lite
+
+- Chunky 1.3.146 e Dynamic FPS 3.9.5 (Forge 1.20.1), fixados por versao, ID e hash do arquivo testado.
+- Opcoes 1 e 12 conferem e instalam os dois mods; opcao 13 audita.
+- Pre-geracao Chunky somente manual; sem alterar RAM, shaders, mundos ou configuracoes graficas.
+- Stability R0-Residual preservada. Multiplayer remoto ainda em homologacao.
+- Teste local: Chunky processou 4.225 chunks em 1m50s; Dynamic FPS ativo; salvamento normal. Autoteste Windows da nova integracao pendente.
+
 ## v2.2.0 - Stability Update
 
 - R0: Just Enough Breeding 1.4.1, JEI preservado.
