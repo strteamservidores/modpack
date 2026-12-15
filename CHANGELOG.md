@@ -1,3 +1,12 @@
+# Adventure+ 2.1.0 — World Host (em homologação)
+
+- World Host 0.5.2 para Forge 1.20.1, fixado no Modrinth, com verificação SHA512 e ID Forge.
+- Substitui Luna Minecraft, Essential, e4mc e e4all ativos por World Host; arquivos anteriores são movidos para backup, sem excluir os mundos.
+- Preserva Netherite Tweaks Luna, Create Repair, Simple Voice Chat, shaders e regras do Crash Assistant.
+- A opção 1 sincroniza a instância escolhida; a opção 12 também aplica a seleção de mods.
+- Inclui autoteste de seleção de mods e mantém a correção dos resourcepacks da v2.0.1.
+- Inicialização manual do World Host confirmada na instância Import2. Conexão entre jogadores, voz e mundos existentes ainda precisam ser homologados. Nenhuma mudança de autenticação.
+
 # Adventure+ 2.0.1 — Resourcepack Fix
 
 - Corrige nomes com colchetes na recuperacao dos pacotes Stay Clear e Climate Rivers Language Fix.
