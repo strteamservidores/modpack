@@ -1,0 +1,81 @@
+{
+  "pack": "zzzz_AdventurePlus_Stability_Residual.zip",
+  "count": 7,
+  "sha256": "E4D47197EC13183F45C2470C0AB3A7F88C67AC56FB89F1DEFCF9F1511D7661A7",
+  "entries": [
+    {
+      "archive": "mods\\aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "entry": "data/aether_redux/tags/items/swet_jelly.json",
+      "sha256": "F51F9AA4CA093F61A858D8F7C49A7518353EFFC67554329B4D9E028C10754C40"
+    },
+    {
+      "archive": "mods\\AetherVillages-1.20.1-1.0.7-forge.jar",
+      "entry": "data/aether_villages/tags/worldgen/biome/collections/ancient_aether_biomes.json",
+      "sha256": "21C2C91590CC2A4FCC4BEEAB8B4D7E5FEC92AF3D99263F42545B0A4815B0B897"
+    },
+    {
+      "archive": "mods\\oceansdelight-1.0.2-1.20.jar",
+      "entry": "data/diet/tags/items/sugars.json",
+      "sha256": "E8B4FE420577135ED581B4FB2241BFE778EB0E81DEEDEC65E67A2B05B37B4656"
+    },
+    {
+      "archive": "mods\\twilightdelight-2.2.8.jar",
+      "entry": "data/diet/tags/items/sugars.json",
+      "sha256": "D1466FAADCF655D18CB9DB513B6D4F5010ABBC49486E517F3085391C2E65338B"
+    },
+    {
+      "archive": "mods\\Delightful-1.20.1-3.8.1.jar",
+      "entry": "data/farmersdelight/tags/items/snacks.json",
+      "sha256": "C7D0C9FE42B8AB8250CAEA96F5057D227FF185B26A7BA92147D5A5AED02A9850"
+    },
+    {
+      "archive": "mods\\FarmersDelight-1.20.1-1.3.4.jar",
+      "entry": "data/farmersdelight/tags/items/snacks.json",
+      "sha256": "A89DB6FEFCC451B2509298F19884458844F2E96AAEC15843BCFB1EFAB0906A3E"
+    },
+    {
+      "archive": "mods\\twilightdelight-2.2.8.jar",
+      "entry": "data/farmersdelight/tags/items/snacks.json",
+      "sha256": "65423229472A86DA3124E9734CAF1482EC9F5A123B9F58A1DCEED5ACE5190F69"
+    },
+    {
+      "archive": "mods\\Delightful-1.20.1-3.8.1.jar",
+      "entry": "data/farmersdelight/tags/items/sweets.json",
+      "sha256": "63C5621A467C80F501708D116D60E4ACD7E99FF99F070F3068FF88ACB844F9B6"
+    },
+    {
+      "archive": "mods\\FarmersDelight-1.20.1-1.3.4.jar",
+      "entry": "data/farmersdelight/tags/items/sweets.json",
+      "sha256": "1E4111C610FF1707CF61A2B2F03CE03362B1FB281B9EC0AF9F4E42F353BA1096"
+    },
+    {
+      "archive": "mods\\twilightdelight-2.2.8.jar",
+      "entry": "data/farmersdelight/tags/items/sweets.json",
+      "sha256": "1613402726151B5886827C4C8F0A88F9821367379B1D0E028138BAC9446E6968"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/tags/items/experimental_blocks.json",
+      "sha256": "AEA77D7EACCDA4D810E81B9D482D1111B41F027027B39144AC7096A9DA43019B"
+    },
+    {
+      "archive": "mods\\bygonenether-1.3.2-1.20.x.jar",
+      "entry": "data/quark/tags/blocks/wraith_spawnable.json",
+      "sha256": "AAFEE594974E12B8B1E4971CA4A8497142285B40444C6B9A311774BE2A609449"
+    },
+    {
+      "archive": "mods\\Quark-4.0-462.jar",
+      "entry": "data/quark/tags/blocks/wraith_spawnable.json",
+      "sha256": "452DAC1CAC6F4121484C9D8D120DC0E15CE43CC6750E705EA3C9D728D65CC3E8"
+    }
+  ],
+  "targets": [
+    "data/aether_redux/tags/items/swet_jelly.json",
+    "data/aether_villages/tags/worldgen/biome/collections/ancient_aether_biomes.json",
+    "data/diet/tags/items/sugars.json",
+    "data/farmersdelight/tags/items/snacks.json",
+    "data/farmersdelight/tags/items/sweets.json",
+    "data/galosphere/tags/items/experimental_blocks.json",
+    "data/quark/tags/blocks/wraith_spawnable.json"
+  ]
+}

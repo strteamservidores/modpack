@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "R1-R2/Apply.ps1",
+      "sha256": "A0F73535E49F79B13AA50DBCE8A9CE157D787763364054F7F31588D8C416ECF4"
+    },
+    {
+      "path": "R1-R2/manifest.json",
+      "sha256": "55AC62B60A3854BE822D96C7ECE7CF16EA413983A5E34483055A7DCEA379CCF4"
+    },
+    {
+      "path": "R1-R2/patches/Farmer's Delight Cutting Compat 1.0.zip",
+      "sha256": "371D28EDCA0A85E1BE155B67B66211DB25BB6C9CF2595BBAF761EA6290D2125A"
+    },
+    {
+      "path": "R1-R2/patches/Quark_Corundumless_Corundum.zip",
+      "sha256": "1C00826F7A8528A8E62A33E2A5C900B18864B71CA1EC41F7149A1A66E38E0C62"
+    },
+    {
+      "path": "R1-R2/patches/Scaring_The_Scarecrows_1.20.1.zip",
+      "sha256": "C6C95C909165F5E92E1066364E1D00DFBD1378C36E9B1E03ED682E59C4C984E9"
+    },
+    {
+      "path": "R1-R2/patches/Supplementaries Compat 1.0.zip",
+      "sha256": "DD143D13E92B7AE7ECFFFE7ACDB38E0AEFB50BA3ED7D596A80C07A27BA469C3D"
+    },
+    {
+      "path": "R1-R2/patches/VB-MobVariantCompat1.4.1.zip",
+      "sha256": "BFC70BA64E5F037B539B027DE2EF5776B272F9DF01DCC0AF7C42B848CF0182FB"
+    },
+    {
+      "path": "R3/Apply.ps1",
+      "sha256": "3385754440654310AC93BA922F9EFFF9F2E1794F8211218D5EEA6BDE649FE945"
+    },
+    {
+      "path": "R3/manifest.json",
+      "sha256": "9D34FF2BE3563ECF73AF070DE7EDF2DFA65835D47E977C6B681EC8706BA5B59D"
+    },
+    {
+      "path": "R3/zz_AdventurePlus_Stability_Recipes_R3.zip",
+      "sha256": "8D4BC5506B7C0BB17A1FAAB3027C739DEE67A03D2C1AC6120C5FB7E39D1E95CF"
+    },
+    {
+      "path": "R4/Apply.ps1",
+      "sha256": "7CAEE572D41AB48AC6A25D8A508987D15285A9D885489202F8A1D7EBA8CF0B7C"
+    },
+    {
+      "path": "R4/manifest.json",
+      "sha256": "32F616EA6A9BAE71EEA650C082150AAD07CD22EBCF4AF903A143B446A58745AF"
+    },
+    {
+      "path": "R4/zzz_AdventurePlus_Stability_R4.zip",
+      "sha256": "226FD6C59A4F5DB07D9FE6BAA0E1C81CC43C73B866AA58960003C36FE0A2BE9B"
+    },
+    {
+      "path": "Residual/Apply.ps1",
+      "sha256": "9AC87605CE68CFE07CBA630F7C53A15E0E38166EA0F9DCE88770F0E74D3BABC3"
+    },
+    {
+      "path": "Residual/manifest.json",
+      "sha256": "A678904B0E17169904A18E20176B17FEA9BED9FB7C6ED1AEDAB201BC24D4FD88"
+    },
+    {
+      "path": "Residual/zzzz_AdventurePlus_Stability_Residual.zip",
+      "sha256": "E4D47197EC13183F45C2470C0AB3A7F88C67AC56FB89F1DEFCF9F1511D7661A7"
+    }
+  ]
+}

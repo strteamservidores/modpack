@@ -1,3 +1,12 @@
+## v2.2.0 - Stability Update
+
+- R0: Just Enough Breeding 1.4.1, JEI preservado.
+- R1/R2: cinco datapacks corrigidos.
+- R3: 268 receitas condicionais/desativadas.
+- R4: 16 recursos; Residual: sete tags.
+- Aplicacao cumulativa na instancia selecionada, validacao de hashes e backups.
+- World Host: teste remoto pendente; otimizacoes v2.3.0 ainda experimentais.
+
 # Adventure+ 2.1.0 — World Host (em homologação)
 
 - World Host 0.5.2 para Forge 1.20.1, fixado no Modrinth, com verificação SHA512 e ID Forge.

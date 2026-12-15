@@ -1,0 +1,87 @@
+{
+  "pack": "zzz_AdventurePlus_Stability_R4.zip",
+  "count": 16,
+  "sha256": "226FD6C59A4F5DB07D9FE6BAA0E1C81CC43C73B866AA58960003C36FE0A2BE9B",
+  "entries": [
+    {
+      "archive": "mods\\aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "entry": "data/aether_redux/advancements/recipes/genesis_dark_gummy_swet.json",
+      "sha256": "63889750557D1E6193205FD70C1A0A08A830B0AF806B649CB3EE3DE0F1843067"
+    },
+    {
+      "archive": "mods\\AetherVillages-1.20.1-1.0.7-forge.jar",
+      "entry": "data/aether_villages/loot_tables/chests/olympic_citadel/olympic_citadel_supply.json",
+      "sha256": "893600111DA923DD96EED5D8E34252D84322157E9B8A2C2CD8BF64DDB6FA1211"
+    },
+    {
+      "archive": "mods\\aether_overworld_ores-1.20.1-1.0.2-neoforge.jar",
+      "entry": "data/aether_overworld_ores/loot_tables/blocks/holystone_zinc_ore.json",
+      "sha256": "0ECA74ABFDCAFF41EECBBF851179416543877E0670FF915751FA8B059B81AFA7"
+    },
+    {
+      "archive": "mods\\Delightful-1.20.1-3.8.1.jar",
+      "entry": "data/sob/advancements/get_prickly_pear.json",
+      "sha256": "5F061C385CFEA578C798628F0139E8340A02E9483B4A18AB3FA9628AEB070642"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/advancements/overweight_farming_melon_juice.json",
+      "sha256": "204BFF67708851C9673B52E1F5D3740E53CE9697FAB309CB88C000354048070E"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_silt_bricks_from_baking.json",
+      "sha256": "77DBD1ECF0BF7CACD104781F2359AFCF528EC2C5F9BD12DB34AECD9E2FAD8BA3"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/find_forgotten_ruins.json",
+      "sha256": "CD3E86EDDE4C7A06A9DC16B247CC2150721087FCE67B0F2D518E70995B393184"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/find_pink_salt_shrine.json",
+      "sha256": "74C953D1A1C0AA2024DBEA6A05F494DB7F5835CB8AB0C3488870546BFB01AA1F"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/opalising.json",
+      "sha256": "753A8081B7F6F7A3A69F684FA695166349A373994CEFBEC2CB3DF5C85BC1A22D"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/questful.json",
+      "sha256": "4AA475C79FB8A0D032D07AD5CEDA043381D2FBBC06BC7C2DA2F5ACA3C68FA6FD"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/rebrushing.json",
+      "sha256": "877FDBC3D211867337E6C4B8FF0FA7BEA4824E8C7686D66B0A0519C6774620AB"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/saltbound_kill_evoker.json",
+      "sha256": "8316215032F62FF63DAE3CC4DA43F1E42B3EBB097F4452D3826D72A6252F6429"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/adventure/summon_berserker.json",
+      "sha256": "6C6B74CEAE1112CFB9D8EF55B664D0B99ECFFD1E205F72A627A6842C09C605FF"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/husbandry/attached_sterling_horse.json",
+      "sha256": "47FD1C108353E3FCB7D70A5A841FF88C6140BFF8644E192609A9888EB3840589"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/advancements/misc/faith_armor_trim_smithing_template_smithing_trim.json",
+      "sha256": "C8563AFB131D2DF7E35AAEC109705A8F9245B1DDE1990FBC00680E1640D42AB2"
+    },
+    {
+      "archive": "mods\\modpack-update-checker-1.20.1-forge-0.15.6.jar",
+      "entry": "data/modpack-update-checker/recipes/changelog_book.json",
+      "sha256": "EBF4063F116707960BE144760E649E396DC04619C827CA833874C3BC032DBE60"
+    }
+  ]
+}

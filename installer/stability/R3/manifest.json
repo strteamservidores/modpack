@@ -1,0 +1,1387 @@
+{
+  "pack": "zz_AdventurePlus_Stability_Recipes_R3.zip",
+  "sha256": "8d4bc5506b7c0bb17a1faab3027c739dee67a03d2c1ac6120c5fb7e39d1e95cf",
+  "count": 268,
+  "entries": [
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/white_polished_prismatic_stone_stairs_from_white_prismatic_stone_stairs.json",
+      "sha256": "2c186beeb3ef524743b939668321d52021b24cdc30295d0621d0b80a3e1c552b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_oak_log.json",
+      "sha256": "3f29d5eb8114b73d797a814ec2fcb4c730ed296105400ba9ed34702e361f2951"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_gray_polished_prismatic_stone_wall_from_light_gray_prismatic_stone_wall.json",
+      "sha256": "b861c9059e2c185158b8668a94c5a5062240ff84260198a7a694a777d410328a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_tuff_from_tuff.json",
+      "sha256": "4d4b4edeb9fd06fc433444fe632b1ded985cef87a73b3bcab615e35686164961"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/blue_polished_prismatic_stone_stairs_from_blue_prismatic_stone_stairs.json",
+      "sha256": "7f6b06b330f4ec4d653742388362b2aaf721fa97768ff32b4f7eff678d5a01ec"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/magenta_polished_prismatic_stone_stairs_from_magenta_prismatic_stone_stairs.json",
+      "sha256": "bc8c15d19e9fdd53a4b6665c9d3258c685d86644799908aa8b618e28c32d05df"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_tuff_slab_from_tuff_slab.json",
+      "sha256": "53de1e3e79619f8551b72b120f5bc1b8a21bb771c52e5ef2f92ab6d586592386"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/thirst.json",
+      "sha256": "3d10b2140a41cc01db645a6ce616afc953cf340d7c3162ed97bd911a53cbcb41"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_cobblestone_bricks_from_baking.json",
+      "sha256": "013a200b4d625737182789d5be3cee4e91fc96354aff370fbd75aae488610dc5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/habitat/edelweiss.json",
+      "sha256": "4518f519a0eec1ae71b5f9d187fe01f44c26d42a9b2dd03332b6f4a775a758a0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/lime_polished_prismatic_stone_wall_from_lime_prismatic_stone_wall.json",
+      "sha256": "0aee88b05b8364f63ebb1bc75f49c4b2d092a8b0bd5d500d1fbd9ab1244a4ce1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/purple_polished_prismatic_stone_stairs_from_purple_prismatic_stone_stairs.json",
+      "sha256": "c84a5118412d8ebeaddf1036301113a6ea8d055a639cfc799fbca62a85bb5295"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/netherdungeons/polished_ominous_quartz_slab_from_ominous_quartz_slab.json",
+      "sha256": "1912c71c637c777a38a06b4a0cdc2282817bcafb54370d9daf982f6010ffe1b5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/white_polished_prismatic_stone_wall_from_white_prismatic_stone_wall.json",
+      "sha256": "13d543f06745bd5b89fd4586947ac17a85c18f27b268263d6fe589eca18a59fa"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_limestone_stairs_from_limestone_stairs.json",
+      "sha256": "83c4c08afbe6bdb019ca66353075341f653921dfcc4bd94400ca9f750ed5987e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/cyan_polished_prismatic_stone_from_cyan_prismatic_stone.json",
+      "sha256": "26a7f201cbf0d2c261eb7c23c69c74df581cf61948a90dd8f2ce0e1fc219dcab"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_weaponery/recipes/ignitium_axe_recipe.json",
+      "sha256": "cf74dc8ef2846ce45520fd3918f38d8eb775e65e966c5117a653de78c9ed1fbb"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/rainbowreef/recipes/milk_bottle_clownfish_cupcake.json",
+      "sha256": "da021cf88b3a1b0a6e2b33df8a6eb73d5a0953e53f9cf44ad58c20a4a3287b16"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_great_axe.json",
+      "sha256": "36353aa1d526b59aea44bccfc1d28849c90325674ad7e14e5d90283f7c17acfc"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/ender_flu.json",
+      "sha256": "500e9122044904c2b8d4d57c29f2174413a51c38880bbcb61d47831b2ad0b102"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_hammer.json",
+      "sha256": "865d0daeb2d6bc3ce774a5579931237ad071f3614a0499a9c9b9347a3ea92e76"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/bitten.json",
+      "sha256": "03dc4f6ff04597048dfeaf3def3dd8b18b753ed390a0f7e16d4bab8add9ca008"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_calcite_bricks_from_baking.json",
+      "sha256": "f2bc987be80470576e3a9a1804eb84aa959bedb1bdf049a9d68fb68617b87d2d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/soul_marked.json",
+      "sha256": "91a1f5981f2175dc57ed18dc8f9e06c4b6f32f93127daee58b0339917828e574"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/strength.json",
+      "sha256": "4f3f30ae37f9003e6968701a4b3ff1ccf47385fe70e69bc41c2387adfd52943f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/lime_wallpaper_roll.json",
+      "sha256": "42ce1c638890d60b1158b309c172e3965fa39638800cd0bc8d558b9c4e2dd685"
+    },
+    {
+      "archive": "mods\\aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "entry": "data/aether_redux/recipes/genesis_dark_gummy_swet.json",
+      "sha256": "5b141d6fcac38bfdc5d0f2fdd098e5c7a44706ea97f2cdf1266b03cd891685cc"
+    },
+    {
+      "archive": "mods\\MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "entry": "data/nethersdelight/recipes/cutting/hoglin_sausage_alt.json",
+      "sha256": "428336de9da551be8804160fff35b9536a6c92c464f4d419912b1df6dc709c5a"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/lionfish.json",
+      "sha256": "6ec2f79c2b8528fa3f967db043bac11f7fe6b2fb875d1abcf3b0e3c0c7af7d5b"
+    },
+    {
+      "archive": "mods\\crabbersdelight-1.20.1-1.2.3.jar",
+      "entry": "data/crabbersdelight/recipes/lanternfish_from_barrel.json",
+      "sha256": "dc91f547336537a92989e3528514bce964a18af5124253490f3ef9b3cf08d5bf"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/pink_polished_prismatic_stone_wall_from_pink_prismatic_stone_wall.json",
+      "sha256": "b0c7a5c46617a4f0c186b85d8f2dde916db7fc96d7b4c3cdf502aeca1c1d443d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pastel_pink_salt_from_pastel_pink_salt.json",
+      "sha256": "4ddc9a864004641ef3600710b866bf64bb952b26b5c6d73e840b92ba3f3d706f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/sunbird_blessing.json",
+      "sha256": "306d94e63448be73105bbb7194dfe64d9cd3835f89b017f4b9c8a42a72b4aee3"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/soulform.json",
+      "sha256": "5459703d7d2a5526683a907559d55ca19cb2e50efdad6a359dfec12be602a6cc"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/aromatic/cinnamon_wood.json",
+      "sha256": "7a9f7d6da3c119144b28aacbb4e7b9e26b912da41838227bdaac9ef6a8b67520"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/black_polished_prismatic_stone_stairs_from_black_prismatic_stone_stairs.json",
+      "sha256": "e0cbc796a4eb293ccda3f186f621f02630155b5f674c95e871331e652278a677"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/gilded_white_flower.json",
+      "sha256": "3ffe15084c21c519ec53c0deb6bfdb553fe2ea72c43b55bf2366c496a9bbeb4f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_tuff_stairs_from_tuff_stairs.json",
+      "sha256": "5813e48e59fac4a59ee3c45cadc821a1337217dd5efc6781c8c7fe68073a4a4f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/netherdungeons/polished_ominous_quartz_from_ominous_quartz.json",
+      "sha256": "296ba21009e6a9365bf190bbd5ed82de38cb9a496ba5feccc2e3a15182f78892"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_club.json",
+      "sha256": "aaa57c299a801c429e92c5bd9aefbd7dd24dd97f7de087d11751541fa69c4382"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/pink_polished_prismatic_stone_slab_from_pink_prismatic_stone_slab.json",
+      "sha256": "e5ebc97c215f2cf83814b515e1261ac8dc05e8852aef0a79268801dd3dca4459"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/moray_eel.json",
+      "sha256": "af1ae749fbd343430ed47aba2d30af371cb7e6d3174dfbca0557d2c22cfff16c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/green_polished_prismatic_stone_wall_from_green_prismatic_stone_wall.json",
+      "sha256": "41b24121079be7d968b9c75e6e371e7f1243c0007727ac11ff7c81efa01d5381"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/stunning.json",
+      "sha256": "a392534c472b586a1260ea9d8e4b661d540ad31bc964bd9f9d2bbe287792bee0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/light_gray_wallpaper_roll.json",
+      "sha256": "21d3b1ae5609b869d4ab7ce44d98827685783fb67fac77c8a9eb5ee399cdc58e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/fear.json",
+      "sha256": "999c74b857da48a812263518c3fd5006ab6fa7a0974468033e0cf9a72dd37131"
+    },
+    {
+      "archive": "mods\\Delightful-1.20.1-3.8.1.jar",
+      "entry": "data/rusticdelight/recipes/cooking/batter.json",
+      "sha256": "37c0f2172272b7184782c7c426ed5b38a197899b6d301a56f97af3e2864f8454"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/orange_polished_prismatic_stone_wall_from_orange_prismatic_stone_wall.json",
+      "sha256": "8254560af6d5a3b2bb4ae5312df9807ed1039a884d86f187b817579f842b045d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cooked_chevon_chop.json",
+      "sha256": "d2c6ddcdca698558bbba15c985f442658bf86c609ade9485b27dbf68f270bc5a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_birch_log.json",
+      "sha256": "afe7e0e74414778697260d38f1006494c3dd5afc76718a819f1d2f0702d863d4"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_tuff_bricks_from_baking.json",
+      "sha256": "11159f84be0353bb0991ea1997e39bd3389e23d8c8caf7bd0a4c9f4cc05848e1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_dagger.json",
+      "sha256": "71ff97693df5f0f09118bb57f68688bf076c55b21baa3f5ef565eade11e567a0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/goated/cooked_chevon.json",
+      "sha256": "4c1100a368f1c1349fe044b1717142a059a0fde1e8e15cf8c79b88b58f47470e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/red_polished_prismatic_stone_stairs_from_red_prismatic_stone_stairs.json",
+      "sha256": "0700a1732e6135f25c78b1c1d278a54ec5e96c3481722cfcbd07cdc5d2503651"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/aether_grass_from_bale.json",
+      "sha256": "0d7b0ebff513e7fecb1eb81f708cb5b11c8dd55f98c9930c2197fcb540902ee6"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_rose_pink_salt_wall_from_rose_pink_salt_wall.json",
+      "sha256": "ed1ebd764f709e8b52e68805a804fe915f116e4b6976c96fcc9092cae536d335"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pink_salt_stairs_from_pink_salt_stairs.json",
+      "sha256": "ac9dc3f1b857a1f38ed014de64faffd880a44bcd7aeb4c37517beff86cb922a8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_limestone_wall_from_limestone_wall.json",
+      "sha256": "8926a4876b48b89cf21ffdfddc2c9a421b940a3f0c0352132f5ee62e2abb0aac"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/purple_polished_prismatic_stone_slab_from_purple_prismatic_stone_slab.json",
+      "sha256": "e21ae5f5b8f2825409cf4e643bac4ef87952d4d2236946b87777079b57bf15bd"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pink_salt_wall_from_pink_salt_wall.json",
+      "sha256": "4ebd8832dec83b21b47afff39a1225bebb50814e97f3c981755a1535e2c47883"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/tortoise_egg_crate.json",
+      "sha256": "e2e84cfa42a1ee93a3bcdf37a3689579a7568d76dab534a7782a4be0da62268d"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/axe/fieldsprout_wood.json",
+      "sha256": "581f1fe3601df1c1e0668e7f95ef3619f186bcec53ab6646e542212bfcb2100d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/gray_polished_prismatic_stone_from_gray_prismatic_stone.json",
+      "sha256": "c1d5cba6b780fe288280a39137df023ce283e55cbd50915a73d74caf5a99f609"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/luxbuds_salad.json",
+      "sha256": "fc1fd3612e78b95f77ee72d76ae67fe13494d0e41d2f1aa66429ff8ae1a3628d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/pink_polished_prismatic_stone_stairs_from_pink_prismatic_stone_stairs.json",
+      "sha256": "94baee2080f9bc1ec001b03c269adcad4c985fd4174752453da95f2db1de2768"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/speed.json",
+      "sha256": "6d43fb1c736414d0967a9199da4eca5c72d587cce64a3ac862f520c7a78499b0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/black_polished_prismatic_stone_wall_from_black_prismatic_stone_wall.json",
+      "sha256": "ebbe513699c65f3952702b0dd4c9f313b0256bea1debc418ebb931bc162e5db2"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/netherdungeons/polished_ominous_quartz_stairs_from_ominous_quartz_stairs.json",
+      "sha256": "ad011dbc15d84b5937265f979b76e5c18953f2a14d0b79b2aa054ef493dc7bb1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_prismatic_stone_slab_from_prismatic_stone_slab.json",
+      "sha256": "00ef4463166947925940fc9fc0aff530147ee3ef50c16f2bd940acf984f38a8b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/habitat/yellow_anthurium.json",
+      "sha256": "dd5e86ffbaf0173ca97482f6eac6d41db92cfab12293adcac4632e38551b2e91"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/habitat/white_anthurium.json",
+      "sha256": "ca478bb06673377d78ca809f5b16294162733f157caff64e6fcd978e7f5f4e36"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_limestone_slab_from_limestone_slab.json",
+      "sha256": "e0aa770788a826301c53768bc2537d88ee07b64534e5b3edbf3d934082911c61"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/cyan_wallpaper_roll.json",
+      "sha256": "cc8b66137ed6c69fbe4b0a9e7afabb6f5264c7a43b44d3157e387ab13378f129"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_blue_polished_prismatic_stone_wall_from_light_blue_prismatic_stone_wall.json",
+      "sha256": "756d584cd427dc553c2369f4669f3ef2e3dde9d229ab84fd83e413e297a1e7b0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/lime_polished_prismatic_stone_slab_from_lime_prismatic_stone_slab.json",
+      "sha256": "477d19c264b9077901ad3dd382781e88e7a7c8a36621e7eb2beb27a2da6802f1"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/ignitiumsword.json",
+      "sha256": "3d136584d95ad851698da883b03aad0b23463425390821c0aa6a6d229f5b3f47"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/quickroot_from_crate.json",
+      "sha256": "c9d9b2cd98073fd43f87f994257e710add523de26ec7512d2b64c9fee3ff05ee"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_spruce_wood.json",
+      "sha256": "afe9aeca51d961da8660072656bf7f359a1c514b9c3c470cf02e32dd01e7e995"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/purple_wallpaper_roll.json",
+      "sha256": "27c94ad0303c95e533cb92992b42d819523ce38a25f6c580918b71bfc2a170c2"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/triggerfish.json",
+      "sha256": "52308968b9f0c160e8f8b857785b096045b086c6de703ef92d8493695ac7879c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_dagger_smithing.json",
+      "sha256": "af3ee420f02e2688713fc6b0cfe3a94e73fd816e4c5ecff5e3c4fc6e71fc758b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/rainbowreef/recipes/milk_bottle_goby_gummy.json",
+      "sha256": "7ef0dd5d7a1c7251afb2af6558b58881f051d584b3dbf794219b19c59c6b82c7"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_gloves.json",
+      "sha256": "504854125a114b9629e2a18e97e105d50b51d450837150ebff7190d7383d333f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/black_polished_prismatic_stone_from_black_prismatic_stone.json",
+      "sha256": "82b66f8160fadaf7dff2851af095b25b254ca3af8842a48fd068c0f0e2feeb06"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/needlefish.json",
+      "sha256": "aaa118c92f5d529f9026e96561914c2a1baa4094eec07a6be5de90778ab88d42"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_hammer_smithing.json",
+      "sha256": "f34122fef736883ae777958330e36b0041ae1c80733ce55a95df6582addd4fb5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/orange_wallpaper_roll.json",
+      "sha256": "a875e9974c2b4e84a7acdb8c42065fbcc6940a023a3a923645fa0ec447d6072e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_quarterstaff.json",
+      "sha256": "51cc9898239668398c96768607f98672dcecf5df3efb4edb42b9b2c3b030fab4"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/parrotfish.json",
+      "sha256": "2a7bb6c8c235efd4812fdd2f8cca42ef5a043f070d20d8ef8f36f5900e834fc3"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_quarterstaff_smithing.json",
+      "sha256": "c33a6e96505a6fe20cc3d2e06bbcff7127a52838d2253333bcc956ff891a28f8"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/oat_cookie.json",
+      "sha256": "35df7169939c8ec7a88233bab2426950f158228a0d69e9f5c6176f939170a1f8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/white_wallpaper_roll.json",
+      "sha256": "88fec9fc2d52b63542dbfc06b3a54f764522c0c1661e31759a31113f45ff51b1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/gray_polished_prismatic_stone_stairs_from_gray_prismatic_stone_stairs.json",
+      "sha256": "c18d56c49459726f3a1878aa97425ab10da32b6afb7ce5808065e214e20e59a5"
+    },
+    {
+      "archive": "mods\\crabbersdelight-1.20.1-1.2.3.jar",
+      "entry": "data/crabbersdelight/recipes/lanternfish_barrel.json",
+      "sha256": "2123eb0a08c3188058413c2745be1f39805533f876eb37c7ba0efc2d21ced34c"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/chromaberry_from_crate.json",
+      "sha256": "eac61c2ccf57b541de650f7b9da5fce50b31e835f349e77c89f24cce1b886357"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_hammer.json",
+      "sha256": "155f6fc980642f488e5e10b8bf593fbcf73db056ca216d715800c80797ddb9ce"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_calcite_from_calcite.json",
+      "sha256": "f30a1d0220df4a3e5df24dcc2cabed8b672607ee128c06d7f9ae75b930cbfd85"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_spear.json",
+      "sha256": "bc06f19aca8ed6b330e009a8438b9386aa80b412d05e7279c8140122547c8f66"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_bricks_from_baking.json",
+      "sha256": "11c4e1528725b1e4492046c1dccbd500a6f8e6b8d48dcd9f01815a12246fe31b"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/ignitiumshovel.json",
+      "sha256": "7368fafb61f63e7ee3309edaf1585b360d2d1e7eb6b439f3cd3b72c30980e1e5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/tigers_blessing.json",
+      "sha256": "ab50ae590beda914f2d7d29868ed4d97c42261c23e2f45a7e1945b016b9b0ebd"
+    },
+    {
+      "archive": "mods\\MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "entry": "data/farmersrespite/recipes/chilidog_alt.json",
+      "sha256": "27041a9e22008e0466ef722a6b4800c73c23a7f15caf5e8b05c054dfb5470d03"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/orcas_might.json",
+      "sha256": "2e20e3c5dc37092f58c0d1fb1034647bf384613fc4853754730cdcedaa5a706c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_birch_wood.json",
+      "sha256": "fc77f93d0fbf7161447d17c421ff735c26f26cd6cd3f005fefa0b070b00fe477"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cooked_chevon_chop_from_smoking.json",
+      "sha256": "6c89b688ead275c36ecd2903b939658aae3748790fd1b76814b0d49e97c46a63"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_club.json",
+      "sha256": "74a92bc4a5dc6721e0435c723e582d24cd632f650f7c731320af423141ecc8ef"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/oiled.json",
+      "sha256": "d0066b4dee485ebd0c4e07f81c60adadb56d57474aa28d9de56ac18d050f482b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_great_sword.json",
+      "sha256": "bf96559fbf05e0e2ec3b13665f327f32719d04e06f9fa6f0f2c1996034ab387b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/seasonals/recipes/cooking/pumpkin_adzuki_stew.json",
+      "sha256": "c44f161d482fb24d56d2d5a8777737fbabf7252d28b3015a681ce882d42aa0e1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/night_vision.json",
+      "sha256": "e94547d9768d3c4664755b50094b977f3ebb78e443336dc7433c52158a206db8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/white_polished_prismatic_stone_slab_from_white_prismatic_stone_slab.json",
+      "sha256": "d81d19d5975c2e01b25559d83d18c75eedbf289c7689df315de4b4d67de6bfa6"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_dagger.json",
+      "sha256": "c32963666f8a46a06317efba231c935a01d33ce17b8d872bca8e49e6fc652b24"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/frosted_purple_flower.json",
+      "sha256": "5dfb00a61636b95935ee15429a631fcc25d08450ceb4c6c0b55f7e4eaaccc45a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/yellow_wallpaper_roll.json",
+      "sha256": "5a56d7cd999f0163a9c7fced64e4677aea00c965e0ffa7521e79be809c65f977"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/altignitiumaxe.json",
+      "sha256": "b70e04b739156c17dd1858c87112606c27390cde7653783e8b79b0c4f880eaeb"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/altignitiumsword.json",
+      "sha256": "4f0008d7f687e4bde75529a25ecfd833e89da9691912f6b81e2e32c656feece0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/supplementaries/recipes/clayworks/ash_brick_from_baking.json",
+      "sha256": "fc69ffba949439a3e5f0113aa2ad546515be489521d6b86948e75ecca965ef7d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/cyan_polished_prismatic_stone_stairs_from_cyan_prismatic_stone_stairs.json",
+      "sha256": "910fe615c8e6c30faddc2b2cb9475636f16eb7063b1f6601bdc3fb297d203041"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/altignitiumpickaxe.json",
+      "sha256": "661eb57ab0a27465466ae7a3d317e575eddd910d0513fdf6f205180e4a230e62"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_spruce_log.json",
+      "sha256": "4f9ff83141855f19cc24c3c272d00627135f33a2085983ecd521558d617626e8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/jump_boost.json",
+      "sha256": "e0670a45a4ff902db064044ee0e30ec038d87275547fc26b6b0d9fcc3818f3ea"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_prismatic_stone_from_prismatic_stone.json",
+      "sha256": "f7060c25be598f4e0838a65ea1442e005fc5f7574224c975a3d84d045c75f717"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/lime_polished_prismatic_stone_from_lime_prismatic_stone.json",
+      "sha256": "f8744bd2f8512f62fe479760ea69a4748df5638a07ca6efcca3883905436de9a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_great_sword_smithing.json",
+      "sha256": "6cbb44d2f9e7ee0181cc7acf4a9af2b8f806e92dd199b81f80907922a4b2bfb6"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/tall_cloudcap.json",
+      "sha256": "c3b65827cd218d5d44fc30427e00117664aa8aed283fa314f8890bb4be716b4a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/earthquake.json",
+      "sha256": "367a6e543b6946fde17ed290e7102a459f78c2f79a1805e6c983c2cdd0a4b040"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/strange_root_salad.json",
+      "sha256": "d41ff3d176b0a92f1c5fda27e8a814bf677b7a39c35278feff5ff4d1a2156722"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/orange_polished_prismatic_stone_stairs_from_orange_prismatic_stone_stairs.json",
+      "sha256": "bdf741a7fc40bca839e7eb52113fc03389475f330351ba12dd93110d134b36ea"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_rhyolite_bricks_from_baking.json",
+      "sha256": "1153049e09aa917d7d8d04673c0fad2c191073b69e6bff05aad952aabbeb04e1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_great_axe.json",
+      "sha256": "f531014c72554b85055b401449af9a33d821057c006d70c97dcd0f87387dfa0b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_club.json",
+      "sha256": "7de76fb349f52bf374b57b5ed2ff55238bd0962df9d5b532e2f5fd742d838e3f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/black_polished_prismatic_stone_slab_from_black_prismatic_stone_slab.json",
+      "sha256": "6814a1510fdcd0493f788000ca2fe0c631afdcd7fffdd6f70715a34347d47bc5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/fleet_footed.json",
+      "sha256": "556c16d1ad12cde4c94aa55f9589a5a7c0661b910519df408642f00dc647a526"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/red_polished_prismatic_stone_from_red_prismatic_stone.json",
+      "sha256": "a9ab029a89cf31cd114e197bafa09175e403d12e46284da9f89e7d6c9decf004"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_calcite_slab_from_calcite_slab.json",
+      "sha256": "665521767f21282f0e9d57fc33232d0148aa6d25b240ace6a07a5c09726a5009"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/alexscaves/recipes/cooking/seething_stew.json",
+      "sha256": "e53cfc2367aa9a5659cbc34a24b841bc33a6adbdb2cb0a2dbebff9b5d83be31d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_bloodstone_bricks_from_baking.json",
+      "sha256": "9062df03d45a0ab84782aedef8cbfada55eae5239a516afe27427ab1b9bc040c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/magenta_polished_prismatic_stone_from_magenta_prismatic_stone.json",
+      "sha256": "1c710b0a8aa216cc7a7a44ee9aa8e3e831eadeb4d7da0fad74804c5d44dd0b7f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/blue_polished_prismatic_stone_wall_from_blue_prismatic_stone_wall.json",
+      "sha256": "f3e1794950ef8a8716395babffa5db7ee4611db4dbc4bd0a961dc1dece2e5bcc"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/alexscaves/recipes/cooking/vesper_stew.json",
+      "sha256": "cd24c6c6035b8618b14e2d0f543c838f079865c17b670e53ecb260368efc0c1a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/pink_wallpaper_roll.json",
+      "sha256": "770071f18f3edc964a1b5c763e4f5918d2164e2f3ac6959e921b9110ac568d0f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_gloves.json",
+      "sha256": "e800673f74b71a35b9599b5f965298d716d4b461a87af34212989bcbe17a2b9f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/sunbird_curse.json",
+      "sha256": "d1a9abe64a6e76b03d3d2d3fb49ac2acd44282972875bc0bd1edf5beb8404079"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/lime_polished_prismatic_stone_stairs_from_lime_prismatic_stone_stairs.json",
+      "sha256": "555de2fc8fe783fc7c55f10ebb78ed748f6f9af6919f0d3a7c4ab393276fbfde"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_great_sword.json",
+      "sha256": "4d64fe61980089c7c36c6030f56c2b842e2976306691d6b36dc5fdc6be2f2d76"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/orange_polished_prismatic_stone_from_orange_prismatic_stone.json",
+      "sha256": "0b402e6164353fc731e56a535a110a452c1edaed2015a3bd03ca9070f87d842e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/yellow_polished_prismatic_stone_slab_from_yellow_prismatic_stone_slab.json",
+      "sha256": "6adcc43a336d109c08cc821e60f0dbe43319a26152842cecca505e32f083e866"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/purple_polished_prismatic_stone_wall_from_purple_prismatic_stone_wall.json",
+      "sha256": "f1ad0ee86b6cc7d4a694248d71b77fc3ca4d9ca865d7982df1f85e2507756263"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/gray_polished_prismatic_stone_slab_from_gray_prismatic_stone_slab.json",
+      "sha256": "b919cd4e3e60ea9ede1743f53fbe317fe78812f7c5b847a729943f90e91b932c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pastel_pink_salt_wall_from_pastel_pink_salt_wall.json",
+      "sha256": "f384a152eb7f7c53c13e7658c2aba57dc69bf9548587a2f37acdb91a2364790f"
+    },
+    {
+      "archive": "mods\\MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "entry": "data/brewinandchewin/recipes/fermenting/ghast_sourdough.json",
+      "sha256": "6f4253453a3319036252f4e7daabccc24367d1d7314f414ca38db9db22b3dba2"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_blue_polished_prismatic_stone_slab_from_light_blue_prismatic_stone_slab.json",
+      "sha256": "a714901bc67373565c3bc95150aa8826508e8d2b1dbdfd521f9de3e94fbb7f86"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/light_blue_wallpaper_roll.json",
+      "sha256": "b63f610b77cad1aed510fe885fc423d2117539271a5d8b14ec705e3d783fb266"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_blue_polished_prismatic_stone_stairs_from_light_blue_prismatic_stone_stairs.json",
+      "sha256": "c459607de41b3f46a47cc2aad420087bd209d8b264bda9e3f0855040b8daee9e"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/blighted_fungi.json",
+      "sha256": "a6af1ad31c2805a68b41b1a1f13bb1f24b850fcc68fed4d24142b5cd31cdf26c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/red_polished_prismatic_stone_wall_from_red_prismatic_stone_wall.json",
+      "sha256": "b73b6c8d3f6c5f0fc52b872b672b136e9b58ce3e17528701706e4c07ac9346e2"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/worldofwonder/recipes/stem_boat_recipe.json",
+      "sha256": "a829993e1402f89a5e31f288689859a1eb1e6b9d362b6a379fa37aa5fcf2634a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/brown_wallpaper_roll.json",
+      "sha256": "3ccea74f7ce208524b376c2ef2d3b4f269763f323e266b351daa45ccdc886732"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_rose_pink_salt_from_rose_pink_salt.json",
+      "sha256": "df0d85b616117153d0b398841876ebbac75ad78511d2d167f6c5235d92421c71"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_quarterstaff.json",
+      "sha256": "57b8dbd204cc25dd0cbcce6a6c29a597698986f6c19ec2b0958f108a04991cec"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/goated/chevon.json",
+      "sha256": "a7b3986b2e5ebd6e6769aea242f7e15e87ded06849d2708de67bed0d8d42427d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/orange_polished_prismatic_stone_slab_from_orange_prismatic_stone_slab.json",
+      "sha256": "45f0557da79b95f2882adf9858ff7cc7a3ef9489731ea0e3eb9c1946098f6459"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_gloves.json",
+      "sha256": "b8b77b56c93cdd64a7684d5f21b8a25eeb5d1b466cbeb16f9d9acbd98779b602"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_prismatic_stone_wall_from_prismatic_stone_wall.json",
+      "sha256": "20a85f129cb49ae64294e6aa3aff0299636d528f8abc6372e345ee7722a87241"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/purple_polished_prismatic_stone_from_purple_prismatic_stone.json",
+      "sha256": "7080c1d19a8c85e6b97f4b74ad6191495038662083738cee33c96af763458d0c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/rainbowreef/recipes/milk_bottle_buttered_butterflyfish.json",
+      "sha256": "198baee54c592e1c9c3e032037ebc798b8226bbf4b9fd6adaca10640fdae1942"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/altignitiumhoe.json",
+      "sha256": "6eb8ba346cc9d947e37a285420b901554c5daeb6a42fcd492c27d3085b787dc2"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/magenta_polished_prismatic_stone_wall_from_magenta_prismatic_stone_wall.json",
+      "sha256": "03c1eb63ea79d34af864709d02298cfbb54b65c216a72220cebac5e4919530ea"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/white_polished_prismatic_stone_from_white_prismatic_stone.json",
+      "sha256": "90f2edb2aeb52fd84fb637e286292796c3777111bd3cbd25c5217a6d4d3da343"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/aromatic/cinnamon_stem.json",
+      "sha256": "1dfad7ef2e8290db10c3b71361b05838a4574877ddcc34d086686f5219df2bba"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/green_polished_prismatic_stone_from_green_prismatic_stone.json",
+      "sha256": "e0c1d9578b4bc2ce32e8bdee3b846696292acfe0f5cb179eb0a1803e5d4c4da8"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/ignitiumpickaxe.json",
+      "sha256": "be6e59fbe3cd4850f18233fe564714901c30ee592de524ce885f81d4394385ab"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/nausea.json",
+      "sha256": "1ee228593e930a6abc704ffdadb7fafa40c72ca146a09da30b227ace568a50a5"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/ignitiumhoe.json",
+      "sha256": "92018bec257d6cc6c862f02e61f66b8763197b8e6c1e3ed2487a6223327fd544"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/yellow_polished_prismatic_stone_stairs_yellow_prismatic_stone_stairs.json",
+      "sha256": "5248537758d137d14e402d94b625d936d1a7c4338ddb62e787e3820c3b4da664"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/axe/springshroom_hyphae.json",
+      "sha256": "8df65fe143f4ad0be11ecc5f15a8a00f0df7060b687d63603b5c0bf5a8c00899"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_spear_smithing.json",
+      "sha256": "42a95eb60b3d4f6673a0d072b2a4c755d554d76d91bd5c922f7192cacaef3b26"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/fieldsprout_petals.json",
+      "sha256": "838f954daa88e5c216f9021d9c946f03a16a0f7969474f3b7fca36b5a7ba8b7f"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/axe/springshroom_stem.json",
+      "sha256": "bc89c4dd717d5ff3fdc5c21438c268ae0b9347fced13e860c00b311f6429bbb9"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pastel_pink_salt_slab_from_pastel_pink_salt_slab.json",
+      "sha256": "5830853f495ff96eab80c0931b90cfa7421e191ed1037f22d7ec46d2408e32ae"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/blast_endurance.json",
+      "sha256": "ed3e533c3fe1268062953144657356a31d5a4b304ee4db126efa0136ee81e353"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/green_wallpaper_roll.json",
+      "sha256": "5b96a228e34c3d11dc151c6bcbee844c59ef669de58c3eb0e8edc651445f1a1e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/green_polished_prismatic_stone_slab_from_green_prismatic_stone_slab.json",
+      "sha256": "5ac4f6301ac212548832340c369adcdfc15561d5747741907cb7544a1c3c0ca8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/miners_delight/recipes/pouring/water_cup.json",
+      "sha256": "31a5f32cd87ec7d46569b13efad18a3a2444bb1590456ad8fa52763ad7a5ec44"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_blue_polished_prismatic_stone_from_light_blue_prismatic_stone.json",
+      "sha256": "9ddccdeb1499564b81fb24bb08feb62e1df762fcc7a075182dd6a7ef19f98168"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_spear.json",
+      "sha256": "7422829ba3e0c0cec77984f03dee8bc739d89e9307c5d35dd736f8099ac14fa3"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pastel_pink_salt_stairs_from_pastel_pink_salt_stairs.json",
+      "sha256": "6cf9ba478cccba3b3481785703085a0878d7f2db7041d9201e353c6616d9beed"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cooked_chevon_chop_from_campfire_cooking.json",
+      "sha256": "508533b9e089f173f1a4d98b2a0468c3330efab826a9a8c19ec1cb608dd25984"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/wilderness/overgrown_oak_wood.json",
+      "sha256": "b2f84eb7b1eab9491f0260e39f1f537e51acf5ccd62b55ff67d5a42706895098"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/green_polished_prismatic_stone_stairs_from_green_prismatic_stone_stairs.json",
+      "sha256": "df80ee37299000f06675ceac1a95b908c15333d1a243db044de607b50bbc1a5c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_gray_polished_prismatic_stone_slab_from_light_gray_prismatic_stone_slab.json",
+      "sha256": "5b7e6806d35c1bb99c4dcc1d204b1125da3ffccd82ae96ff5f14b47f20b89023"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/blue_polished_prismatic_stone_from_blue_prismatic_stone.json",
+      "sha256": "9070571fee6bb34711f31ea97d3f5c119353527c3c4edaad548bc5fbde66720c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/gray_wallpaper_roll.json",
+      "sha256": "a7d43e69a8008122476e344c95006e54475ade5c4da9cf0734a0509821e49f34"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/red_polished_prismatic_stone_slab_from_red_prismatic_stone_slab.json",
+      "sha256": "8dd88b0ae4cccc66ddbf9d294409407a773b904e6f73f945a2fe9021e39723c9"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/habitat/red_anthurium.json",
+      "sha256": "b46430ba06c025463af3bed4b594f183a77bc2ec2b9b400637b22e99d3677fd5"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/debilitating_sting.json",
+      "sha256": "daba2af553e32240b2b4790339e59ee2fb52b6e9d9b650488a59ad320dbab932"
+    },
+    {
+      "archive": "mods\\Galosphere-1.20.1-1.5.2-Forge.jar",
+      "entry": "data/galosphere/recipes/block_comparator.json",
+      "sha256": "702cadf539ae91cdb9bb2d898e2aa7f8816904850a98d7ec21cf8ed5d4e6ca4e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/magenta_wallpaper_roll.json",
+      "sha256": "fb0e2d0f027d1d34e0fd5a660503410c8c760548e59fc775c9c9ad1511779e73"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/pink_polished_prismatic_stone_from_pink_prismatic_stone.json",
+      "sha256": "3a21e1d1fa1b4134cad16205acac194f6074acf30a227defc4d03ca7abac4ba6"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/toughasnails/empty_canteen.json",
+      "sha256": "19c294f8c84f5464a5f0138705b354d6def1fce60439af9f901bbcdb2c9cb30b"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_hammer.json",
+      "sha256": "9a4930bbc17947f47b99d6d71615080bddf7957faaa5cadc0d645a9e8da236bc"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_rose_pink_salt_stairs_from_rose_pink_salt_stairs.json",
+      "sha256": "d63ca156d273e0529ba0267e1fc29f42cf62e504b50fb8bd6afd2487edb9a645"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_dagger.json",
+      "sha256": "9922bb0df80c1113c7cf3c2271ca0739ef7f19bca4341ca6834f79c0743903d6"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/altignitiumshovel.json",
+      "sha256": "1b6a9da88db91a456b3ab91d67fd50c25a1fa47626b63ea852af6276f9651b12"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/red_wallpaper_roll.json",
+      "sha256": "f1d4acf271e3397e8f0041af6d6ee1852b9f6de94dcca468b9588686c7b3eb08"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/miners_delight/recipes/pouring/milk_cup.json",
+      "sha256": "41660c97f8217d871837a3bbd5652f94f09d3a5131b4a0c4913d909e4b9c1951"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/vampirism.json",
+      "sha256": "d2157a5fbb183821eb6360f03ce0899058196fdb73eda7edb7ebdc954f96d202"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/inked.json",
+      "sha256": "d02ede63f5df7b442e0b19bca4e985023a49de55417618bc3febc40abf38a557"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/habitat/purple_anthurium.json",
+      "sha256": "93cf90f8a0414f7828bd21da1fed4f2c74d89fe671c737d853f881dacae145de"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/hearth_and_home/polished_blackstone_chimney_from_blackstone_chimney.json",
+      "sha256": "7e0bf12ec4af711630dc95cee15b680dc76a943d57f7bb7276887bd8533317f8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/froststeel_great_axe.json",
+      "sha256": "c004b8ccdfef68c09eda852ff7f15c2b12ebc160f20f69a922c492f8e9c3d005"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pink_salt_from_pink_salt.json",
+      "sha256": "473fbd0b796be822811cfb5858cf0227e12ec9131dea9a6583ecebafa01c0459"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/yellow_polished_prismatic_stone_wall_from_yellow_prismatic_stone_wall.json",
+      "sha256": "3d6738ec5395ea4f049733212a8cd26cb066b07ce6ecc713148758afdd335550"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_pink_salt_slab_from_pink_salt_slab.json",
+      "sha256": "1a3b8eee89a08c21614ebd61d1e04f22bd25fd46e50d63b8b5ab90af74e309e5"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/axe/fieldsprout_log.json",
+      "sha256": "acf4b65541a906b15b5ab305ef1690f3a6c74c725b329ead70a7ce95ee351b2a"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_quarterstaff.json",
+      "sha256": "01a214b3f9c0446593f8f5e59f0526f8a6df8cc9e05ffcde6a8c66b2c45cdc84"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_club_smithing.json",
+      "sha256": "0f20db5fdbf324afa1d91b2c9d92d2c3ae8ea75b78609b0001f87986ba52fed8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/hearth_and_home/polished_deepslate_chimney_from_cobbled_deepslate_chimney.json",
+      "sha256": "39b839ac57965483dabad8a218e5e3d0e956a6032d4bc9d6cd682892443922af"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/galosphere/polished_rose_pink_salt_slab_from_rose_pink_salt_slab.json",
+      "sha256": "31303a733cedbf5875c75d99c8e0d240a901d1c56e9d5836c9bb20196b7d3922"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/black_wallpaper_roll.json",
+      "sha256": "438b0165b6a3d79d3c7bd87b283b624ef70a8b781572e975dbf264633b14f775"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/blue_polished_prismatic_stone_slab_from_blue_prismatic_stone_slab.json",
+      "sha256": "1d7a859beb06f2a5efe0bb5d64737fb515c9f72a7ade721b6f21b12ffecabb29"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/alexscaves/recipes/cooking/primordial_soup.json",
+      "sha256": "52693fce37b43b5c2d18812fa7a2e6db288f0d6407249ffef66a2cbecfd3c954"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/aether_grass_bale.json",
+      "sha256": "31b3d6909a909d13de9e67aac7f99bd6ca4f3ac315925f5a583a008fc0b0ee6e"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/utherium_spear.json",
+      "sha256": "8172dc62c02cb91076ac59f4bbbc00f447042ec6b1deeddea8b1f63303c66ea7"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/gray_polished_prismatic_stone_wall_from_gray_prismatic_stone_wall.json",
+      "sha256": "9487cbbe7aa4ce0fa5652e221a1c0d352bed51c6020a216bb160c8ef66b42e51"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/exsanguination.json",
+      "sha256": "b78db58da5f0515ea3243d0850da04e2e1a6a41ac04b5d0672ea8cef832bc03d"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/resistance.json",
+      "sha256": "0847f430999e5c0a62385d1307607bf700bb98365fbf60b8e30b306d230302b6"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/magenta_polished_prismatic_stone_slab_from_magenta_prismatic_stone_slab.json",
+      "sha256": "cbf94b050ec30dc0e034c958973b87e830c8873c5dadb4b0a2d32aad6089118f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/forgotten_great_axe_smithing.json",
+      "sha256": "9fc0609e679c1e3e3592bcb5a72edcdcd34d72367dd0039f50dbf909b10837fb"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/silt_brick_from_baking.json",
+      "sha256": "4d2b08ffede62eb7c4f8c496f2ab17961a11d8eba5e2f54dfa3830b265f3f194"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/straw.json",
+      "sha256": "9ace6646bbea79b4ea7edd97e08925b9ef69f0ebc0ca8892be250085e4ae9900"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/deeper_and_darker_to_cataclysm/recipes/ignitiumaxe.json",
+      "sha256": "00a8478cc83e2db39642f415edde387e41811aa921eeb1a773f1d3ece02f4850"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/extra_compat/recipes/cloggrum_great_sword.json",
+      "sha256": "b9265fb83ea1d1d49e2884ce1387b5f418067be7d8c7b913464aaa7e00a5490a"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/cutting/knife/sweetblossom.json",
+      "sha256": "ec3225353f72e1068f81376e75adc239b86168dadf1c845357080c32f11012b1"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_gray_polished_prismatic_stone_stairs_from_light_gray_prismatic_stone_stairs.json",
+      "sha256": "30c35efbb5cac0f2cc91acecb132335bb094dee101d578c9f2e169a67c9fd305"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/catacylsm/polished_endstone_from_endstone.json",
+      "sha256": "86af391e0df4a54bf5f5fee6f1a970879278fc25e6d25eeffda824423de63a08"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/twigs/recipes/clayworks/cracked_polished_schist_bricks_from_baking.json",
+      "sha256": "52918cb0a22c155ca7acf141870e0f1b335645e08806a9b2315021f2aa0d9a1c"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_prismatic_stone_stairs_from_prismatic_stone_stairs.json",
+      "sha256": "2e6d9d4b1bb0efcf8aaa0406c6c7b7e9c3f0b9362e2b72a1be37c244d238270d"
+    },
+    {
+      "archive": "mods\\hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "entry": "data/lilis_lucky_lures/recipes/fish_trap/carp.json",
+      "sha256": "e8663913340c416a9b5d187e0779df5f470983e6e4738539900ce3138e065c28"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/quickroot_crate.json",
+      "sha256": "2c14662b4c0ebb17970570673c60cd5142b18a4cb0ad8edd3fcd8c0fe339a2be"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/farmersdelight/recipes/cutting/marigolds/marigold.json",
+      "sha256": "3a9eea0b367b7c81b47f454a0a395ca622adc52a98af170b198f28ac5c3b6901"
+    },
+    {
+      "archive": "mods\\ascended_quark-1.20.1-1.1.6.jar",
+      "entry": "data/ascended_quark/recipes/building/crafting/hollowlogs/hollow_roseroot.json",
+      "sha256": "2cd4d41ce834fad32fbe835c9f8a67faf3eb470c1884bb26677ab74bfeb1c0e6"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/cyan_polished_prismatic_stone_wall_from_cyan_prismatic_stone_wall.json",
+      "sha256": "ea4f4c2fc7b1226fa01c4cef068755e37831ba403b100af3117ad2f6b8811fd0"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/twigs/polished_calcite_stairs_from_calcite_stairs.json",
+      "sha256": "9475e7dfdcda07f5d4e7b94d1f0a26b13192e56157fd91b98acf0c93e42f612f"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/light_gray_polished_prismatic_stone_from_light_gray_prismatic_stone.json",
+      "sha256": "69b0b943fed1692d6aced4f843ebd2b714be89988e077eb403d535e6667c77ad"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/yellow_polished_prismatic_stone_from_yellow_prismatic_stone.json",
+      "sha256": "2845c5634c3a0ef4830455c565f6d45c502456dd69ded352db31491219e4c1ff"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/jeed/recipes/vulnerability.json",
+      "sha256": "fff4b6274c663950b8603ca52fb0aa49a0512ba6b5abb18209cbdccda1d959d8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/polished_limestone_from_limestone.json",
+      "sha256": "e6c1ae4757ef752ae73da2da38a0dd4d4c72c9e28edb521a9c2ad393833b6bfd"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/sullysmod/recipes/grindstone_polishing/gelogicexpansion/cyan_polished_prismatic_stone_slab_from_cyan_prismatic_stone_slab.json",
+      "sha256": "180c2968c0d6895e3143217399340099965245f86ce06a262dd4c052e8a869b2"
+    },
+    {
+      "archive": "mods\\aether_delight_1.0.0_forge_1.20.1.jar",
+      "entry": "data/aetherdelight/recipes/addon_redux/chromaberry_crate.json",
+      "sha256": "148e9182f765fa833cf85dabed35aee6aaeb305f578875861021f2a5f476b1c8"
+    },
+    {
+      "archive": "mods\\extra_compat-1.5.25.jar",
+      "entry": "data/autumnity/recipes/wallpapers/blue_wallpaper_roll.json",
+      "sha256": "fc43150f1937091699258f584f4854163f0c3fbbb55f0248c8dcdd6058b376bd"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_boots.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_boots.json",
+      "sha256": "d5e2d97c14419abfb8c18516256693f6964ae405508d3f2fcea823ed2c0266fa"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_chestplate.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_chestplate.json",
+      "sha256": "ca7fa77af9de6acb8041df892748c6d458800b11832536647148539e0abb595a"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_helmet.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_helmet.json",
+      "sha256": "ee866e1868428e811c976525745e4fc4ae521f634e66bddfd92e1c3c9da920a7"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_leggings.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/cursium_leggings.json",
+      "sha256": "8856c73c49c9f011159a9eb73e320fa0b947352ba9d5aeb43f8f23b428c3785a"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_boots.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_boots.json",
+      "sha256": "afa09df2292255c15569e4637e8e9d5d327c960a0abc90f1d735f13f6b152710"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_chestplate.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_chestplate.json",
+      "sha256": "719477f11e585ae6835c2d4d4c12c83bf272ad76ea825021ba88aa4875613bfa"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_helmet.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_helmet.json",
+      "sha256": "49c769061261902a11a35e64be4651596961511ac08c8b9ea94a49441a25bded"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_leggings.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\L_Enders_Cataclysm-3.31.jar",
+      "entry": "data/cataclysm/recipes/smithing/ignitium_leggings.json",
+      "sha256": "3de3f49be16b58de4f32432db83d098f96946f8e8a2dc50a261a063bca3cfe07"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_tools/recipes/ignitium_axe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_tools/recipes/ignitium_hoe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_tools/recipes/ignitium_pickaxe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_tools/recipes/ignitium_shovel.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_tools/recipes/ignitium_sword.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_weaponery/recipes/ignitium_hoe_recipe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_weaponery/recipes/ignitium_pickaxe_recipe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_weaponery/recipes/ignitium_shovel_recipe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive": "mods\\deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "entry": "data/cataclysm_weaponery/recipes/ignitium_sword_recipe.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
