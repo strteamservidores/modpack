@@ -22,6 +22,10 @@ git push -u origin main
 
 Baixe o BAT uma vez e execute no Windows x64. Ele consulta a última release estável pública. Aceite a atualização do instalador, se houver. Escolha **1 — Instalar tudo / Atualizar** para sincronizar o jogo; **7** para jogar; **14** para abrir o launcher. Não é necessário Git nem conta no GitHub. O Minecraft requer licença; o instalador não altera a autenticação do jogo. O assistente inicial e downloads restritos podem exigir intervenção.
 
+## World Host — v2.1.0
+
+A opção 1 (ou 12 para mods) instala World Host 0.5.2 e move os mods de compartilhamento anteriores ativos para o backup da instância. Faça a homologação em uma cópia, teste um mundo novo com contas licenciadas e confirme o Simple Voice Chat antes de abrir mundos existentes. Não publique como última release estável até validar os testes. O BAT atual não precisa ser substituído após a publicação.
+
 ## Futuras versões
 
 Altere `installer/` e `installer/version.json` (ex.: 2.0.1), atualize `CHANGELOG.md`, teste e envie o commit ao GitHub. Execute novamente o workflow de publicação. Nunca substitua o ZIP de uma versão publicada; use nova tag. A opção 1 permanece necessária para aplicar alterações no modpack. Atualizações de mods devem ser homologadas, não simplesmente escolhidas pela versão mais recente. Revise também o motor v1.8, que possui regras de validação específicas para a lista de mods atual.
