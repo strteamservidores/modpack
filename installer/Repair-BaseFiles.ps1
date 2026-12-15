@@ -11,6 +11,29 @@ function Read-BaseRepairLock {
 function Test-BaseHash([string]$Path,[string]$Hash){
     return ((Test-Path -LiteralPath $Path -PathType Leaf) -and (Get-FileHash -LiteralPath $Path -Algorithm SHA1).Hash -eq $Hash)
 }
+function Get-BaseRepairTempPath([string]$Store){
+    # Windows PowerShell 5.1 treats brackets in Invoke-WebRequest -OutFile as wildcards.
+    return (Join-Path $Store ('download-'+[guid]::NewGuid().ToString('N')+'.part'))
+}
+function Copy-BaseRepairLiteral([string]$Source,[string]$Destination,[bool]$Overwrite=$false){
+    [IO.File]::Copy($Source,$Destination,$Overwrite)
+}
+function Test-BaseRepairPaths {
+    $dir=Join-Path ([IO.Path]::GetTempPath()) ('mf-repair-test-'+[guid]::NewGuid().ToString('N'))
+    [IO.Directory]::CreateDirectory($dir) | Out-Null
+    try {
+        $tmp=Get-BaseRepairTempPath $dir
+        if([IO.Path]::GetFileName($tmp) -match '[\[\]]'){throw 'Falha: nome temporario com colchetes.'}
+        [IO.File]::WriteAllText($tmp,'resourcepack regression')
+        $hash=(Get-FileHash -LiteralPath $tmp -Algorithm SHA1).Hash
+        $cached=Join-Path $dir 'Stay Clear V1.1 [1.20.1].zip'
+        Copy-BaseRepairLiteral $tmp $cached $true
+        $dest=Join-Path $dir 'climate_rivers_language_fix_v1.0 [1.20.1].zip'
+        Copy-BaseRepairLiteral $cached $dest
+        if(-not (Test-BaseHash $cached $hash) -or -not (Test-BaseHash $dest $hash)){throw 'Falha: copia literal e SHA1.'}
+        Say 'AUTOTESTE BMC4 OK: nomes com colchetes e SHA1.'
+    } finally { [IO.Directory]::Delete($dir,$true) }
+}
 function Repair-BaseFiles([string]$Game,[switch]$AuditOnly){
     if(-not $AuditOnly -and @(Get-Process -Name java,javaw -ErrorAction SilentlyContinue).Count){throw 'Feche Minecraft antes do reparo BMC4.'}
     $rows=@(Read-BaseRepairLock)
@@ -32,15 +55,15 @@ function Repair-BaseFiles([string]$Game,[switch]$AuditOnly){
                 $cached=Join-Path $store $r.filename
                 $manual=Join-Path (Join-Path $env:USERPROFILE 'Downloads') $r.filename
                 if(-not (Test-BaseHash $cached $r.sha1)){
-                    if(Test-BaseHash $manual $r.sha1){Copy-Item -LiteralPath $manual -Destination $cached -Force}
+                    if(Test-BaseHash $manual $r.sha1){Copy-BaseRepairLiteral $manual $cached $true}
                     else {
                         $id=[long]$r.fileID
                         $url='https://edge.forgecdn.net/files/'+[long][math]::Floor($id/1000)+'/'+($id%1000).ToString('000')+'/'+[uri]::EscapeDataString($r.filename)
-                        $tmp="$cached.part"
+                        $tmp=Get-BaseRepairTempPath $store
                         # A restricted/unavailable file requires the official browser download.
                         Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $tmp -TimeoutSec 120
                         if(-not (Test-BaseHash $tmp $r.sha1)){throw 'SHA1 do download divergente.'}
-                        Move-Item -LiteralPath $tmp -Destination $cached -Force
+                        Copy-BaseRepairLiteral $tmp $cached $true
                     }
                 }
                 if(-not (Test-BaseHash $cached $r.sha1)){throw 'SHA1 do cache divergente.'}
@@ -54,7 +77,7 @@ function Repair-BaseFiles([string]$Game,[switch]$AuditOnly){
                     }
                 }
                 New-Item -ItemType Directory -Path $folder -Force | Out-Null
-                Copy-Item -LiteralPath $cached -Destination $dest
+                Copy-BaseRepairLiteral $cached $dest
                 if(-not (Test-BaseHash $dest $r.sha1)){Remove-Item -LiteralPath $dest -Force;throw 'SHA1 da copia divergente.'}
                 $status='RECUPERADO'
             }

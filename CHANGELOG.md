@@ -1,3 +1,10 @@
+# Adventure+ 2.0.1 — Resourcepack Fix
+
+- Corrige nomes com colchetes na recuperacao dos pacotes Stay Clear e Climate Rivers Language Fix.
+- Usa nome temporario seguro e copia literal, preservando a verificacao SHA1.
+- Adiciona autoteste de regressao para caminhos com colchetes.
+- Nenhuma alteracao na selecao de mods, shaders ou mundos.
+
 # Adventure+ 2.0.0 — Online Edition
 
 - Inicializador BAT permanente vinculado ao GitHub Releases.
