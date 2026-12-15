@@ -524,6 +524,7 @@ function Install-Shaders([string]$TargetGame,[switch]$All) {
 . (Join-Path $PSScriptRoot 'Repair-BaseFiles.ps1')
 
 if ($SelfTest) {
+    Test-BaseRepairPaths
     $baseRows=@(Read-BaseRepairLock)
     if($baseRows.Count -ne 8){throw 'Falha: lock de recuperacao BMC4.'}
     $items = @(Read-ModLock)
