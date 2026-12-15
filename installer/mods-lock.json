@@ -118,5 +118,15 @@
     "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
     "role": "core",
     "url": "https://modrinth.com/mod/create-repair/version/hpjarT3P"
+  },
+  {
+    "name": "World Host",
+    "slug": "world-host",
+    "projectID": 1070522,
+    "fileID": 6658865,
+    "version": "0.5.2",
+    "filename": "world-host-0.5.2+1.20.1-forge.jar",
+    "role": "core",
+    "url": "https://modrinth.com/mod/world-host/version/kQaptuIo"
   }
 ]
