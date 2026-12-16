@@ -1,0 +1,292 @@
+{
+  "collectedAt": "2026-12-16T17:14:33.802111+00:00",
+  "result": {
+    "lock": {
+      "name": "Create Repair",
+      "slug": "create-repair",
+      "projectID": 1477958,
+      "fileID": 7927972,
+      "version": "1.1.0",
+      "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+      "role": "core",
+      "url": "https://modrinth.com/mod/create-repair/version/hpjarT3P"
+    },
+    "local": {
+      "path": "create_repair-forge-1.20.1-1.1.0-all.jar",
+      "hashes": {
+        "sha1": "4b5a900a6fa2b31640cace7217a79ab5fa2ecb37",
+        "sha256": "f5f3533b67f4b2f345abfccdbaadb82ca82e26c24e6016a1a792f5f4daf33c34",
+        "sha512": "91dfad2821999a088067d77cb0af301ced001283fb04b4368ab85ba976dcf8004c53c15411f1a51088706e8f511bb0cd0bd4d20a9fab1b321b03f76185ee7a25"
+      },
+      "mods": [
+        {
+          "id": "create_repair",
+          "version": "1.1.0",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47.1.33,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20.1]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "create",
+              "mandatory": true,
+              "versionRange": "[6.0.8,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/91dfad2821999a088067d77cb0af301ced001283fb04b4368ab85ba976dcf8004c53c15411f1a51088706e8f511bb0cd0bd4d20a9fab1b321b03f76185ee7a25?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "environment": "client_and_server",
+        "id": "hpjarT3P",
+        "project_id": "G3K7UdxY",
+        "author_id": "SzUP1OhU",
+        "featured": false,
+        "name": "Create Repair 1.1.0",
+        "version_number": "1.1.0",
+        "changelog": "### Repaired\n- [Forge] Item capabilities being reset upon contraption serialization\n- Crash when using the latest version of Galosphere (also still compatible with older versions) [Fabric: not relevant yet but the same fix is already in place in the event that Galosphere backports 1.5.0 to Fabric 1.20.1 as well]\n\n### Fixed\n- [Forge] Update json url pointing at wrong url\n- [Forge] Certain bug fixes not being applied due to TFG removing their bug fix backports\n- [Fabric] Improve mixin loading performance by not checking for other mods at all: no one else seems to be backporting fixes there\n- Reduced memory footprint of disabled recipes",
+        "changelog_url": null,
+        "date_published": "2026-04-14T22:41:36.640640Z",
+        "downloads": 100,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "E3ln0KfW",
+            "hashes": {
+              "sha512": "91dfad2821999a088067d77cb0af301ced001283fb04b4368ab85ba976dcf8004c53c15411f1a51088706e8f511bb0cd0bd4d20a9fab1b321b03f76185ee7a25",
+              "sha1": "4b5a900a6fa2b31640cace7217a79ab5fa2ecb37"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-all.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+            "primary": true,
+            "size": 1260448,
+            "file_type": null
+          },
+          {
+            "id": "a1pZ4y6p",
+            "hashes": {
+              "sha512": "ba01d5eef1665c810643a95769357e125a6edd0970cfdba50859e4908906299cbe2f11f7f1e114a4e1de93b367a3c4efd0772ae584515c0b97fd99cb6d749aae",
+              "sha1": "e4ef8c6a5ed70c7a8c0e091ae98a2261138a6b24"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-javadoc.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-javadoc.jar",
+            "primary": false,
+            "size": 415970,
+            "file_type": "javadoc-jar"
+          },
+          {
+            "id": "pmEmDKlg",
+            "hashes": {
+              "sha512": "d777843cb77857b7aaf9ff6d38e31eaee94e0d8aeef6b955484a7d585bcc2e09695575a5859ecd68929dd5c07f1bce884d479f40d2cedf6a1b2b2f6217ce00db",
+              "sha1": "28a4b573682ddcf788075d56cbfd50b59b3af967"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-sources.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-sources.jar",
+            "primary": false,
+            "size": 582708,
+            "file_type": "sources-jar"
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "bxn6Iwdo",
+            "file_name": null,
+            "dependency_type": "required"
+          },
+          {
+            "version_id": null,
+            "project_id": "LNytGWDc",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    "modrinthPinned": {
+      "url": "https://api.modrinth.com/v2/version/hpjarT3P",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "environment": "client_and_server",
+        "id": "hpjarT3P",
+        "project_id": "G3K7UdxY",
+        "author_id": "SzUP1OhU",
+        "featured": false,
+        "name": "Create Repair 1.1.0",
+        "version_number": "1.1.0",
+        "changelog": "### Repaired\n- [Forge] Item capabilities being reset upon contraption serialization\n- Crash when using the latest version of Galosphere (also still compatible with older versions) [Fabric: not relevant yet but the same fix is already in place in the event that Galosphere backports 1.5.0 to Fabric 1.20.1 as well]\n\n### Fixed\n- [Forge] Update json url pointing at wrong url\n- [Forge] Certain bug fixes not being applied due to TFG removing their bug fix backports\n- [Fabric] Improve mixin loading performance by not checking for other mods at all: no one else seems to be backporting fixes there\n- Reduced memory footprint of disabled recipes",
+        "changelog_url": null,
+        "date_published": "2026-04-14T22:41:36.640640Z",
+        "downloads": 100,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "E3ln0KfW",
+            "hashes": {
+              "sha512": "91dfad2821999a088067d77cb0af301ced001283fb04b4368ab85ba976dcf8004c53c15411f1a51088706e8f511bb0cd0bd4d20a9fab1b321b03f76185ee7a25",
+              "sha1": "4b5a900a6fa2b31640cace7217a79ab5fa2ecb37"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-all.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+            "primary": true,
+            "size": 1260448,
+            "file_type": null
+          },
+          {
+            "id": "a1pZ4y6p",
+            "hashes": {
+              "sha512": "ba01d5eef1665c810643a95769357e125a6edd0970cfdba50859e4908906299cbe2f11f7f1e114a4e1de93b367a3c4efd0772ae584515c0b97fd99cb6d749aae",
+              "sha1": "e4ef8c6a5ed70c7a8c0e091ae98a2261138a6b24"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-javadoc.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-javadoc.jar",
+            "primary": false,
+            "size": 415970,
+            "file_type": "javadoc-jar"
+          },
+          {
+            "id": "pmEmDKlg",
+            "hashes": {
+              "sha512": "d777843cb77857b7aaf9ff6d38e31eaee94e0d8aeef6b955484a7d585bcc2e09695575a5859ecd68929dd5c07f1bce884d479f40d2cedf6a1b2b2f6217ce00db",
+              "sha1": "28a4b573682ddcf788075d56cbfd50b59b3af967"
+            },
+            "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/hpjarT3P/create_repair-forge-1.20.1-1.1.0-sources.jar",
+            "filename": "create_repair-forge-1.20.1-1.1.0-sources.jar",
+            "primary": false,
+            "size": 582708,
+            "file_type": "sources-jar"
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "bxn6Iwdo",
+            "file_name": null,
+            "dependency_type": "required"
+          },
+          {
+            "version_id": null,
+            "project_id": "LNytGWDc",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/1477958",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/1477958/files/7927972",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "modrinthProject": {
+      "url": "https://api.modrinth.com/v2/project/G3K7UdxY",
+      "status": 200,
+      "data": {
+        "client_side": "required",
+        "server_side": "required",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "environment": [
+          "client_and_server"
+        ],
+        "id": "G3K7UdxY",
+        "slug": "create-repair",
+        "project_type": "mod",
+        "team": "tYEJHzm1",
+        "organization": null,
+        "title": "Create Repair",
+        "description": "The Unofficial Create Patch: (mis)using mixin to bring applicable bugfixes from the 1.21.1+-exclusive Create patches to 1.20.1, because we love 1.20.1 in this house.",
+        "body": "# Create Repair\n**The Unofficial Create Community Patch**\n\nWhat's this? One word verb, Create style logo, yet another boring addon?  \nI mean yes, we don't add anything user-facing*; if we're boring, that means we're doing our job. It's also a love letter to the mod that brought me back into modded Minecraft and got me making mods; my repertoire mostly consists of bugfixes. Not vanilla bugs: bugs in mods I love, but that are unfortunately no longer maintained.  \nAnd this mod is no different. Create may have dropped support for 1.20.1, but give me the keys to the kingdom, and this version lives forever.\n\nSo what do we do?\n1. Fix 1.20.1-exclusive bugs.\n2. Backport Create's fixes for bugs that also affected 1.20.1.\n3. Backport new API.\n4. *Backport applicable compat recipes or small feature tweaks. Oops, it's user-facing after all.\n\nAll of the above are subject to the difficulty of actually implementing them, taking into account the invasiveness of the required changes: no update to Create Repair should break an addon, lest we saddle either Create, the addon, or both, with issue reports.  \n\nFor a full list of our backported fixes, tweaks, and more, check out our [Big List of Backports](https://github.com/VoidLeech/Repair/blob/mc1.20.1/forge/dev/REPAIRED.md).\n\nSome bugs require Fabric Mixin to fix, which for Forge can be provided by either Mixinbooster (recommended) or Sinytra Connector. As such, there is no hard dependency on either, but those fixes will be disabled if neither is present.\n\n### F.A.Q.\n**Q: Can this be used in my modpack?**  \n**A:** Yes, obviously.\n\n**Q: Does this conflict with other mods backporting specific fixes?**  \n**A:** It shouldn't. Throughout our (admittedly slow to get off the ground) initial development we've become aware of other mods that backported specific fixes (and got those released earlier). Should those mods be present, our implementation of the fix will not be applied, and we use relatively compatible mixins in case we missed one. If we've missed one where it results in incorrect behaviour (or worse), do please let us know.\n\n**Q: Will you port this to Minecraft version X.Y.Z?**  \n**A:** We might start a 1.21.1 branch when Create drops support for that eventually. Otherwise, no, We're simply too far behind for that to be viably maintained.\n\n**Q: Will you backport {feature from Create's next big content update}?**  \n**A:** No. If it's not something that you'd see in a patch version, you won't see it in Create Repair.\n\n**Q: Does this update at the same schedule as Create?**  \n**A:** No. If we fix something (in our own code or Create's) it'll be released relatively soon thereafter.",
+        "body_url": null,
+        "published": "2026-03-05T02:29:29.218552Z",
+        "updated": "2026-07-06T17:09:21.398025Z",
+        "approved": "2026-03-29T23:23:57.164740Z",
+        "queued": "2026-03-17T21:58:08.393132Z",
+        "status": "approved",
+        "requested_status": "approved",
+        "moderator_message": null,
+        "license": {
+          "id": "MIT",
+          "name": "MIT License",
+          "url": "https://github.com/VoidLeech/Repair/blob/mc1.20.1/forge/dev/LICENSE"
+        },
+        "downloads": 24479,
+        "followers": 23,
+        "categories": [
+          "optimization",
+          "utility"
+        ],
+        "additional_categories": [],
+        "loaders": [
+          "fabric",
+          "forge",
+          "neoforge"
+        ],
+        "versions": [
+          "vbrZfiyF",
+          "qZts3K0W",
+          "OYRcw3Bp",
+          "hpjarT3P",
+          "rtfygu3j",
+          "m4xKS8Xh",
+          "V9pkstvu",
+          "ttBcEhta",
+          "ZYziWrjj",
+          "jbgiqmqD",
+          "Cu8CVRG9",
+          "vad6B14j"
+        ],
+        "icon_url": "https://cdn.modrinth.com/data/G3K7UdxY/7d739c505593dffab69bf8aa7b38d923ea6656ec_96.webp",
+        "raw_icon_url": "https://cdn.modrinth.com/data/G3K7UdxY/7d739c505593dffab69bf8aa7b38d923ea6656ec.png",
+        "issues_url": "https://github.com/VoidLeech/Repair/issues",
+        "source_url": "https://github.com/VoidLeech/Repair",
+        "wiki_url": null,
+        "discord_url": null,
+        "donation_urls": [],
+        "gallery": [],
+        "color": 5132371,
+        "thread_id": "J8vWEFwp",
+        "monetization_status": "monetized"
+      }
+    }
+  }
+}

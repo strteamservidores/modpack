@@ -1,0 +1,1007 @@
+{
+  "collectedAt": "2026-12-16T17:14:30.627904+00:00",
+  "result": {
+    "query": "ChatAnimation",
+    "search": {
+      "url": "https://api.modrinth.com/v2/search?query=ChatAnimation&limit=5",
+      "status": 200,
+      "data": {
+        "hits": [
+          {
+            "project_id": "eu3Ev718",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "compatibility-layer-for-voicemessages-and-chatanimation",
+            "author": "konstasiil",
+            "author_id": "AG8jhb0o",
+            "organization": null,
+            "organization_id": null,
+            "title": "Compatibility layer for VoiceMessages and ChatAnimation",
+            "description": "It makes VoiceMessages and ChatAnimation mods compatible",
+            "categories": [
+              "fabric",
+              "utility"
+            ],
+            "display_categories": [
+              "fabric",
+              "utility"
+            ],
+            "versions": [
+              "26.1.2"
+            ],
+            "downloads": 383,
+            "follows": 5,
+            "icon_url": "https://cdn.modrinth.com/data/eu3Ev718/ceeab485c5d24ae11dcd349982983756a841f553_96.webp",
+            "date_created": "2026-05-22T01:35:36.454323+00:00",
+            "date_modified": "2026-05-18T15:56:06.332086+00:00",
+            "latest_version": "lp8apvHk",
+            "license": "MIT",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 3551526
+          },
+          {
+            "project_id": "DnNYdJsx",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "chatanimation",
+            "author": "Ezzenix",
+            "author_id": "rIONgQzm",
+            "organization": null,
+            "organization_id": null,
+            "title": "Chat Animation [Smooth Chat]",
+            "description": "Makes chat messages appear with a smooth animation.",
+            "categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "neoforge",
+              "quilt",
+              "social",
+              "utility"
+            ],
+            "display_categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "neoforge",
+              "quilt",
+              "social"
+            ],
+            "versions": [
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3",
+              "26.4"
+            ],
+            "downloads": 25534032,
+            "follows": 2524,
+            "icon_url": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+            "date_created": "2023-07-22T22:18:14.847800+00:00",
+            "date_modified": "2026-12-14T14:06:40.025451+00:00",
+            "latest_version": "v5lyXvyS",
+            "license": "MIT",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/DnNYdJsx/images/e6e59f7d4eccfda4d3d9be80900256afa91b5f11_350.webp",
+              "https://cdn.modrinth.com/data/DnNYdJsx/images/2cf50766cb0c983c2dc4290e86a5bb58f1113d85.gif"
+            ],
+            "featured_gallery": "https://cdn.modrinth.com/data/DnNYdJsx/images/fd431cb3c6f7b0ac326f4ca861311cce7bb8c37d.gif",
+            "color": 3287838
+          }
+        ],
+        "offset": 0,
+        "limit": 5,
+        "total_hits": 2
+      }
+    },
+    "projects": [
+      {
+        "hit": {
+          "project_id": "eu3Ev718",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "compatibility-layer-for-voicemessages-and-chatanimation",
+          "author": "konstasiil",
+          "author_id": "AG8jhb0o",
+          "organization": null,
+          "organization_id": null,
+          "title": "Compatibility layer for VoiceMessages and ChatAnimation",
+          "description": "It makes VoiceMessages and ChatAnimation mods compatible",
+          "categories": [
+            "fabric",
+            "utility"
+          ],
+          "display_categories": [
+            "fabric",
+            "utility"
+          ],
+          "versions": [
+            "26.1.2"
+          ],
+          "downloads": 383,
+          "follows": 5,
+          "icon_url": "https://cdn.modrinth.com/data/eu3Ev718/ceeab485c5d24ae11dcd349982983756a841f553_96.webp",
+          "date_created": "2026-05-22T01:35:36.454323+00:00",
+          "date_modified": "2026-05-18T15:56:06.332086+00:00",
+          "latest_version": "lp8apvHk",
+          "license": "MIT",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [],
+          "gallery": [],
+          "featured_gallery": null,
+          "color": 3551526
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/eu3Ev718",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "26.1.2"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "eu3Ev718",
+            "slug": "compatibility-layer-for-voicemessages-and-chatanimation",
+            "project_type": "mod",
+            "team": "irSTBytW",
+            "organization": null,
+            "title": "Compatibility layer for VoiceMessages and ChatAnimation",
+            "description": "It makes VoiceMessages and ChatAnimation mods compatible",
+            "body": "Fixes voice messages not displaying in chat when **Chat Animation [Smooth Chat]** has `removeMessageIndicator` enabled. Without this fix, Voice Messages show only the player's name instead of the playback widget.\n\n**How it works:** ChatAnimation nulls the `GuiMessageTag` on every chat line, which VoiceMessages relies on to identify and render voice messages. This mod intercepts `GuiMessage.Line.tag()` and preserves VoiceMessage tags, allowing the playback UI to render correctly.\n\n**Requirements:**\n- Fabric API\n- VoiceMessages\n- Chat Animation [Smooth Chat]",
+            "body_url": null,
+            "published": "2026-05-18T15:13:57.405284Z",
+            "updated": "2026-05-18T15:56:07.405894Z",
+            "approved": "2026-05-22T01:35:36.454323Z",
+            "queued": "2026-05-20T05:44:17.647449Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "MIT",
+              "name": "MIT License",
+              "url": null
+            },
+            "downloads": 387,
+            "followers": 5,
+            "categories": [
+              "utility"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "fabric"
+            ],
+            "versions": [
+              "lp8apvHk"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/eu3Ev718/ceeab485c5d24ae11dcd349982983756a841f553_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/eu3Ev718/ceeab485c5d24ae11dcd349982983756a841f553.jpeg",
+            "issues_url": "https://docs.google.com/forms/d/e/1FAIpQLSc1LY9FQPN4dsckIcOFvWscp14h4vxeCeJF-KAumdFluoA2-Q/viewform?usp=sharing&ouid=118251663204863459510",
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [],
+            "color": 3551526,
+            "thread_id": "hUXoyMT9",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/eu3Ev718/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      },
+      {
+        "hit": {
+          "project_id": "DnNYdJsx",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "chatanimation",
+          "author": "Ezzenix",
+          "author_id": "rIONgQzm",
+          "organization": null,
+          "organization_id": null,
+          "title": "Chat Animation [Smooth Chat]",
+          "description": "Makes chat messages appear with a smooth animation.",
+          "categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "neoforge",
+            "quilt",
+            "social",
+            "utility"
+          ],
+          "display_categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "neoforge",
+            "quilt",
+            "social"
+          ],
+          "versions": [
+            "1.20",
+            "1.20.1",
+            "1.20.2",
+            "1.20.3",
+            "1.20.4",
+            "1.20.5",
+            "1.20.6",
+            "1.21",
+            "1.21.1",
+            "1.21.10",
+            "1.21.11",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3",
+            "26.4"
+          ],
+          "downloads": 25534032,
+          "follows": 2524,
+          "icon_url": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+          "date_created": "2023-07-22T22:18:14.847800+00:00",
+          "date_modified": "2026-12-14T14:06:40.025451+00:00",
+          "latest_version": "v5lyXvyS",
+          "license": "MIT",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/DnNYdJsx/images/e6e59f7d4eccfda4d3d9be80900256afa91b5f11_350.webp",
+            "https://cdn.modrinth.com/data/DnNYdJsx/images/2cf50766cb0c983c2dc4290e86a5bb58f1113d85.gif"
+          ],
+          "featured_gallery": "https://cdn.modrinth.com/data/DnNYdJsx/images/fd431cb3c6f7b0ac326f4ca861311cce7bb8c37d.gif",
+          "color": 3287838
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/DnNYdJsx",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3",
+              "26.4"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "DnNYdJsx",
+            "slug": "chatanimation",
+            "project_type": "mod",
+            "team": "Br8ag3JQ",
+            "organization": null,
+            "title": "Chat Animation [Smooth Chat]",
+            "description": "Makes chat messages appear with a smooth animation.",
+            "body": "# ✨ Chat Animation\n\n* Improves chat visuals by adding smooth animations.\n* Optionally removes the message indicator line to the left of messages.\n* Configuring the mod on Fabric is possible with [Mod Menu](https://modrinth.com/mod/modmenu).\n\n<div>\n  <a href=\"https://modrinth.com/mod/chatanimation/versions?l=fabric\">\n    <img alt=\"Fabric downloads\" height=\"54\" src=\"https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2F%40intergrav%2Fdevins-badges%403%2Fassets%2Fcozy%2Fsupported%2Ffabric_vector.svg&amp;n=-1\">\n  </a>\n  <a href=\"https://modrinth.com/mod/chatanimation/versions?l=neoforge\">\n    <img alt=\"NeoForge downloads\" height=\"54\" src=\"https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FHyperbole-Devs%2Fvectors%40neoforge_badges%2Fassets%2Fcozy%2Fsupported%2Fneoforge_vector.svg&amp;n=-1\">\n  </a>\n  <a href=\"https://modrinth.com/mod/chatanimation/versions?l=forge\">\n    <img alt=\"Forge downloads\" height=\"54\" src=\"https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FHyperbole-Devs%2Fvectors%40neoforge_badges%2Fassets%2Fcozy%2Fsupported%2Fforge_vector.svg&amp;n=-1\">\n  </a>\n</div>\n\n<br>\n\n<img width=\"80%\" src=\"https://cdn.modrinth.com/data/DnNYdJsx/images/fd431cb3c6f7b0ac326f4ca861311cce7bb8c37d.gif\"></img>\n\n<img width=\"80%\" src=\"https://cdn.modrinth.com/data/DnNYdJsx/images/e6e59f7d4eccfda4d3d9be80900256afa91b5f11.png\"></img>\n\n<br>\n\nCheck out my other mod: [Smooth Gui](https://modrinth.com/mod/smooth-gui)",
+            "body_url": null,
+            "published": "2023-07-21T14:57:05.865819Z",
+            "updated": "2026-12-14T14:06:41.059235Z",
+            "approved": "2023-07-22T22:18:14.847800Z",
+            "queued": "2023-07-21T15:04:54.340649Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "MIT",
+              "name": "MIT License",
+              "url": null
+            },
+            "downloads": 25558897,
+            "followers": 2526,
+            "categories": [
+              "decoration",
+              "social"
+            ],
+            "additional_categories": [
+              "utility"
+            ],
+            "loaders": [
+              "fabric",
+              "forge",
+              "neoforge",
+              "quilt"
+            ],
+            "versions": [
+              "L6DH46oI",
+              "K0QOzLWH",
+              "xp586oTm",
+              "hn2TlcOt",
+              "O4wSETwq",
+              "UFrXjD4k",
+              "zc9Rcf4k",
+              "5Psd54ot",
+              "fWzIG3Oc",
+              "We04oEm9",
+              "e6dW3xce",
+              "b0iDbivu",
+              "TSTUdvfn",
+              "KomdbWhV",
+              "lRlE1bHy",
+              "4ijlWwUt",
+              "5Oi08l10",
+              "fL49cJHe",
+              "yQsud7tN",
+              "atsFATtj",
+              "jd35SzOM",
+              "KJiNFdpz",
+              "rNM9edAp",
+              "fo7IaI89",
+              "mezhyzfP",
+              "woUsrE23",
+              "v4EdgrIw",
+              "7ClNJHLc",
+              "k4h7Rcoa",
+              "MdhlSl4K",
+              "kByLR9jH",
+              "akCiimE9",
+              "wrdUf7sL",
+              "Rdqf3b0z",
+              "NarV83Ak",
+              "Lta7akYi",
+              "dRlpQfPZ",
+              "SvPIrJqk",
+              "U1Fqx9sD",
+              "H6PI3bwC",
+              "B33nGyhB",
+              "8nZojAG3",
+              "owjea4Nl",
+              "w0nS5u5k",
+              "kP2ZrGUz",
+              "254K1yYH",
+              "x0oEkT7o",
+              "V5qqdnk8",
+              "Neol7G6v",
+              "WVBjDAMV",
+              "CeaeU2n7",
+              "wxqV9BRO",
+              "N7WGsIjj",
+              "QatoNXRQ",
+              "zdIHnzCy",
+              "RC0gGjV3",
+              "vtSSwzOZ",
+              "wdJ5aky6",
+              "3tViav0o",
+              "k5Z7jRnn",
+              "T9cphnuT",
+              "1oNX20Rg",
+              "RT4PqcOH",
+              "X0L5AXze",
+              "hYuW6nln",
+              "BU0JIenc",
+              "Lby19idu",
+              "YfHmDf3l",
+              "T6ut1keW",
+              "uh2IvKsf",
+              "AtSRYPIA",
+              "srBxieaS",
+              "fYKnyGUq",
+              "7UGcRlKL",
+              "CtpnaCKm",
+              "aBaKcplR",
+              "jOa0L5FT",
+              "wC0uTsko",
+              "4jzApw0F",
+              "i83tCBdo",
+              "bJ7ZU6M4",
+              "AT0F07Nb",
+              "JqWU6GbR",
+              "p9oQ1Y9g",
+              "2paTHChR",
+              "ktSRZkTk",
+              "tEATfYJU",
+              "5UDZEkBf",
+              "ff0shxBy",
+              "pchiK3eh",
+              "ksz2RCZa",
+              "8A1r4n9a",
+              "XkG2PRPV",
+              "sQNw5qZE",
+              "1UYLb7B9",
+              "M203INZ9",
+              "ITO9nVyQ",
+              "uBrsOXco",
+              "L1LOyDbJ",
+              "Jl4ZCSI2",
+              "sFxwDCnZ",
+              "32GnOT7z",
+              "UUIE7BWd",
+              "iVqHDScp",
+              "zbvXFs0t",
+              "dQkDIi4T",
+              "Z7xdeBFg",
+              "r5X42Lqw",
+              "lCrqE5eD",
+              "Gm0xGCXK",
+              "knLXls3c",
+              "AkJNIacm",
+              "fTHsrovM",
+              "xJsBO5Op",
+              "cc1Dn7KO",
+              "EER5omLM",
+              "InrAnJPG",
+              "NBSjVgKc",
+              "J7kQ5cFj",
+              "UtYP1YrA",
+              "4BPCIXJX",
+              "uDZfWFpl",
+              "JzERKvQK",
+              "ukkE0hX0",
+              "r6EvRQsL",
+              "uiCgN1dA",
+              "c9H0Wo6f",
+              "pwKZjoru",
+              "NmhpFHuQ",
+              "gOPR8mye",
+              "NOpuvK7p",
+              "ZtA3XfAI",
+              "zW6L6hxq",
+              "dXVWAQA6",
+              "Cq4oMaWR",
+              "nsuK1Q5K",
+              "rAIzXsza",
+              "T0fvJToh",
+              "W4YUdaiA",
+              "ekwnpoxo",
+              "D92QJNCC",
+              "drdD9AOq",
+              "5u8NFU0S",
+              "ojXoOTzF",
+              "ObpFSVJe",
+              "o5ThGNwe",
+              "8ItIUmiw",
+              "Rwa5CSn5",
+              "73YA7vHa",
+              "mM7OOjKr",
+              "t8rpkA81",
+              "3Z9LNbKL",
+              "jNSwlO7M",
+              "ZH2jd6uh",
+              "bWdLjgOP",
+              "abeyqSYC",
+              "aAC6oPXe",
+              "dpF6ATud",
+              "wMNtUrwO",
+              "N8q85fiD",
+              "87sQXmCb",
+              "QZcotIcS",
+              "SI6VIHkJ",
+              "aeGcn4NZ",
+              "rOIJEH90",
+              "uOctj1PP",
+              "NO088RCu",
+              "sRAWVgYL",
+              "s3WrTq57",
+              "FVm7HhuB",
+              "2cKxkqdt",
+              "Cd7yymPi",
+              "nLUprksw",
+              "bQIR5PI5",
+              "fa3CWwH7",
+              "tEcOVELg",
+              "lNT0JSQE",
+              "j0aC7G6l",
+              "3EIaI2Qm",
+              "Y2gh0ZXv",
+              "3NP0vUAt",
+              "cdZEpXUP",
+              "WMqJZ7oE",
+              "swYd0wqq",
+              "6gIDNsVt",
+              "bdetJjLK",
+              "e335UeRs",
+              "UDkZRIuc",
+              "1tw7Bpk9",
+              "lQB36bbk",
+              "EbJQzzUb",
+              "R0qgGab7",
+              "v5lyXvyS"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/DnNYdJsx/4154f54572a943b2b25ac9a1dd8c611a52dd7763.png",
+            "issues_url": "https://github.com/Ezzenix/ChatAnimation/issues",
+            "source_url": "https://github.com/Ezzenix/ChatAnimation",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/DnNYdJsx/images/fd431cb3c6f7b0ac326f4ca861311cce7bb8c37d.gif",
+                "raw_url": "https://cdn.modrinth.com/data/DnNYdJsx/images/fd431cb3c6f7b0ac326f4ca861311cce7bb8c37d.gif",
+                "featured": true,
+                "title": "Preview",
+                "description": null,
+                "created": "2026-07-05T15:48:20.377126Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/DnNYdJsx/images/e6e59f7d4eccfda4d3d9be80900256afa91b5f11_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/DnNYdJsx/images/e6e59f7d4eccfda4d3d9be80900256afa91b5f11.png",
+                "featured": false,
+                "title": "Settings",
+                "description": null,
+                "created": "2026-07-05T15:54:40.776776Z",
+                "ordering": 1
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/DnNYdJsx/images/2cf50766cb0c983c2dc4290e86a5bb58f1113d85.gif",
+                "raw_url": "https://cdn.modrinth.com/data/DnNYdJsx/images/2cf50766cb0c983c2dc4290e86a5bb58f1113d85.gif",
+                "featured": false,
+                "title": "Preview",
+                "description": null,
+                "created": "2026-07-05T15:39:05.973805Z",
+                "ordering": 2
+              }
+            ],
+            "color": 3287838,
+            "thread_id": "DnNYdJsx",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/DnNYdJsx/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "NO088RCu",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.3.6",
+              "version_number": "1.3.6+forge-1.20.1",
+              "changelog": "- Add 26.4 support",
+              "changelog_url": null,
+              "date_published": "2026-12-14T14:06:35.080093Z",
+              "downloads": 1293,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "aQ1QLh0f",
+                  "hashes": {
+                    "sha1": "4ba7e93d90c0de63f6765a667fa699ac6fa348d0",
+                    "sha512": "ecb6d0b89da6f59a2bbce0cd36a738bf366af8f009bc85f4f653ea9eb55ffe5cea5e74254f7b1f4dd46d2fc03d06728b919e1b16767b2195b399d7b35cf6a8e7"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/NO088RCu/chatanimation-forge-1.3.6%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.3.6+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1060292,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "rAIzXsza",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.3.5",
+              "version_number": "1.3.5+forge-1.20.1",
+              "changelog": "- Add Italian translation ([#35](https://github.com/Ezzenix/ChatAnimation/pull/35))\n- Add Azerbaijani translation ([#36](https://github.com/Ezzenix/ChatAnimation/pull/36))\n- Add Argentine Spanish translation ([#37](https://github.com/Ezzenix/ChatAnimation/pull/37))\n- Fix reference map could not be read warning in logs",
+              "changelog_url": null,
+              "date_published": "2026-10-16T11:50:34.350161Z",
+              "downloads": 35961,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "BwUXbhKE",
+                  "hashes": {
+                    "sha512": "0790ff9de9b3b420934cca80d379b4ab13a52988953a6190be3a4fe806922324549b1313b3061f9833c82c800e700222c1c99d42d65c797b668dec3074ee6063",
+                    "sha1": "814537aa51bfe0446f50ac466f6935a5f80c2b22"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/rAIzXsza/chatanimation-forge-1.3.5%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.3.5+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1068918,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "fTHsrovM",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.3.4",
+              "version_number": "1.3.4+forge-1.20.1",
+              "changelog": "- Fix crash on Forge 1.21",
+              "changelog_url": null,
+              "date_published": "2026-10-05T14:12:57.176984Z",
+              "downloads": 9150,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "MSF2pfi4",
+                  "hashes": {
+                    "sha1": "0de86b4545b00dc0d06dd5c11d053279b0133523",
+                    "sha512": "26bae3059f12268ccd34c7c766be55ab1c3c726d7b5b117d59cba099e1b4ae11528244b67c2603f9f3f269f73a6e02c1d35444e95c6bad9f23ccb7e8da16b0da"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/fTHsrovM/chatanimation-forge-1.3.4%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.3.4+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1067562,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "i83tCBdo",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.3.3",
+              "version_number": "1.3.3+forge-1.20.1",
+              "changelog": "- Add 26.3 support\n- Make unused options hidden in the config screen when their required option is not enabled\n- Add Turkish translation ([#33](https://github.com/Ezzenix/ChatAnimation/pull/33))",
+              "changelog_url": null,
+              "date_published": "2026-09-17T11:10:06.488454Z",
+              "downloads": 15392,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "7MJWXCWl",
+                  "hashes": {
+                    "sha1": "c212037fdec51ac9d5c5e326261e7de880785759",
+                    "sha512": "f7c02548091659fe77db5486b95ef195f7b3165e7ff0812b45390d6d60cfc6054c85adae7f84a5f6e784d0ea52c27111f4babe91d4e3c673642fb1eaf954e456"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/i83tCBdo/chatanimation-forge-1.3.3%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.3.3+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1067270,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "RT4PqcOH",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.3.0",
+              "version_number": "1.3.0+forge-1.20.1",
+              "changelog": "- New config screen.\n- Opacity uses time instead of ticks. No longer limited to 20 fps.",
+              "changelog_url": null,
+              "date_published": "2026-07-05T16:03:21.487715Z",
+              "downloads": 489941,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "glBrQOPl",
+                  "hashes": {
+                    "sha1": "88f6f48b3d18c8195b8de8313ad70c5ea6a64a22",
+                    "sha512": "82c1567d6ff0c28f389c37fa2a8fb19f76c0bc26082c8c955cc01b8e1e385bab90e463d8612021d5a5116705730539d87116cd6a5a4398caa4e17bc4f4c99025"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/RT4PqcOH/chatanimation-forge-1.3.0%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.3.0+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1031906,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "wxqV9BRO",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "1.2.0 for Forge 1.20.1",
+              "version_number": "1.2.0+forge-1.20.1",
+              "changelog": "- Opacity fading for all versions\n- Improved configuration screen",
+              "changelog_url": null,
+              "date_published": "2026-06-27T17:32:42.646292Z",
+              "downloads": 8447,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "3ElDHYy3",
+                  "hashes": {
+                    "sha1": "698aed42db3957d4149d7bdd9227d8f9b68e6b5d",
+                    "sha512": "7f7e4d1db59dde830034537cfb96d76c2e3152ce532797f2039864bfdb4084a35b4edc6e1198852b90223bfef51b523183a1ee0b2e6d0b0d7fb8bf24937732f7"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/wxqV9BRO/chatanimation-forge-1.2.0%2Bmc1.20.1.jar",
+                  "filename": "chatanimation-forge-1.2.0+mc1.20.1.jar",
+                  "primary": true,
+                  "size": 1014815,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "wrdUf7sL",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "Chat Animation 1.1.4",
+              "version_number": "1.1.4",
+              "changelog": "- Better compatibility with other mods\n- Support for Minecraft 26.2\n- Opacity fade (only in 26.1+)",
+              "changelog_url": null,
+              "date_published": "2026-06-25T16:11:54.719552Z",
+              "downloads": 3445,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "IYBuWarh",
+                  "hashes": {
+                    "sha512": "4620abc59fca080890bce89014e1a13af129a537cc7787056c058b45e910e5f852413d39d560009efae2e15d42f86b7ccc802cdae59f1276ea566643b987f037",
+                    "sha1": "d3ba8c72a6288238fe986863caff75253c220cff"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/wrdUf7sL/chatanimation-forge-1.20.1-1.1.4.jar",
+                  "filename": "chatanimation-forge-1.20.1-1.1.4.jar",
+                  "primary": true,
+                  "size": 1016559,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "jd35SzOM",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "Chat Animation 1.1.3",
+              "version_number": "1.1.3",
+              "changelog": "No changelog was specified.",
+              "changelog_url": null,
+              "date_published": "2025-12-12T20:29:26.552168Z",
+              "downloads": 833558,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "B8cNGMDE",
+                  "hashes": {
+                    "sha512": "973e5bd0c0f701022ccca2bd0c86ce756ec54be59c5b2697f01d26a6ca01dadf656208d971ff3659500aaef360e47c5df700221a528b839b2d9594d41db07623",
+                    "sha1": "60f1673f321534a6eb8ce1250cd0f221209daf8b"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/jd35SzOM/chatanimation-forge-1.20.1-1.1.3.jar",
+                  "filename": "chatanimation-forge-1.20.1-1.1.3.jar",
+                  "primary": true,
+                  "size": 381473,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "5Oi08l10",
+              "project_id": "DnNYdJsx",
+              "author_id": "rIONgQzm",
+              "featured": false,
+              "name": "Chat Animation 1.1.2",
+              "version_number": "1.1.2",
+              "changelog": "Compatible with java 17",
+              "changelog_url": null,
+              "date_published": "2025-12-09T22:03:00.980930Z",
+              "downloads": 3159,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "uRn6Xnbh",
+                  "hashes": {
+                    "sha512": "c70a5618df97a6abe2cd3e65bdee6631a8505502c28d26e41515d2f39d2d41dccd8a989a72c821dbb12f0874892ee83b992860123a9dcef501bc9caa427829cf",
+                    "sha1": "d5bd19e7164a94309529895e3040fc9a9fe67efe"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/5Oi08l10/chatanimation-forge-1.20.1-1.1.2.jar",
+                  "filename": "chatanimation-forge-1.20.1-1.1.2.jar",
+                  "primary": true,
+                  "size": 381464,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "environment": "client_only",
+          "id": "NO088RCu",
+          "project_id": "DnNYdJsx",
+          "author_id": "rIONgQzm",
+          "featured": false,
+          "name": "1.3.6",
+          "version_number": "1.3.6+forge-1.20.1",
+          "changelog": "- Add 26.4 support",
+          "changelog_url": null,
+          "date_published": "2026-12-14T14:06:35.080093Z",
+          "downloads": 1293,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "aQ1QLh0f",
+              "hashes": {
+                "sha1": "4ba7e93d90c0de63f6765a667fa699ac6fa348d0",
+                "sha512": "ecb6d0b89da6f59a2bbce0cd36a738bf366af8f009bc85f4f653ea9eb55ffe5cea5e74254f7b1f4dd46d2fc03d06728b919e1b16767b2195b399d7b35cf6a8e7"
+              },
+              "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/NO088RCu/chatanimation-forge-1.3.6%2Bmc1.20.1.jar",
+              "filename": "chatanimation-forge-1.3.6+mc1.20.1.jar",
+              "primary": true,
+              "size": 1060292,
+              "file_type": null
+            }
+          ],
+          "dependencies": []
+        }
+      }
+    ]
+  }
+}

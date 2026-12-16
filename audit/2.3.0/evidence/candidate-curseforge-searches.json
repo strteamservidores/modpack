@@ -1,0 +1,51 @@
+[
+  {
+    "query": "skinrestorer",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=skinrestorer&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "naturalist",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=naturalist&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "betterf3",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=betterf3&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "chatanimation",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=chatanimation&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "simply-swords",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=simply-swords&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "veinminer",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=veinminer&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "query": "cape-provider",
+    "response": {
+      "url": "https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=cape-provider&gameVersion=1.20.1&modLoaderType=1",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+]

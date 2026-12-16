@@ -1,0 +1,251 @@
+{
+  "criticalMods": [
+    {
+      "filename": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "irons_lib-1.20.1-2.4.0.jar",
+      "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "voicechat-forge-1.20.1-2.6.24.jar",
+      "sha256": "27836959ce2d5b6879cb9dc2b9a698fa7434c8641e46290e98fd8641b732dc4a",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "lootr-forge-1.20-0.7.35.94.jar",
+      "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "create-1.20.1-6.0.8.jar",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "ARACHNID-2.0.0.jar",
+      "sha256": "45b2e0afe17cb31b21f9788383a76f8a687a313107ab811b03e58f784d59b2a2",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+      "sha256": "f5f3533b67f4b2f345abfccdbaadb82ca82e26c24e6016a1a792f5f4daf33c34",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "world-host-0.5.2+1.20.1-forge.jar",
+      "sha256": "c8d64ebf2656e351ff1d76d90e4559d4195696d04db406fa8fb7776c51ddb4a2",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "snapshotHashMatches": true
+    },
+    {
+      "filename": "dynamic-fps-3.9.5+minecraft-1.20.0-forge.jar",
+      "sha256": "181cb447aeceeab8908a31bb3b43d880134c94a8ca6d2723090bd4f5bd4f01a3",
+      "snapshotHashMatches": true
+    }
+  ],
+  "r0": [
+    {
+      "path": "justenoughbreeding-forge-1.20.x-1.4.1.jar",
+      "mods": [
+        {
+          "id": "justenoughbreeding",
+          "version": "1.4.1",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[46,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20, 1.20.2)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "jei",
+              "mandatory": false,
+              "versionRange": "[15.20,)",
+              "ordering": "NONE",
+              "side": "CLIENT"
+            }
+          ]
+        }
+      ],
+      "hashes": {
+        "sha1": "9fa109e39629d7856a24fff7b5a995b6b93b975b",
+        "sha256": "204b2d2d22220f6e563ebcfb91442044fb7f5402f0d70f0c458d1191c128a042",
+        "sha512": "ee144372b7f662ba12ffdc55aac315f178ca551d39548c5b18552bdb445352122facc304b7ee49405158bc020e8a8c6cd86ba7795376680ec212175b96a611ef"
+      }
+    }
+  ],
+  "stabilityDatapacks": [
+    {
+      "path": "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip",
+      "hashes": {
+        "sha1": "6864386d7517a9642d5cd50ded89a6333e7d9c51",
+        "sha256": "371d28edca0a85e1be155b67b66211db25bb6c9cf2595bbaf761ea6290d2125a",
+        "sha512": "91fa438435c24da391fa14f6b3b830836b790586b09f960f66f61a7a516ecfa52f88596e02d332e2821f7d9b81170963286bd4c6b7429ab3dee55b0cddd97d37"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/Quark_Corundumless_Corundum.zip",
+      "hashes": {
+        "sha1": "454ac5326ea198ef00cb1c19e7eac68e068a3fa4",
+        "sha256": "1c00826f7a8528a8e62a33e2a5c900b18864b71ca1ec41f7149a1a66e38e0c62",
+        "sha512": "615ada482772d4c2ce542b405608eb1b49e7868ba3a6560329d8a0368b14fb43970f78e9c1e2cc9ae7ef7dc2d1178d00729a7dc5d70a6b51b3413cece9d10d57"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/Scaring_The_Scarecrows_1.20.1.zip",
+      "hashes": {
+        "sha1": "7d37d59ca7418ce5703a95749d0f8a6049b14b27",
+        "sha256": "c6c95c909165f5e92e1066364e1d00dfbd1378c36e9b1e03ed682e59c4c984e9",
+        "sha512": "b8aca866ca1380015b9850128943b25171fd26f89761029e1d0f7b420e488f45b5da6bc0dc22053d2a415de23ac939cbd9b9bf447bf2779ea8f3175cae890e5a"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/Supplementaries Compat 1.0.zip",
+      "hashes": {
+        "sha1": "249a26f4e962900da074813ae9694b73c1700ea4",
+        "sha256": "dd143d13e92b7ae7ecfffe7acdb38e0aefb50ba3ed7d596a80c07a27ba469c3d",
+        "sha512": "81d88c5b93139e32c3515656ed1f1838025a37c69d4972dfe92f93f9fffbba57bde5d91a7975c997e9358568cf089ee0da5e0e42afb1e7c32d731d84a28f6099"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/VB-MobVariantCompat1.4.1.zip",
+      "hashes": {
+        "sha1": "38d4d0c8720bdcc72ebbc991676aaab8af505a58",
+        "sha256": "bfc70ba64e5f037b539b027de2ef5776b272f9df01dcc0af7c42b848cf0182fb",
+        "sha512": "e54b1e4bb4a5e07f053420285d9b0829d978f69958c71b005cdabca9b016c353764dc45982abc219ddb0fb65fd156c48d91d5de9c34c7c4819e2e523743a6b5a"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/zz_AdventurePlus_Stability_Recipes_R3.zip",
+      "hashes": {
+        "sha1": "5c71303bb238f7a5a269fc464aeb2994b1236b50",
+        "sha256": "8d4bc5506b7c0bb17a1faab3027c739dee67a03d2c1ac6120c5fb7e39d1e95cf",
+        "sha512": "31f442fcadfd66f78fb507566e5d8c2fb10eed7d8057486c5802c68758949eda3b13729aa486391f059d4eef3214d9f15ff5904708ae7844b1848fc79167a806"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/zzz_AdventurePlus_Stability_R4.zip",
+      "hashes": {
+        "sha1": "567790151d722cd7214c9e4123a2b103f40fe672",
+        "sha256": "226fd6c59a4f5db07d9fe6baa0e1c81cc43c73b866aa58960003c36fe0a2be9b",
+        "sha512": "a2773054dd081e01eee6ef4bbf2414811c062bdf04e0ec8163618026c467f3399ac1c3764c288f418ab26ebf24354a41a2a2a94d457aa203a8b975cf84b8369b"
+      }
+    },
+    {
+      "path": "config/paxi/datapacks/zzzz_AdventurePlus_Stability_Residual.zip",
+      "hashes": {
+        "sha1": "c423789f3dfc16c70492eb413dc1620fa2c28e93",
+        "sha256": "e4d47197ec13183f45c2470c0ab3a7f88c67ac56fb89f1defcf9f1511d7661a7",
+        "sha512": "cdb1c5a29fc06b5f4865a14a7b3882f7c701201a55ff1db088daa79f81cf0012799f0dfce2bbd1122d193d9352c5ebb9d8c2282c7e498e349f1a9716ff48d0f5"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip",
+      "hashes": {
+        "sha1": "6864386d7517a9642d5cd50ded89a6333e7d9c51",
+        "sha256": "371d28edca0a85e1be155b67b66211db25bb6c9cf2595bbaf761ea6290d2125a",
+        "sha512": "91fa438435c24da391fa14f6b3b830836b790586b09f960f66f61a7a516ecfa52f88596e02d332e2821f7d9b81170963286bd4c6b7429ab3dee55b0cddd97d37"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/Quark_Corundumless_Corundum.zip",
+      "hashes": {
+        "sha1": "454ac5326ea198ef00cb1c19e7eac68e068a3fa4",
+        "sha256": "1c00826f7a8528a8e62a33e2a5c900b18864b71ca1ec41f7149a1a66e38e0c62",
+        "sha512": "615ada482772d4c2ce542b405608eb1b49e7868ba3a6560329d8a0368b14fb43970f78e9c1e2cc9ae7ef7dc2d1178d00729a7dc5d70a6b51b3413cece9d10d57"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/Scaring_The_Scarecrows_1.20.1.zip",
+      "hashes": {
+        "sha1": "7d37d59ca7418ce5703a95749d0f8a6049b14b27",
+        "sha256": "c6c95c909165f5e92e1066364e1d00dfbd1378c36e9b1e03ed682e59c4c984e9",
+        "sha512": "b8aca866ca1380015b9850128943b25171fd26f89761029e1d0f7b420e488f45b5da6bc0dc22053d2a415de23ac939cbd9b9bf447bf2779ea8f3175cae890e5a"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/Supplementaries Compat 1.0.zip",
+      "hashes": {
+        "sha1": "249a26f4e962900da074813ae9694b73c1700ea4",
+        "sha256": "dd143d13e92b7ae7ecfffe7acdb38e0aefb50ba3ed7d596a80c07a27ba469c3d",
+        "sha512": "81d88c5b93139e32c3515656ed1f1838025a37c69d4972dfe92f93f9fffbba57bde5d91a7975c997e9358568cf089ee0da5e0e42afb1e7c32d731d84a28f6099"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/VB-MobVariantCompat1.4.1.zip",
+      "hashes": {
+        "sha1": "38d4d0c8720bdcc72ebbc991676aaab8af505a58",
+        "sha256": "bfc70ba64e5f037b539b027de2ef5776b272f9df01dcc0af7c42b848cf0182fb",
+        "sha512": "e54b1e4bb4a5e07f053420285d9b0829d978f69958c71b005cdabca9b016c353764dc45982abc219ddb0fb65fd156c48d91d5de9c34c7c4819e2e523743a6b5a"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/zz_AdventurePlus_Stability_Recipes_R3.zip",
+      "hashes": {
+        "sha1": "5c71303bb238f7a5a269fc464aeb2994b1236b50",
+        "sha256": "8d4bc5506b7c0bb17a1faab3027c739dee67a03d2c1ac6120c5fb7e39d1e95cf",
+        "sha512": "31f442fcadfd66f78fb507566e5d8c2fb10eed7d8057486c5802c68758949eda3b13729aa486391f059d4eef3214d9f15ff5904708ae7844b1848fc79167a806"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/zzz_AdventurePlus_Stability_R4.zip",
+      "hashes": {
+        "sha1": "567790151d722cd7214c9e4123a2b103f40fe672",
+        "sha256": "226fd6c59a4f5db07d9fe6baa0e1c81cc43c73b866aa58960003c36fe0a2be9b",
+        "sha512": "a2773054dd081e01eee6ef4bbf2414811c062bdf04e0ec8163618026c467f3399ac1c3764c288f418ab26ebf24354a41a2a2a94d457aa203a8b975cf84b8369b"
+      }
+    },
+    {
+      "path": "defaultconfigs/paxi/datapacks/zzzz_AdventurePlus_Stability_Residual.zip",
+      "hashes": {
+        "sha1": "c423789f3dfc16c70492eb413dc1620fa2c28e93",
+        "sha256": "e4d47197ec13183f45c2470c0ab3a7f88c67ac56fb89f1defcf9f1511d7661a7",
+        "sha512": "cdb1c5a29fc06b5f4865a14a7b3882f7c701201a55ff1db088daa79f81cf0012799f0dfce2bbd1122d193d9352c5ebb9d8c2282c7e498e349f1a9716ff48d0f5"
+      }
+    }
+  ],
+  "runtimeRegressionTested": false
+}

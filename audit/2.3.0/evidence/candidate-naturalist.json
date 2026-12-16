@@ -1,0 +1,1864 @@
+{
+  "collectedAt": "2026-12-16T17:14:31.013801+00:00",
+  "result": {
+    "query": "Naturalist",
+    "search": {
+      "url": "https://api.modrinth.com/v2/search?query=Naturalist&limit=5",
+      "status": 200,
+      "data": {
+        "hits": [
+          {
+            "project_id": "F8BQNPWX",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "naturalist",
+            "author": "crispytwig",
+            "author_id": "ucSqtLQt",
+            "organization": null,
+            "organization_id": null,
+            "title": "Naturalist",
+            "description": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+            "categories": [
+              "adventure",
+              "fabric",
+              "forge",
+              "mobs",
+              "neoforge",
+              "worldgen"
+            ],
+            "display_categories": [
+              "adventure",
+              "fabric",
+              "forge",
+              "mobs",
+              "neoforge",
+              "worldgen"
+            ],
+            "versions": [
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.20.1",
+              "1.21.1",
+              "26.2",
+              "26.3"
+            ],
+            "downloads": 12077873,
+            "follows": 4394,
+            "icon_url": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp",
+            "date_created": "2023-02-18T01:07:24.056696+00:00",
+            "date_modified": "2026-10-22T15:56:18.454965+00:00",
+            "latest_version": "LsY1qeF6",
+            "license": "LicenseRef-Custom",
+            "client_side": "required",
+            "server_side": "required",
+            "environment": [
+              "client_and_server"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/c0c6829652377fe73a3104d0cad60dae9b70b62f_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/b920e0bcf6ceb1dbd5bf706f41a87b8f8a1814a4_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/d497ec6f4c79966582083d319aebf1c64330e315_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/637bd3821ec6ec1b060debdd618ef021c601f2ae_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/7d20c7179491274329516345e1bd39f4342bebca_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/58eeb63801b206dd617bc89ff7a460503861e907_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/545fcaa590656718c3c28c86eaac98eb5d51848a_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/5d69eed6e33f27904f545d9b5c40c391fc548a9b_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/b808b611f7dbd0b59900e1cf6b01587231cf3aef_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/3ca2ed15d9906f714cf9e4c0e63d0de581d819a8_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/0705499fe718b83e0ab292d1e1682211be6aa748_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/b1936e953824cf37600191ca71755bd0eaadedb1_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/d2f4d2ab51e36c80ca120e406ecbfe46e12dd3bb_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/d49db0a328726f913c56ebdae396bc9b9d6145fd_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/4e08788887526a879691c746d224fefc848f30af_350.webp",
+              "https://cdn.modrinth.com/data/F8BQNPWX/images/fb31d9f0dc291ccda6a02762fe4d710301780415_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 7486232
+          },
+          {
+            "project_id": "DuiEs193",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "alexs-mobs-naturalist-compat",
+            "author": "kaoeutsu",
+            "author_id": "7GVUGBuH",
+            "organization": null,
+            "organization_id": null,
+            "title": "Alex's Mobs - Naturalist Compat",
+            "description": "Remove duplicate items and entities with the goal of integrating both Alex's Mobs and Naturalist so they work as if they were a single mod!",
+            "categories": [
+              "adventure",
+              "equipment",
+              "forge",
+              "game-mechanics",
+              "magic",
+              "mobs",
+              "utility"
+            ],
+            "display_categories": [
+              "adventure",
+              "forge",
+              "mobs",
+              "utility"
+            ],
+            "versions": [
+              "1.18.2",
+              "1.19.2",
+              "1.20.1"
+            ],
+            "downloads": 297016,
+            "follows": 187,
+            "icon_url": "https://cdn.modrinth.com/data/DuiEs193/7ae8865d05a8aa155fe60bd0208e85bcaa99adc7_96.webp",
+            "date_created": "2024-12-05T09:29:05.856633+00:00",
+            "date_modified": "2025-08-22T18:49:23.268810+00:00",
+            "latest_version": "67ALlBho",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "required",
+            "server_side": "required",
+            "environment": [
+              "client_and_server"
+            ],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 5780757
+          },
+          {
+            "project_id": "CTH8wz7E",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "tlc_naturalist-lite",
+            "author": "berezka",
+            "author_id": "cOenSOjU",
+            "organization": "berezka",
+            "organization_id": "8dcg42Fj",
+            "title": "The Lost City and Naturalist Lite",
+            "description": "This mods adds mobs from Naturalist Lite to the lost city",
+            "categories": [
+              "adventure",
+              "forge",
+              "worldgen"
+            ],
+            "display_categories": [
+              "adventure",
+              "forge",
+              "worldgen"
+            ],
+            "versions": [
+              "1.20.1"
+            ],
+            "downloads": 24063,
+            "follows": 4,
+            "icon_url": "https://cdn.modrinth.com/data/CTH8wz7E/1d5acab9319b08e39a21f0af7686543cbbe4825e_96.webp",
+            "date_created": "2025-07-28T18:13:26.829507+00:00",
+            "date_modified": "2025-07-25T12:00:20.927735+00:00",
+            "latest_version": "DBSXLeO0",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "required",
+            "server_side": "required",
+            "environment": [
+              "client_and_server"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/CTH8wz7E/images/843ef5e214e9d2333e69bdaf1fbe5024005a1c32_350.webp"
+            ],
+            "featured_gallery": "https://cdn.modrinth.com/data/CTH8wz7E/images/829c6a3fcd6acfa89a678c8b5fbaf66c35704cb6_350.webp",
+            "color": 1974045
+          },
+          {
+            "project_id": "T7ma60Gj",
+            "project_type": "resourcepack",
+            "all_project_types": [
+              "resourcepack"
+            ],
+            "slug": "xaeros-naturalist-icons",
+            "author": "brenbronz",
+            "author_id": "B7OK2JW5",
+            "organization": null,
+            "organization_id": null,
+            "title": "Xaero's Naturalist Icons",
+            "description": "Naturalist Icons for Xaero's Minimap",
+            "categories": [
+              "entities",
+              "gui",
+              "minecraft",
+              "utility"
+            ],
+            "display_categories": [
+              "entities",
+              "gui",
+              "minecraft",
+              "utility"
+            ],
+            "versions": [
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.20.1"
+            ],
+            "downloads": 21297,
+            "follows": 24,
+            "icon_url": "https://cdn.modrinth.com/data/T7ma60Gj/da4210431c2b1a49743a7839a3932fb5a40c4af0_96.webp",
+            "date_created": "2024-01-16T23:04:16.613177+00:00",
+            "date_modified": "2024-06-26T20:18:43.711380+00:00",
+            "latest_version": "EsHrJR5f",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/T7ma60Gj/images/e93177d2dc714eb541ae3b8d318ba98d9ee4dae8_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 2569049
+          },
+          {
+            "project_id": "Y0sQ2EA8",
+            "project_type": "mod",
+            "all_project_types": [
+              "datapack",
+              "mod"
+            ],
+            "slug": "no-more-naturalist-cooked-egg-farmers-delight-compat",
+            "author": "ItzDeniMC",
+            "author_id": "eay87NsA",
+            "organization": null,
+            "organization_id": null,
+            "title": "No More Naturalist Cooked Egg (Farmers Delight Compat)",
+            "description": "That data pack removes the cooked egg from the Naturalist Mod (Farmers Delight Compat)",
+            "categories": [
+              "datapack",
+              "fabric",
+              "food",
+              "forge",
+              "neoforge",
+              "quilt",
+              "utility"
+            ],
+            "display_categories": [
+              "datapack",
+              "fabric",
+              "food",
+              "forge",
+              "neoforge",
+              "quilt",
+              "utility"
+            ],
+            "versions": [
+              "1.18.2",
+              "1.19.2",
+              "1.20.1"
+            ],
+            "downloads": 19451,
+            "follows": 15,
+            "icon_url": "https://cdn.modrinth.com/data/Y0sQ2EA8/c2493acaa84c545a82b6cd1f41dc446daeca7ba2.png",
+            "date_created": "2025-08-30T08:11:10.917030+00:00",
+            "date_modified": "2025-08-30T09:55:16.858304+00:00",
+            "latest_version": "GTSUkAAb",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "optional",
+            "server_side": "required",
+            "environment": [
+              "unknown"
+            ],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 11370314
+          }
+        ],
+        "offset": 0,
+        "limit": 5,
+        "total_hits": 31
+      }
+    },
+    "projects": [
+      {
+        "hit": {
+          "project_id": "F8BQNPWX",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "naturalist",
+          "author": "crispytwig",
+          "author_id": "ucSqtLQt",
+          "organization": null,
+          "organization_id": null,
+          "title": "Naturalist",
+          "description": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+          "categories": [
+            "adventure",
+            "fabric",
+            "forge",
+            "mobs",
+            "neoforge",
+            "worldgen"
+          ],
+          "display_categories": [
+            "adventure",
+            "fabric",
+            "forge",
+            "mobs",
+            "neoforge",
+            "worldgen"
+          ],
+          "versions": [
+            "1.18.2",
+            "1.19",
+            "1.19.1",
+            "1.19.2",
+            "1.20.1",
+            "1.21.1",
+            "26.2",
+            "26.3"
+          ],
+          "downloads": 12077873,
+          "follows": 4394,
+          "icon_url": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp",
+          "date_created": "2023-02-18T01:07:24.056696+00:00",
+          "date_modified": "2026-10-22T15:56:18.454965+00:00",
+          "latest_version": "LsY1qeF6",
+          "license": "LicenseRef-Custom",
+          "client_side": "required",
+          "server_side": "required",
+          "environment": [
+            "client_and_server"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/c0c6829652377fe73a3104d0cad60dae9b70b62f_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/b920e0bcf6ceb1dbd5bf706f41a87b8f8a1814a4_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/d497ec6f4c79966582083d319aebf1c64330e315_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/637bd3821ec6ec1b060debdd618ef021c601f2ae_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/7d20c7179491274329516345e1bd39f4342bebca_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/58eeb63801b206dd617bc89ff7a460503861e907_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/545fcaa590656718c3c28c86eaac98eb5d51848a_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/5d69eed6e33f27904f545d9b5c40c391fc548a9b_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/b808b611f7dbd0b59900e1cf6b01587231cf3aef_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/3ca2ed15d9906f714cf9e4c0e63d0de581d819a8_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/0705499fe718b83e0ab292d1e1682211be6aa748_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/b1936e953824cf37600191ca71755bd0eaadedb1_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/d2f4d2ab51e36c80ca120e406ecbfe46e12dd3bb_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/d49db0a328726f913c56ebdae396bc9b9d6145fd_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/4e08788887526a879691c746d224fefc848f30af_350.webp",
+            "https://cdn.modrinth.com/data/F8BQNPWX/images/fb31d9f0dc291ccda6a02762fe4d710301780415_350.webp"
+          ],
+          "featured_gallery": null,
+          "color": 7486232
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/F8BQNPWX",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "required",
+            "game_versions": [
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.20.1",
+              "1.21.1",
+              "26.2",
+              "26.3"
+            ],
+            "environment": [
+              "client_and_server"
+            ],
+            "id": "F8BQNPWX",
+            "slug": "naturalist",
+            "project_type": "mod",
+            "team": "WDGPSOG3",
+            "organization": null,
+            "title": "Naturalist",
+            "description": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+            "body": "<div align=\"center\">\n\n<picture>\n  <source srcset=\"https://drive.usercontent.google.com/download?id=1rnIY1au6hRbG4BJtnBl32Uf41N-iSvS5\" />\n  <img src=\"https://drive.usercontent.google.com/download?id=1rnIY1au6hRbG4BJtnBl32Uf41N-iSvS5\" alt=\"Naturalist\" style=\"image-rendering: auto;\" />\n</picture>\n\n[![Discord](https://img.shields.io/discord/1378839788659933345?style=flat-square&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/maQ6tE6Nsd)\n[![CurseForge](https://img.shields.io/curseforge/dt/627986?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&color=f16436)](https://www.curseforge.com/minecraft/mc-mods/naturalist)\n[![Modrinth](https://img.shields.io/modrinth/dt/naturalist?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&color=00af5c)](https://modrinth.com/mod/naturalist)\n[![Versions](https://img.shields.io/badge/MC-1.18.2--1.20.1-6b6b88?style=flat-square&logo=minecraft&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/naturalist/files)\n\n### 📋 About\n\n**Naturalist** adds 24 animals *(and their variants)* to your world, aiming to fit them seamlessly into Vanilla. You may find mobs interacting with each other or the world around them, and some are tameable.\n\n---\n\n### 🔧 Information\n\n<sub>✅ Supported &nbsp;▪&nbsp; ⚠️ Maintenance &nbsp;▪&nbsp; ❌ Deprecated</sub>\n| Feature | Details |\n|---|---|\n| **Mod Loaders** | <kbd>Fabric</kbd> <kbd>Forge</kbd> |\n| **MC Versions** | <kbd>⚠️1.20.1</kbd> <kbd>❌1.19.2</kbd> <kbd>❌1.19</kbd> <kbd>❌1.18.2</kbd> |\n\n</div>\n",
+            "body_url": null,
+            "published": "2023-02-18T00:01:30.282944Z",
+            "updated": "2026-10-22T15:56:19.347717Z",
+            "approved": "2023-02-18T01:07:24.056696Z",
+            "queued": null,
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LicenseRef-Custom",
+              "name": "",
+              "url": "https://github.com/starfish-studios/Naturalist/blob/1.19/LICENSE"
+            },
+            "downloads": 12084567,
+            "followers": 4396,
+            "categories": [
+              "adventure",
+              "mobs",
+              "worldgen"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "fabric",
+              "forge",
+              "neoforge"
+            ],
+            "versions": [
+              "bprTJ2C1",
+              "A4D0ssAc",
+              "XWezpMfV",
+              "TLrtGUZa",
+              "oWGKezhf",
+              "ILQ8BuMi",
+              "ZjjyXkT5",
+              "J96Y4WM3",
+              "ufJHqOw0",
+              "AeRDoid8",
+              "UV8Ogjj0",
+              "4PZMnbh1",
+              "3b08mljN",
+              "yX8BStTF",
+              "S0IjmekL",
+              "mvLVxtmI",
+              "vrjOD2Cp",
+              "MOfFjPnF",
+              "6OxA1pfG",
+              "sVtayqoK",
+              "dMGBsRgz",
+              "YjWRWE02",
+              "fapHaClR",
+              "sZjMMu71",
+              "LbtmTtvK",
+              "Cx95h37p",
+              "tx891fzz",
+              "tUar6vcD",
+              "ZWhbipfu",
+              "t5ONaov5",
+              "2YQrhH7l",
+              "XauE8slK",
+              "KbL2CfoN",
+              "un5kLMcx",
+              "R17tPorv",
+              "5VOUtmLM",
+              "3B6AIHXy",
+              "wnR21jg1",
+              "DwMaTECx",
+              "BLB7ktFs",
+              "FTd8Wvxm",
+              "tELcdmO7",
+              "tFX5VTaE",
+              "PDBYsF9V",
+              "ADO8VaID",
+              "yX10BLCb",
+              "VG885mJd",
+              "RzdhM6Zg",
+              "dQUx1CXf",
+              "L8QUTmai",
+              "B3MaFfBt",
+              "35ZJ5hlX",
+              "ETgOvHHS",
+              "GkSvbUbs",
+              "zrGHo70e",
+              "iaqiPc74",
+              "64iWeQCu",
+              "KC85kopt",
+              "4SzCjLeS",
+              "UXzcxSCp",
+              "VzAOvO8M",
+              "9Yn8ig4c",
+              "HCQ2u5Tt",
+              "oWpVJeBG",
+              "99M96QHV",
+              "b9qy62Lr",
+              "LsY1qeF6"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5.png",
+            "issues_url": null,
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": "https://discord.gg/maQ6tE6Nsd",
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/d497ec6f4c79966582083d319aebf1c64330e315_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/5c215c1b8986549b574c061407b1e412cf27292d.png",
+                "featured": false,
+                "title": "Ducks",
+                "description": "Ducks looking for a tasty fish!",
+                "created": "2023-04-20T03:03:30.579017Z",
+                "ordering": -1
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/b920e0bcf6ceb1dbd5bf706f41a87b8f8a1814a4_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/cf6ae5da73f8f9f28b6c677705936b4fa67c6dbc.png",
+                "featured": false,
+                "title": "Tortoise",
+                "description": "Tortoise slowly walking. Where is he going?",
+                "created": "2023-04-20T03:03:55.549556Z",
+                "ordering": -1
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/c0c6829652377fe73a3104d0cad60dae9b70b62f_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/1a899f97042f063676187b8eaf16b04c04622559.png",
+                "featured": false,
+                "title": "Dragonflies",
+                "description": "Dragonflies flying around a swamp.",
+                "created": "2023-04-20T03:05:47.991774Z",
+                "ordering": -1
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/b808b611f7dbd0b59900e1cf6b01587231cf3aef_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/eaccc23fff361f85cfebd969b499fd76967c398c.png",
+                "featured": false,
+                "title": "Bears",
+                "description": "A mother Bear and her cub look around, surveying the forest.",
+                "created": "2023-02-18T00:40:37.841869Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/5d69eed6e33f27904f545d9b5c40c391fc548a9b_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/5cf9a1c39d047fc844aa487e58dd15a503addecc.png",
+                "featured": false,
+                "title": "Giraffes",
+                "description": "A herd of Giraffes walks around, some standing still. A Village can be seen in the corner of the photo.",
+                "created": "2023-02-18T00:41:11.842735Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/0705499fe718b83e0ab292d1e1682211be6aa748_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/57a55dab2adaaa311c8f794f68c7423783151825.png",
+                "featured": false,
+                "title": "Zebra",
+                "description": "A lone Zebra grazes on the grass below it.",
+                "created": "2023-02-18T00:41:37.583062Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/b1936e953824cf37600191ca71755bd0eaadedb1_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/c8e4fc16921bc23fc29ad91a1e53d1e380d65760.png",
+                "featured": false,
+                "title": "Elephants",
+                "description": "A family of elephants with two adults and one calf stand around on the grass nearby a river.",
+                "created": "2023-02-18T00:42:11.650557Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/3ca2ed15d9906f714cf9e4c0e63d0de581d819a8_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/3fccf114e7d4d41e6413b8f597bdab3728b79d91.png",
+                "featured": false,
+                "title": "Lions",
+                "description": "A pack of Lions with two females, one male, and a cub relax on the grass during the evening.",
+                "created": "2023-02-18T00:42:55.258597Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/d49db0a328726f913c56ebdae396bc9b9d6145fd_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/8575b1eec5bf1efb9a33f32b81b88a3403fa98ff.png",
+                "featured": false,
+                "title": "Rhinos",
+                "description": "A Rhino and its calf explore the Savanna.",
+                "created": "2023-02-18T00:43:36.219701Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/4e08788887526a879691c746d224fefc848f30af_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/1e880cc80e1303e3e574c993be6d01518bced7fe.png",
+                "featured": false,
+                "title": "Butterflies",
+                "description": "A Butterfly flies around a Flower Forest, dropping pollen as it moves. On a tree to the right of the image, Chrysalises can be seen on a large oak tree.",
+                "created": "2023-02-18T00:44:40.586738Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/d2f4d2ab51e36c80ca120e406ecbfe46e12dd3bb_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/716f2b2ecfcfba764bbcb08a0cc3fab5e8702979.png",
+                "featured": false,
+                "title": "Rattlesnake",
+                "description": "A Rattlesnake slithers across the sand of a desert near a cactus, looking for its next meal.",
+                "created": "2023-02-18T00:45:14.526139Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/637bd3821ec6ec1b060debdd618ef021c601f2ae_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/e6133e1f300771a7fac809db6f4153011f86a418.png",
+                "featured": false,
+                "title": "Vulture",
+                "description": "A single Vulture attacks a Husk, hungry for its Rotten Flesh.",
+                "created": "2023-02-18T00:45:35.965806Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/545fcaa590656718c3c28c86eaac98eb5d51848a_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/d74f112309bacb94aa367b208ce9517991a95009.png",
+                "featured": false,
+                "title": "Deer",
+                "description": "A Deer and its fawn stand under the forest canopy during the evening - the fawn has eaten some of the grass beneath them, and the adult keeps an eye out for predators.",
+                "created": "2023-02-18T00:46:28.813316Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/58eeb63801b206dd617bc89ff7a460503861e907_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/3ef84f79f4cd33fd973499a309766c3059a3fd53.png",
+                "featured": false,
+                "title": "Fireflies",
+                "description": "2-3 Fireflies are seen flying above trees in a swamp, some glowing and some not.",
+                "created": "2023-02-18T00:47:16.252593Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/7d20c7179491274329516345e1bd39f4342bebca_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/e8dc428f8a9df17f22e43a5fc5dee629cbafbeb7.png",
+                "featured": false,
+                "title": "Snails",
+                "description": "Two Snails crawl alongside the deck of a Witch Hut, squelching with each movement of their body.",
+                "created": "2023-02-18T00:47:59.292811Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/F8BQNPWX/images/fb31d9f0dc291ccda6a02762fe4d710301780415_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/F8BQNPWX/images/a415b7615a627cb4ad72da3f64c5066c3239b79d.png",
+                "featured": false,
+                "title": "Birds",
+                "description": "A variety of Birds litter the forest, some flying, some on the ground.",
+                "created": "2023-02-18T00:48:38.777243Z",
+                "ordering": 0
+              }
+            ],
+            "color": 7486232,
+            "thread_id": "F8BQNPWX",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/F8BQNPWX/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "b9qy62Lr",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 2.0.9 (Forge 1.20.1)",
+              "version_number": "2.0.9+1.20.1-forge",
+              "changelog": "- Fixed players being disconnected when joining servers.\n",
+              "changelog_url": null,
+              "date_published": "2026-10-22T15:56:16.577974Z",
+              "downloads": 29339,
+              "version_type": "beta",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "2wMRBlnJ",
+                  "hashes": {
+                    "sha512": "1ed6bf66514ec1983a776ffa4ae6f1689593730ce014cc643478fdddf3138a69bf09a4ccc31e0263181236a4d66473afccdb06e315ac331ddb481cd92471ef22",
+                    "sha1": "b3e27b2766ec4fec8aae6ded46566e9a518681dd"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/b9qy62Lr/naturalist-2.0.9-forge-1.20.1.jar",
+                  "filename": "naturalist-2.0.9-forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 11420588,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "99M96QHV",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 2.0.8 (Forge 1.20.1)",
+              "version_number": "2.0.8+1.20.1-forge",
+              "changelog": "- Fixed a crash on launch with Forge.\r\n",
+              "changelog_url": null,
+              "date_published": "2026-10-21T21:46:31.469652Z",
+              "downloads": 862,
+              "version_type": "beta",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "mlzwOzpO",
+                  "hashes": {
+                    "sha1": "c1d437ecb32275cbe04e2c58f7b9b39b311be832",
+                    "sha512": "98083a6d637345156b60276001cc4f8d7cbc92740af5f25635dc528e71a8d0df4e5becfa17ca80eb08321d30532b707be18386b16b0c28697ee2a30b871a9af9"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/99M96QHV/naturalist-2.0.8-forge-1.20.1.jar",
+                  "filename": "naturalist-2.0.8-forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 11420030,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "64iWeQCu",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 2.0.7 (Forge 1.20.1)",
+              "version_number": "2.0.7+1.20.1-forge",
+              "changelog": "### 2.0.7 `(1.20.1)` :\n\n2.0.7 has finally been backported to 1.20.1, thank you all for your patience and understanding! For those who are unfamiliar, I have swapped to `2.0` releases and minor releases, as I did a large update and revamp for the mod on later versions and would like to do more major updates going forward for the main version number. \n\n\nAs per usual, please report issues you have in my Discord server. `NOT Starfish Studios` With that being said-\n\n- Added 24 new animals + variants, items, and blocks from 1.21.1+\n  - **New Mobs / Changes** :\n    - Land : Bird, Black Bear, Capybara, Hedgehog, Komodo Dragon, Mammoth, Mole, Tiger, Turkey\n    - Aquatic : Anglerfish, Blobfish, Clam, Giant Isopod, Great White Shark, Jellyfish, Piranha, Ray, Starfish, Whale\n    - Small / Bugs : Ant, Crab, Desert Scorpion, Jungle Scorpion, Rat\n    - Changes to older animals:\n      - Bird replaces Bluejay, Canary, Cardinal, Finch, Robin and Sparrow; they are now variants instead of individual mobs.\n      - Coral Snake and Rattlesnake are now merged into a single Snake mob.\n      - Moose has been removed.\n\n  - **New Blocks / Changes** : \n    - Ostrich Egg\n    - Ant Hill\n    - Plush Bear `(renamed from Teddy Bear)`\n    - Red, Orange, Blue and Purple Starfish\n    - Cattail and Duckweed have been removed.\n\n  - **New / Changed Items** :\n    - Anglerfish, Blobfish, Piranha, Clam Meat, Crab Meat, Drumstick, Mammoth Meat, and Morsels, each with a cooked version.\n    - Fat, Hide, Tooth, Scorpion Poison Gland\n    - Anglerfish Bucket, Blobfish Bucket, Piranha Bucket, Giant Isopod Bucket, Jellyfish Bucket, Ray Bucket, Starfish Bucket, Duckling Bucket\n    - Caught Ants, Queen Ants, Bees, Crabs, Dragonflies, Fireflies, Hedgehogs, Rats, Scorpions, Silverfishs, Endermites, and Snails\n      - Snails have replaced Snail Buckets and are now caught with the Capture Net.\n    - Capture Net `(replaces Bug Net)`, Knapsack, Whistle\n    - Wild Ones Music Disc, Death by Hogs Music Disc\n    - Removed individual Bird/Snake Spawn Eggs and Cattail Fluff.\n\n- GeckoLib is no longer required.\n- MidnightLib and Cloth Config are no longer used or required.\n- Fabric now removes farm animals from Savannas and Swamps, and Pigs from Forests, matching Forge, and Snail Shells can now be composted on Fabric.\n- Added Field Guide and LambDynamicLights compat.",
+              "changelog_url": null,
+              "date_published": "2026-10-21T19:15:11.913781Z",
+              "downloads": 281,
+              "version_type": "beta",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "ZTkLq337",
+                  "hashes": {
+                    "sha1": "667ea775d3f212fe620cbf011239d36209d4b01c",
+                    "sha512": "c4058a3fe900828ecc8e6d86f1aece1d205db5d8f7ddff51cf02d71bd2fec2b3b11cd1ef25efb08dd0d2178c6cb883d2ea6eb185a625afeb51b62965282dc983"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/64iWeQCu/naturalist-2.0.7-forge-1.20.1.jar",
+                  "filename": "naturalist-2.0.7-forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 11417649,
+                  "file_type": null
+                }
+              ],
+              "dependencies": []
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "wnR21jg1",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 5.0pre4 (Forge 1.20.1)",
+              "version_number": "5.0pre4+forge-1.20.1",
+              "changelog": "### 5.0pre3 :\r\n- Vultures now fly between 8-20 blocks above the ground\r\n- Giraffe leg UV is now appropriately mirrored\r\n- Butterflies no longer spawn in Ocean biomes\r\n- Tortoise loot tables have been fixed to be \"scute\" instead of \"turtle_scute\"\r\n- Boars and Ducks now drop raw versions of their loot instead of cooked\r\n- Added Cooked Bushmeat recipes\r\n- Bug Nets now have custom recipes for interacting with mobs - see \"catch_bee.json\" in the recipes for an example that turns Bees into Dirt items.\r\n- Loot tables and mob interactions now use Shear tags.\r\n- Fixed Bear eating textures\r\n\r\n### 5.0pre4 / 5.0pre5 :\r\n- Fixed Lizard/Firefly/Vulture log spam\r\n- Fixed Deer/Snail super crashes\r\n- Fixed Turtle breeding + eggs now drop with data\r\n- Added loot tables to Sparrow/Finch\r\n- Fixed every animal's super() positioning\r\n- Fixed issues with ClimbingAnimal duplication\r\n",
+              "changelog_url": null,
+              "date_published": "2026-08-12T18:42:16.326867Z",
+              "downloads": 112380,
+              "version_type": "beta",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "4TESwTxW",
+                  "hashes": {
+                    "sha512": "d1eef3a3bcb3a73f1df4fe6f10103d21a3812d65e78ac6216bacf30e480d87d9151db5ec2eb9319295da818d9b4df5e4fe3c068f573a5e1088284f2bf6a02588",
+                    "sha1": "5aed5b241ee524b9473cf156053545904eb74517"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/wnR21jg1/naturalist-5.0pre4%2Bforge-1.20.1.jar",
+                  "filename": "naturalist-5.0pre4+forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 3807415,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "Cx95h37p",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 5.0pre3 (Forge 1.20.1)",
+              "version_number": "5.0pre3-forge",
+              "changelog": "# Changelog : 5.0pre3 \n- Vultures now fly between 8-20 blocks above the ground\n- Giraffe leg UV is now appropriately mirrored\n- Butterflies no longer spawn in Ocean biomes\n- Tortoise loot tables have been fixed to be \"scute\" instead of \"turtle_scute\"\n- Boars and Ducks now drop raw versions of their loot instead of cooked\n- Added Cooked Bushmeat recipes\n- Bug Nets now have custom recipes for interacting with mobs - see \"catch_bee.json\" in the recipes for an example that turns Bees into Dirt items.\n- Loot tables and mob interactions now use Shear tags.\n- Fixed Bear eating textures",
+              "changelog_url": null,
+              "date_published": "2025-05-08T19:04:14.933784Z",
+              "downloads": 921253,
+              "version_type": "beta",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "pNvs5bIP",
+                  "hashes": {
+                    "sha512": "6a03e808a1cf88ef4208af58e39858ae501b0746b99c9d39273c414f9fe7db6751444c32b749beedc184deff4bfae10ed23e6143b83b03113c56320844a577db",
+                    "sha1": "8e02c89f476d39d279d4b174d1a9137ad45cd8e5"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/Cx95h37p/naturalist-5.0pre3%2Bforge-1.20.1.jar",
+                  "filename": "naturalist-5.0pre3+forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 3806919,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "LbtmTtvK",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 5.0pre2 (Forge 1.20.1)",
+              "version_number": "5.0pre2",
+              "changelog": "# CHANGELOG\n- ### Removed world generation\n   - Things like Cattails, Duckweed, and Savanna Lakes are no longer in Naturalist. We plan on making a biome mod, and are aiming for more parity with our Bedrock add-on.\n   - These were removed in pre1 but should now properly be removed and not break worldgen mods.\n- ### Fixed items missing from Fabric's creative tab\n- ### Deer now drop Raw Venison instead of Cooked Venison when killed without Fire Aspect / being on fire\n- ### Fixed Alligator, Elephant, and Bear attack animations.\n- ### Tweaked some mob aggro speeds, follow ranges, etc.\n- ### Made Snails not spawn white from Creative \"Snail Bucket\" items\n- ### Added lang file for \"entity.naturalist.robin\" - should show properly now\n- ### Added the _**start**_ of Xaero's compat\n- ### Removed some misc. files and such",
+              "changelog_url": null,
+              "date_published": "2025-03-19T17:48:58.233519Z",
+              "downloads": 375962,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "xYBQdFDC",
+                  "hashes": {
+                    "sha1": "e0ddee72643c92f2b4754fa4d24c16d79eba343a",
+                    "sha512": "431f72f970c53827d2e69cda078d327dc538700b0bc2588c98cee47c81c923f6a8709a3d2520bfd8485e6a934c426839239809e5cad5541e1de6ea55726f6c5a"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/LbtmTtvK/naturalist-5.0pre2%2Bforge-1.20.1.jar",
+                  "filename": "naturalist-5.0pre2+forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 3793857,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "fapHaClR",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": true,
+              "name": "Naturalist 4.0.3 (Forge 1.20.1)",
+              "version_number": "4.0.3",
+              "changelog": "- Butterfly creative tab entry fix was not ported to 1.19.2 -- ported it.\n- Fixed Lions having adult mane textures when babies + a few other Lion texture issues that were introduced when random mane spawning was added.\n- Removed some extra experimental recipes / loot tables.\n- Fixed some more animal animations.",
+              "changelog_url": null,
+              "date_published": "2023-11-07T07:13:41.024177Z",
+              "downloads": 1044475,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "2dLBaWOQ",
+                  "hashes": {
+                    "sha1": "233106b2b15b2bbb27df6c78cc8369c0f89d4df7",
+                    "sha512": "c808f30ba302f8f2404506088d2d54f33a4fecd67c6c1f325d99773c2c99d1c0c74c0b94be58ab0e6a95953330245d6ca5bbd18f9b5418428e85b702f431567f"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/fapHaClR/naturalist-forge-4.0.3-1.20.1.jar",
+                  "filename": "naturalist-forge-4.0.3-1.20.1.jar",
+                  "primary": true,
+                  "size": 3343324,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "6OxA1pfG",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 4.0.2 (Forge 1.20.1)",
+              "version_number": "4.0.2",
+              "changelog": "🔧 ****************************************************************Naturalist 4.0.2 — Patch Notes****************************************************************\n\n ************************************************Some of these patches are specific to 1.19.2 but most were made to both versions.************************************************\n\n- Fixed certain Lizard models not having the proper texture — deleted old extra textures.\n    - Fixed Leopard Geckos not having a special tail + ported them to 1.19.2.\n    - Updated Lizard textures a bit.\n- Removed Butterfly items registering in every creative tab — 1.19.2 now only has the default Butterfly item in the tab but they still spawn from eggs fine.\n- Lions now spawn randomly from Spawn Eggs with or without manes.\n- Caterpillars now need to be caught with Bug Nets.\n- Fixed Deer and Lizard head wobbling.",
+              "changelog_url": null,
+              "date_published": "2023-11-06T18:31:28.629254Z",
+              "downloads": 1049,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "JvNstlo6",
+                  "hashes": {
+                    "sha1": "c53718cd6669105311a934fb055d5d592b10440a",
+                    "sha512": "fca961d481578d5ed423b7de60b7457ba1746d00b46126d44a8b1a61bea78db137e35b059686a9682e1de641a24d80a94c02ccf75426c0a8e2af98f15c535218"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/6OxA1pfG/naturalist-forge-4.0.2-1.20.1.jar",
+                  "filename": "naturalist-forge-4.0.2-1.20.1.jar",
+                  "primary": true,
+                  "size": 3343333,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "yX8BStTF",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 4.0.1 (Forge 1.20.1)",
+              "version_number": "4.0.1",
+              "changelog": "🔧 ****************************************************************Naturalist 4.0.1 — Patch Notes****************************************************************\n\n- All unused recipes, sounds, models, and textures have been removed and localized so they don’t take up space.\n- Added a couple recipes for Alex’s Mobs compatibility.\n- Lions’ arms are now inside of their body to avoid strange visuals when maned Lions turn their heads.\n- Alligators are no longer passive after killing mobs.\n- Vultures now hold items in their beaks again.\n- Snails no longer move while hiding.\n- Vulture flight *******should******* be fixed — please report any bugs.\n- Bug Nets now take damage when catching things. They also no longer put items in the off-hand — they’ll put them in your inventory or drop them on the ground if you do not have inventory space.\n\n**********************************1.19.2 Specific :**********************************\n\n- ******************************************************************************************1.19.2 will no longer be maintained unless there are remaining game-breaking bugs.******************************************************************************************\n- Fixed Lion models — babies and lionesses did not previously have individual textures.",
+              "changelog_url": null,
+              "date_published": "2023-10-31T07:47:51.524079Z",
+              "downloads": 1549,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "OctXIr6i",
+                  "hashes": {
+                    "sha512": "cd75e139f3c095683f207653beb393f805817cda18ff3ccf8e84a2d5c60ee7d09d2ffbefa0bad811d0ff484eb073568832930c683770ab0ef4ccb8c57d1939c8",
+                    "sha1": "1286955aa9566d6fdffd2375671e177de04233f5"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/yX8BStTF/naturalist-forge-4.0.1-1.20.1.jar",
+                  "filename": "naturalist-forge-4.0.1-1.20.1.jar",
+                  "primary": true,
+                  "size": 3343544,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "AeRDoid8",
+              "project_id": "F8BQNPWX",
+              "author_id": "ucSqtLQt",
+              "featured": false,
+              "name": "Naturalist 4.0.0 (Forge 1.20.1)",
+              "version_number": "4.0.0",
+              "changelog": "🦋 **Naturalist 4.0.0 — World of Color**\n\nThroughout the past year or so, we’ve gotten a lot of great feedback from the community! This version implements some of that feedback, focusing on improving older features we’ve added to the mod and aiming to improve them. Let us know what you think!\n\n- ***Initial 1.20.1 Port !***\n- Made Snails dyeable. Snails can now be right-clicked with any Vanilla Dye item to color them! Putting them in buckets will now show their color as well as a “lore” text underneath saying what color they are for colorblind folks.\n- Snails can now be bred with Beetroot — they will lay a clutch of Snail Eggs which will take between 30 seconds and 2 minutes to hatch. There is a random chance of the baby amount being between 2 and 6.\n- Butterflies and all bucketed mobs can now be shot out of Dispensers!\n- Glow Goop can now be placed, and when not held, its display will be invisible similar to Barriers. If a block is placed in the same spot, their items will drop.\n- Butterflies now have variants, and can be caught with a new item — the Bug Net! Caterpillars can also now be picked up. The caught Butterflies can be released or placed in Item Frames.\n- **LOADS of misc. bugfixes and smaller features.**",
+              "changelog_url": null,
+              "date_published": "2023-10-25T18:46:26.551804Z",
+              "downloads": 2929,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "okkXf7GZ",
+                  "hashes": {
+                    "sha512": "14c77b4d9cb08441d153f48ad3fd39b0f4371b6b251951cd9009e3532b58db8d0b1eaab91a301f7591812ca9bea7c38217f59c9a27dd25222f7bb17847c1d414",
+                    "sha1": "b2c3752b91525c5017dfbea97f7eac7ac409ebb0"
+                  },
+                  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/AeRDoid8/naturalist-forge-4.0.0-1.20.1.jar",
+                  "filename": "naturalist-forge-4.0.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 3392910,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": "ISrpRn5q",
+                  "project_id": "8BmcQJ2H",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "environment": "client_and_server",
+          "id": "LbtmTtvK",
+          "project_id": "F8BQNPWX",
+          "author_id": "ucSqtLQt",
+          "featured": false,
+          "name": "Naturalist 5.0pre2 (Forge 1.20.1)",
+          "version_number": "5.0pre2",
+          "changelog": "# CHANGELOG\n- ### Removed world generation\n   - Things like Cattails, Duckweed, and Savanna Lakes are no longer in Naturalist. We plan on making a biome mod, and are aiming for more parity with our Bedrock add-on.\n   - These were removed in pre1 but should now properly be removed and not break worldgen mods.\n- ### Fixed items missing from Fabric's creative tab\n- ### Deer now drop Raw Venison instead of Cooked Venison when killed without Fire Aspect / being on fire\n- ### Fixed Alligator, Elephant, and Bear attack animations.\n- ### Tweaked some mob aggro speeds, follow ranges, etc.\n- ### Made Snails not spawn white from Creative \"Snail Bucket\" items\n- ### Added lang file for \"entity.naturalist.robin\" - should show properly now\n- ### Added the _**start**_ of Xaero's compat\n- ### Removed some misc. files and such",
+          "changelog_url": null,
+          "date_published": "2025-03-19T17:48:58.233519Z",
+          "downloads": 375962,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "xYBQdFDC",
+              "hashes": {
+                "sha1": "e0ddee72643c92f2b4754fa4d24c16d79eba343a",
+                "sha512": "431f72f970c53827d2e69cda078d327dc538700b0bc2588c98cee47c81c923f6a8709a3d2520bfd8485e6a934c426839239809e5cad5541e1de6ea55726f6c5a"
+              },
+              "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/LbtmTtvK/naturalist-5.0pre2%2Bforge-1.20.1.jar",
+              "filename": "naturalist-5.0pre2+forge-1.20.1.jar",
+              "primary": true,
+              "size": 3793857,
+              "file_type": null
+            }
+          ],
+          "dependencies": [
+            {
+              "version_id": null,
+              "project_id": "8BmcQJ2H",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ]
+        }
+      },
+      {
+        "hit": {
+          "project_id": "DuiEs193",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "alexs-mobs-naturalist-compat",
+          "author": "kaoeutsu",
+          "author_id": "7GVUGBuH",
+          "organization": null,
+          "organization_id": null,
+          "title": "Alex's Mobs - Naturalist Compat",
+          "description": "Remove duplicate items and entities with the goal of integrating both Alex's Mobs and Naturalist so they work as if they were a single mod!",
+          "categories": [
+            "adventure",
+            "equipment",
+            "forge",
+            "game-mechanics",
+            "magic",
+            "mobs",
+            "utility"
+          ],
+          "display_categories": [
+            "adventure",
+            "forge",
+            "mobs",
+            "utility"
+          ],
+          "versions": [
+            "1.18.2",
+            "1.19.2",
+            "1.20.1"
+          ],
+          "downloads": 297016,
+          "follows": 187,
+          "icon_url": "https://cdn.modrinth.com/data/DuiEs193/7ae8865d05a8aa155fe60bd0208e85bcaa99adc7_96.webp",
+          "date_created": "2024-12-05T09:29:05.856633+00:00",
+          "date_modified": "2025-08-22T18:49:23.268810+00:00",
+          "latest_version": "67ALlBho",
+          "license": "LicenseRef-All-Rights-Reserved",
+          "client_side": "required",
+          "server_side": "required",
+          "environment": [
+            "client_and_server"
+          ],
+          "disclosure_types": [],
+          "gallery": [],
+          "featured_gallery": null,
+          "color": 5780757
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/DuiEs193",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "required",
+            "game_versions": [
+              "1.18.2",
+              "1.19.2",
+              "1.20.1"
+            ],
+            "environment": [
+              "client_and_server"
+            ],
+            "id": "DuiEs193",
+            "slug": "alexs-mobs-naturalist-compat",
+            "project_type": "mod",
+            "team": "z0TSOd6P",
+            "organization": null,
+            "title": "Alex's Mobs - Naturalist Compat",
+            "description": "Remove duplicate items and entities with the goal of integrating both Alex's Mobs and Naturalist so they work as if they were a single mod!",
+            "body": "**The goal of these compat mods I'm making is to make mods work better together in modpacks by removing duplicate items, mobs, and blocks. It ensures that anything dependent on the removed items, mobs and blocks still works by redirecting those dependencies to the remaining equivalent items, mobs and blocks.**\n## List of changes\n### Removed Duplicate Mobs\n- Naturalist's Rhino\n- Naturalist's Alligator\n- Naturalist's Catfish\n- Naturalist's Elephant\n- Naturalist's Rattlesnake\n- Naturalist's Brown Bear\n### Removed Duplicate Items\n- Naturalist's Alligator Egg\n- Naturalist's Bear Fur\n- Naturalist's Raw Catfish\n- Naturalist's Cooked Catfish\n- Naturalist's Bucket of Catfish\n### Crafting Recipe Adjustments\n- **Naturalist Teddy Bear**: Now crafted using Alex's Mobs Bear Fur",
+            "body_url": null,
+            "published": "2024-11-29T21:18:28.872217Z",
+            "updated": "2025-08-22T18:49:23.880092Z",
+            "approved": "2024-12-05T09:29:05.856633Z",
+            "queued": "2024-12-02T14:23:20.816572Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LicenseRef-All-Rights-Reserved",
+              "name": "",
+              "url": null
+            },
+            "downloads": 297187,
+            "followers": 187,
+            "categories": [
+              "adventure",
+              "mobs",
+              "utility"
+            ],
+            "additional_categories": [
+              "equipment",
+              "game-mechanics",
+              "magic"
+            ],
+            "loaders": [
+              "forge"
+            ],
+            "versions": [
+              "pgYuGYnC",
+              "Ysu2bkIs",
+              "ILuYTjUW",
+              "6MzrDlgI",
+              "SHXp9qMm",
+              "67ALlBho"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/DuiEs193/7ae8865d05a8aa155fe60bd0208e85bcaa99adc7_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/DuiEs193/7ae8865d05a8aa155fe60bd0208e85bcaa99adc7.png",
+            "issues_url": null,
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [],
+            "color": 5780757,
+            "thread_id": "zT6QKUKQ",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/DuiEs193/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.18.2",
+                "1.19.2",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "67ALlBho",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "1.3.0",
+              "version_number": "1.3.0",
+              "changelog": "",
+              "changelog_url": null,
+              "date_published": "2025-08-22T18:49:23.880092Z",
+              "downloads": 175199,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "I2NGKObm",
+                  "hashes": {
+                    "sha512": "76f014fea734855cee2d235e9605395964a08b362edbef7a02d5003a3b5acdbc49323fdd22dddc84d125133a91fb24d26941fdd1eb602ddc6a188ec2143f5597",
+                    "sha1": "b94eb0e5e73b41dea689b75fe17018c96628c649"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/67ALlBho/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 107423,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "2cMuAZAp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.18.2",
+                "1.19.2",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "SHXp9qMm",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "1.2.1",
+              "version_number": "1.2.1",
+              "changelog": "",
+              "changelog_url": null,
+              "date_published": "2025-05-06T22:09:12.003504Z",
+              "downloads": 61326,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "pzlKTgIS",
+                  "hashes": {
+                    "sha512": "51147f427698cc4b07688eae40de61118bbf785d40dfcf0a48d6228a5e86c7b52f770c8f906f835cd00ca80b3457c5a1a9e59b0f9fa795f415f1bdb74e97aef3",
+                    "sha1": "dd43f45aaf866428344f14e1a4bfbad9b1128250"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/SHXp9qMm/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 111789,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "fWANN5B2",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.18.2",
+                "1.19.2",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "6MzrDlgI",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "1.2.0",
+              "version_number": "1.2.0",
+              "changelog": "By popular demand, Naturalist's Alligator is now back!",
+              "changelog_url": null,
+              "date_published": "2025-02-26T19:08:23.990547Z",
+              "downloads": 35825,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "RTNS98jE",
+                  "hashes": {
+                    "sha1": "745c56fe7e635de98a551cc17af3f1631c286cd7",
+                    "sha512": "c61bb5bbbda29ddb07437ad1289d1a6abe1195f71c0c43e441fb3eab0acadff886e8daa0463f330a26e58d90d5b3a3e825b19c43027bf477aca8ef92d0a38f6d"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/6MzrDlgI/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 111789,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "fWANN5B2",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "2cMuAZAp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.18.2",
+                "1.19.2",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "ILuYTjUW",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "Alex's Mobs - Naturalist Compat 1.1.0",
+              "version_number": "1.1.0",
+              "changelog": "- Added new compat for mobs\n- Added support for Minecraft 1.19.2 and 1.18.2",
+              "changelog_url": null,
+              "date_published": "2025-01-16T18:43:16.662301Z",
+              "downloads": 18606,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "eBFuOQy8",
+                  "hashes": {
+                    "sha1": "229ef9061458949b8546dbe8e90e82c5f350dd08",
+                    "sha512": "1d0a796b29138b465a924b5dc5d1c24c5bdda70af873457df58ef4df263f1cb49c6e2f77ebedadf886e5e8cbe11ad53d9184cbd515355ae3f0ed0a8b62f9f305"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/ILuYTjUW/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 112820,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "fWANN5B2",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "2cMuAZAp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "Ysu2bkIs",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "1.0.1",
+              "version_number": "1.0.1",
+              "changelog": "Fixed wrong pack.png",
+              "changelog_url": null,
+              "date_published": "2024-11-29T22:13:41.078828Z",
+              "downloads": 5981,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "ugOMiLzU",
+                  "hashes": {
+                    "sha512": "db4cf4314b3c6513557d5ad4d363caecba9eafda49efc06e64b0f7693d893e71c4b3bcab7a463a954e0a646094f7091acbdf056a4e2809bcdf1ac10e92eadada",
+                    "sha1": "7e7e5e5e5fbf85e5879cb13d02bd088f8d7542a0"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/Ysu2bkIs/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 112130,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "2cMuAZAp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "fWANN5B2",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "pgYuGYnC",
+              "project_id": "DuiEs193",
+              "author_id": "7GVUGBuH",
+              "featured": false,
+              "name": "1.0.0",
+              "version_number": "1.0.0",
+              "changelog": "Initial release.",
+              "changelog_url": null,
+              "date_published": "2024-11-29T21:40:08.381101Z",
+              "downloads": 251,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "a4zDKNF9",
+                  "hashes": {
+                    "sha1": "6071d0015cc2b62d7b9e177dcc572bd33ae73cc8",
+                    "sha512": "5e22bd445b3ea88dc949f4f48f3bd9e222d464627b8eb26b7794f3604c9d1fb54fcc51e6f39e059b5824f4c6323c04bd27294575d8d1a775dc5d46c5a7ee4465"
+                  },
+                  "url": "https://cdn.modrinth.com/data/DuiEs193/versions/pgYuGYnC/Compat_AlexsMobs-Naturalist.jar",
+                  "filename": "Compat_AlexsMobs-Naturalist.jar",
+                  "primary": true,
+                  "size": 157450,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "2cMuAZAp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "fWANN5B2",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.18.2",
+            "1.19.2",
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "environment": "client_and_server",
+          "id": "67ALlBho",
+          "project_id": "DuiEs193",
+          "author_id": "7GVUGBuH",
+          "featured": false,
+          "name": "1.3.0",
+          "version_number": "1.3.0",
+          "changelog": "",
+          "changelog_url": null,
+          "date_published": "2025-08-22T18:49:23.880092Z",
+          "downloads": 175199,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "I2NGKObm",
+              "hashes": {
+                "sha512": "76f014fea734855cee2d235e9605395964a08b362edbef7a02d5003a3b5acdbc49323fdd22dddc84d125133a91fb24d26941fdd1eb602ddc6a188ec2143f5597",
+                "sha1": "b94eb0e5e73b41dea689b75fe17018c96628c649"
+              },
+              "url": "https://cdn.modrinth.com/data/DuiEs193/versions/67ALlBho/Compat_AlexsMobs-Naturalist.jar",
+              "filename": "Compat_AlexsMobs-Naturalist.jar",
+              "primary": true,
+              "size": 107423,
+              "file_type": null
+            }
+          ],
+          "dependencies": [
+            {
+              "version_id": null,
+              "project_id": "2cMuAZAp",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "F8BQNPWX",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ]
+        }
+      },
+      {
+        "hit": {
+          "project_id": "CTH8wz7E",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "tlc_naturalist-lite",
+          "author": "berezka",
+          "author_id": "cOenSOjU",
+          "organization": "berezka",
+          "organization_id": "8dcg42Fj",
+          "title": "The Lost City and Naturalist Lite",
+          "description": "This mods adds mobs from Naturalist Lite to the lost city",
+          "categories": [
+            "adventure",
+            "forge",
+            "worldgen"
+          ],
+          "display_categories": [
+            "adventure",
+            "forge",
+            "worldgen"
+          ],
+          "versions": [
+            "1.20.1"
+          ],
+          "downloads": 24063,
+          "follows": 4,
+          "icon_url": "https://cdn.modrinth.com/data/CTH8wz7E/1d5acab9319b08e39a21f0af7686543cbbe4825e_96.webp",
+          "date_created": "2025-07-28T18:13:26.829507+00:00",
+          "date_modified": "2025-07-25T12:00:20.927735+00:00",
+          "latest_version": "DBSXLeO0",
+          "license": "LicenseRef-All-Rights-Reserved",
+          "client_side": "required",
+          "server_side": "required",
+          "environment": [
+            "client_and_server"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/CTH8wz7E/images/843ef5e214e9d2333e69bdaf1fbe5024005a1c32_350.webp"
+          ],
+          "featured_gallery": "https://cdn.modrinth.com/data/CTH8wz7E/images/829c6a3fcd6acfa89a678c8b5fbaf66c35704cb6_350.webp",
+          "color": 1974045
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/CTH8wz7E",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "required",
+            "game_versions": [
+              "1.20.1"
+            ],
+            "environment": [
+              "client_and_server"
+            ],
+            "id": "CTH8wz7E",
+            "slug": "tlc_naturalist-lite",
+            "project_type": "mod",
+            "team": "Inghrmqq",
+            "organization": "8dcg42Fj",
+            "title": "The Lost City and Naturalist Lite",
+            "description": "This mods adds mobs from Naturalist Lite to the lost city",
+            "body": "🐊 The Lost City and Naturalist (Lite)\n\nEng:\n\nThis addon brings Naturalist (Lite) animals into the world of The Lost City.\nCurrently, you can encounter crocodiles lurking in the sewers — but more creatures will come in future updates!\n\n🛠️ Required mods:\n\n🔗 [The Lost City](https://modrinth.com/mod/the-lost-city-by-berezka)\n\n🔗 [Berezka Library](https://modrinth.com/mod/berezkas-library)\n\n🔗 [Naturalist](https://modrinth.com/mod/naturalist)\n\n💬 Join our Discord to stay updated, report issues, and suggest new features:\n👉 https://discord.gg/pfaWAjf4Wp\n\n\n\nРу:\n\nЭтот аддон добавляет животных из Naturalist Lite в мир мода The Lost City.\nНа данный момент в затопленных канализациях вы можете встретить крокодилов,\nно в будущем появятся и другие существа!\n\n🛠️ Обязательные моды для работы:\n\n🔗 [The Lost City](https://modrinth.com/mod/the-lost-city-by-berezka)\n\n🔗 [Berezka Library](https://modrinth.com/mod/berezkas-library)\n\n🔗 [Naturalist](https://modrinth.com/mod/naturalist)\n\n💬 Присоединяйтесь к нашему сообществу в Discord, чтобы следить за обновлениями и делиться идеями:\n👉 https://discord.gg/pfaWAjf4Wp",
+            "body_url": null,
+            "published": "2025-07-25T11:53:10.130844Z",
+            "updated": "2025-07-25T12:00:21.401641Z",
+            "approved": "2025-07-28T18:13:26.829507Z",
+            "queued": "2025-07-25T12:00:58.641389Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LicenseRef-All-Rights-Reserved",
+              "name": "",
+              "url": null
+            },
+            "downloads": 24093,
+            "followers": 4,
+            "categories": [
+              "adventure",
+              "worldgen"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "forge"
+            ],
+            "versions": [
+              "DBSXLeO0"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/CTH8wz7E/1d5acab9319b08e39a21f0af7686543cbbe4825e_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/CTH8wz7E/1d5acab9319b08e39a21f0af7686543cbbe4825e.png",
+            "issues_url": null,
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": "https://discord.gg/pfaWAjf4Wp",
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/CTH8wz7E/images/843ef5e214e9d2333e69bdaf1fbe5024005a1c32_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/CTH8wz7E/images/843ef5e214e9d2333e69bdaf1fbe5024005a1c32.png",
+                "featured": false,
+                "title": "new sewer variant",
+                "description": null,
+                "created": "2025-07-25T11:58:33.361320Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/CTH8wz7E/images/829c6a3fcd6acfa89a678c8b5fbaf66c35704cb6_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/CTH8wz7E/images/829c6a3fcd6acfa89a678c8b5fbaf66c35704cb6.png",
+                "featured": true,
+                "title": "new sewer variant",
+                "description": null,
+                "created": "2025-07-25T11:58:44.351168Z",
+                "ordering": 1
+              }
+            ],
+            "color": 1974045,
+            "thread_id": "scRBdIBj",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/CTH8wz7E/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "DBSXLeO0",
+              "project_id": "CTH8wz7E",
+              "author_id": "cOenSOjU",
+              "featured": false,
+              "name": "The Lost City and Naturalist Lite 1.0.0",
+              "version_number": "1.0.0",
+              "changelog": "Eng:\n-first version\nРу:\n-первая версия",
+              "changelog_url": null,
+              "date_published": "2025-07-25T12:00:21.401641Z",
+              "downloads": 24093,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "umqHitaG",
+                  "hashes": {
+                    "sha512": "282578b37f5771c5a3eee130a45781ac37334ce04d5e12a39eaba6723bd20f5a174b9f636e3fcd0e922e7ae48373028dc11afc842a5526a6136fb5d4f7f5870f",
+                    "sha1": "06344bdc8b6a53ed8b6294df4affd5cd433ec17b"
+                  },
+                  "url": "https://cdn.modrinth.com/data/CTH8wz7E/versions/DBSXLeO0/lostcity_and_naturalist_lite-1.0.0.jar",
+                  "filename": "lostcity_and_naturalist_lite-1.0.0.jar",
+                  "primary": true,
+                  "size": 10497,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "F8BQNPWX",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "hOq8z2B6",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "DaHQ5DDg",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "environment": "client_and_server",
+          "id": "DBSXLeO0",
+          "project_id": "CTH8wz7E",
+          "author_id": "cOenSOjU",
+          "featured": false,
+          "name": "The Lost City and Naturalist Lite 1.0.0",
+          "version_number": "1.0.0",
+          "changelog": "Eng:\n-first version\nРу:\n-первая версия",
+          "changelog_url": null,
+          "date_published": "2025-07-25T12:00:21.401641Z",
+          "downloads": 24093,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "umqHitaG",
+              "hashes": {
+                "sha512": "282578b37f5771c5a3eee130a45781ac37334ce04d5e12a39eaba6723bd20f5a174b9f636e3fcd0e922e7ae48373028dc11afc842a5526a6136fb5d4f7f5870f",
+                "sha1": "06344bdc8b6a53ed8b6294df4affd5cd433ec17b"
+              },
+              "url": "https://cdn.modrinth.com/data/CTH8wz7E/versions/DBSXLeO0/lostcity_and_naturalist_lite-1.0.0.jar",
+              "filename": "lostcity_and_naturalist_lite-1.0.0.jar",
+              "primary": true,
+              "size": 10497,
+              "file_type": null
+            }
+          ],
+          "dependencies": [
+            {
+              "version_id": null,
+              "project_id": "F8BQNPWX",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "hOq8z2B6",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "DaHQ5DDg",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

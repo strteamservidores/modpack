@@ -1,0 +1,556 @@
+{
+  "collectedAt": "2026-12-16T17:14:31.770698+00:00",
+  "result": {
+    "query": "Cape Provider",
+    "search": {
+      "url": "https://api.modrinth.com/v2/search?query=Cape+Provider&limit=5",
+      "status": 200,
+      "data": {
+        "hits": [
+          {
+            "project_id": "orXAsira",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "cape-provider",
+            "author": "litetex",
+            "author_id": "wdLzQIh0",
+            "organization": null,
+            "organization_id": null,
+            "title": "Cape Provider",
+            "description": "Provides you with capes!\n\nYou can choose from various providers or add your own",
+            "categories": [
+              "decoration",
+              "equipment",
+              "fabric",
+              "social",
+              "utility"
+            ],
+            "display_categories": [
+              "fabric",
+              "utility"
+            ],
+            "versions": [
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.6-rc1",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3",
+              "26.3-rc-2",
+              "26.3-rc-3",
+              "26.4",
+              "26.4-rc-1"
+            ],
+            "downloads": 6851749,
+            "follows": 181,
+            "icon_url": "https://cdn.modrinth.com/data/orXAsira/848e384494a5e9a5cb60c343b7c65dcfc973a669.png",
+            "date_created": "2025-03-11T11:41:42.855770+00:00",
+            "date_modified": "2026-12-05T20:10:12.986562+00:00",
+            "latest_version": "eOhI1y1p",
+            "license": "LGPL-2.1-or-later",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/orXAsira/images/c8468cd5eee45add979c6a475dd2c861eaa585eb.webp"
+            ],
+            "featured_gallery": "https://cdn.modrinth.com/data/orXAsira/images/62fdf8826a56eb710d52945fd94936850f1600f8.webp",
+            "color": 4590603
+          },
+          {
+            "project_id": "Lx3FZzKE",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "cape-provider-x",
+            "author": "syanicxd",
+            "author_id": "86n7fA7f",
+            "organization": null,
+            "organization_id": null,
+            "title": "Cape Provider X (also PiCapes Mod)",
+            "description": "Fork of Cape Provider Mod with upgrades by xsyanic and extended providers (PiCapes, Cosmetica, SkinMC, etc.)",
+            "categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "game-mechanics",
+              "library",
+              "magic",
+              "technology",
+              "utility"
+            ],
+            "display_categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "magic",
+              "utility"
+            ],
+            "versions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "downloads": 26175,
+            "follows": 18,
+            "icon_url": "https://cdn.modrinth.com/data/Lx3FZzKE/21412c9dd5c35b8c9bf35d05a25673bce53fbac4_96.webp",
+            "date_created": "2025-09-27T22:36:18.717428+00:00",
+            "date_modified": "2026-10-18T09:26:39.969554+00:00",
+            "latest_version": "mFaVxaAq",
+            "license": "LGPL-2.1-or-later",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [
+              "derivative_work"
+            ],
+            "gallery": [
+              "https://cdn.modrinth.com/data/Lx3FZzKE/images/1a1e6dd7f17fc7186d4d642055fc530b8336b173_350.webp",
+              "https://cdn.modrinth.com/data/Lx3FZzKE/images/6a279699b15c6ed3f6ee96bcd9c7f311c2d60042_350.webp",
+              "https://cdn.modrinth.com/data/Lx3FZzKE/images/c375ea5cf71308d8e934dbaab3c2be550637ecae_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 1973301
+          }
+        ],
+        "offset": 0,
+        "limit": 5,
+        "total_hits": 2
+      }
+    },
+    "projects": [
+      {
+        "hit": {
+          "project_id": "orXAsira",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "cape-provider",
+          "author": "litetex",
+          "author_id": "wdLzQIh0",
+          "organization": null,
+          "organization_id": null,
+          "title": "Cape Provider",
+          "description": "Provides you with capes!\n\nYou can choose from various providers or add your own",
+          "categories": [
+            "decoration",
+            "equipment",
+            "fabric",
+            "social",
+            "utility"
+          ],
+          "display_categories": [
+            "fabric",
+            "utility"
+          ],
+          "versions": [
+            "1.21",
+            "1.21.1",
+            "1.21.10",
+            "1.21.11",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.6-rc1",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3",
+            "26.3-rc-2",
+            "26.3-rc-3",
+            "26.4",
+            "26.4-rc-1"
+          ],
+          "downloads": 6851749,
+          "follows": 181,
+          "icon_url": "https://cdn.modrinth.com/data/orXAsira/848e384494a5e9a5cb60c343b7c65dcfc973a669.png",
+          "date_created": "2025-03-11T11:41:42.855770+00:00",
+          "date_modified": "2026-12-05T20:10:12.986562+00:00",
+          "latest_version": "eOhI1y1p",
+          "license": "LGPL-2.1-or-later",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/orXAsira/images/c8468cd5eee45add979c6a475dd2c861eaa585eb.webp"
+          ],
+          "featured_gallery": "https://cdn.modrinth.com/data/orXAsira/images/62fdf8826a56eb710d52945fd94936850f1600f8.webp",
+          "color": 4590603
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/orXAsira",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.6-rc1",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3",
+              "26.3-rc-2",
+              "26.3-rc-3",
+              "26.4",
+              "26.4-rc-1"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "orXAsira",
+            "slug": "cape-provider",
+            "project_type": "mod",
+            "team": "TNL7RCbg",
+            "organization": null,
+            "title": "Cape Provider",
+            "description": "Provides you with capes!\n\nYou can choose from various providers or add your own",
+            "body": "\n\n<img align=\"right\" src=\"https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/src/main/resources/assets/icon.png\" width=192 />\n\nProvides you with capes!\n\nYou can choose from various providers or add your own.\n\nImproved/Reworked version of the [\"Capes\" mod](https://github.com/CaelTheColher/Capes):\n* Improved and easier cape provider integration\n* Allows ordering providers\n* Support for custom providers\n* More options to fine tune how capes are applied\n* Written only in Java (no Kotlin needed)\n* Various fixes and improvements\n\n### Creating a custom cape provider\n\n<img align=\"right\" src=\"https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/assets/config-2.avif\" width=360 />\n\nThe mod provides many different ways how a provider can be added.\n\nThe following possibilities are sorted by simplicity:\n\n#### Simple Local Provider\n\n> Recommended for:\n> * Users that just want a customizable cape \n> * Modpacks (using `config/cape-provider/simple-custom`)\n\nThe simplest way to display a cape is by going into the `config/cape-provider` directory and creating a cape texture file named `cape.png`.\n\nAdditionally there are the following optional files:\n* `owners.txt` - Determines which player names or UUIDs will get the cape displayed. If this file is not present then all players will display with the cape.\n* `name.txt` - To override the display name of the provider\n\nYou can also add more providers by creating corresponding directories in `config/cape-provider/simple-custom`.<br/>Example: `config/cape-provider/simple-custom/my-super-cool-provider/cape.png`\n\n#### Remote Provider in configuration\n\n> Recommended for:\n> * Users that want to add a custom remote provider\n\nThis demo showcases how to apply the capes inside [``custom-cape-demo``](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/custom-cape-demo).\n\n1. Open the config file located in ``config/cape-provider/config.json``\n2. In the ``remoteCustomProviders`` section add the following entry:\n    ```jsonc\n    {\n      \"id\": \"cp1\",\n      \"name\": \"CustomProvider1\",\n      // You can replace uuid with $id, $name or $idNoHyphen to customize the cape per Player\n      \"uriTemplate\": \"https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/custom-cape-demo/uuid.png\"\n    }\n    ```\n    <details><summary>Example for SkinMC</summary>\n\n    ```jsonc\n    {\n      \"id\": \"skinmc\",\n      \"name\": \"SkinMC\",\n      \"uriTemplate\": \"https://skinmc.net/api/v1/skinmcCape/$id\"\n    }\n    ```\n\n    </details>\n3. Restart the game and activate the provider\n\nFor more details have a look at [RemoteCustomProvider](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/src/main/java/net/litetex/capes/provider/custom/remote/RemoteCustomProvider.java) and [RemoteCustomProviderConfig](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/src/main/java/net/litetex/capes/provider/custom/remote/RemoteCustomProviderConfig.java)\n\nNOTE: Texture resolvers can be selected using the `textureResolverId` attribute (see below for details).\n\n#### via Mods\n\n> Recommended for:\n> * Mods\n\nIf you are a mod developer and want to e.g. display a cape for supporters or contributors of your mod, you can provide it using the mod's resources and/or metadata in ``fabric.mod.json``.\nThe overall behavior is similar to how [``modmenu``](https://github.com/TerraformersMC/ModMenu?tab=readme-ov-file#fabric-metadata-api) handles this.\n\n##### Local/Simple (Recommended)\n\nThis approach requires no network communication and is the recommended way.\nIt works by reading metadata and resources from the `cape` directory.\n\nHere is an example:\n1. Add the following mod metadata:\n    ``fabric.mod.json``\n    ```json5\n    {\n      ...\n      \"custom\": {\n        \"cape\": \"Contributors\"\n      }\n    }\n    ```\n2. Create a `cape` directory inside `resources`\n3. Add the cape texture in `cape/cape.png`\n4. Add the players that should be given the cape in `cape/owners.txt` with their UUIDs or names\n\n<details><summary>Note: There is also a more detailed variant</summary>\n\n``fabric.mod.json``\n```json5\n{\n  \"custom\": {\n    \"cape\": {\n      \"name-extra\": \"Contributors\",\n      \"owners\": {\n        // You can also used UUIDs\n        \"names\": [\n          \"Notch\"\n        ]\n      }\n    }\n  }\n}\n```\n\n</details>\n\nThe mod uses this strategy itself. See the [`fabric.mod.json`](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/src/main/resources/fabric.mod.json) or [`cape` directory](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/src/main/resources/cape) for details.\n\n##### Remote\n\nHere's an example implementation that shows how a remote cape provider can be added:\n\n``fabric.mod.json``\n```json5\n{\n  ...\n  \"custom\": {\n    \"cape\": \"https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/custom-cape-demo/uuid.png\"\n  }\n}\n```\n\n<details><summary>Here's a more detailed variant</summary>\n\n``fabric.mod.json``\n```json5\n{\n  \"custom\": {\n    \"cape\": {\n      // Gives everyone a christmas cape\n      // You can also use variables here, like $uuid. See above for more details\n      // You may have to escape the $ with \\ or you can alternatively use § instead of $\n      // Alternative: \"uriTemplate\"\n      \"url\": \"https://example.org/textures/§uuid.png\",\n      \"changeCapeUrl\": \"https://...\",\n      \"rateLimitedReqPerSec\": 20 // Default is 20\n    }\n  }\n}\n```\n\n</details>\n\n#### Programmatic\n\nYou can also create a [programmatic cape provider](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/docs/PROGRAMMATIC_PROVIDER.md).\n\n### Further notes\n\n#### Maximum size\n\nImages/Textures should not exceed 10MB. Otherwise they might be ignored.\n\n#### Texture resolvers / Animated textures\n\nThe following resolvers are currently built-in:\n\n| Resolver-ID | Animated | Format | Example | Notes |\n| --- | --- | --- | --- | --- |\n| `default` / null | ❌ | [PNG](https://de.wikipedia.org/wiki/Portable_Network_Graphics) | [uuid.png](https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/custom-cape-demo/uuid.png) | |\n| `sprite` | ✔ | Stacked [PNG](https://de.wikipedia.org/wiki/Portable_Network_Graphics) | [animated.png](https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/custom-cape-demo/animated.png) | |\n| `gif` | ✔ | [GIF](https://de.wikipedia.org/wiki/Graphics_Interchange_Format) | [animated.gif](https://raw.githubusercontent.com/litetex-oss/mcm-cape-provider/refs/heads/dev/custom-cape-demo/animated.gif) | _Usage not recommended_<br/>GIFs require more resources when compared to more modern formats like PNG. |\n\nPlease note that animated textures can be frozen or completely disabled in the settings.\n\n\n",
+            "body_url": null,
+            "published": "2025-03-09T20:58:24.093612Z",
+            "updated": "2026-12-05T20:10:13.637460Z",
+            "approved": "2025-03-11T11:41:42.855770Z",
+            "queued": "2025-03-09T21:28:51.246587Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LGPL-2.1-or-later",
+              "name": "GNU Lesser General Public License v2.1 or later",
+              "url": null
+            },
+            "downloads": 6867425,
+            "followers": 182,
+            "categories": [
+              "utility"
+            ],
+            "additional_categories": [
+              "decoration",
+              "equipment",
+              "social"
+            ],
+            "loaders": [
+              "fabric"
+            ],
+            "versions": [
+              "FSilBdn4",
+              "IqOa44ps",
+              "KlgBF6TO",
+              "NiXTfPsX",
+              "Es9UfZEs",
+              "E0ip1wN2",
+              "vNrOtLhJ",
+              "fJpq5BTR",
+              "FADbyBoC",
+              "WrHh2OZw",
+              "Sc1hm9E8",
+              "dMD1gkym",
+              "GyaNArWY",
+              "7FV01Drj",
+              "H1mGJBU5",
+              "Guii8t2f",
+              "vwI2lt3i",
+              "hkOteqqY",
+              "nt53Ry56",
+              "51LuDPaU",
+              "vDbUFjEa",
+              "WiPMOUa8",
+              "rxDooCVe",
+              "UHGg6Nh2",
+              "5Ov3WVg8",
+              "6bSwsL3J",
+              "6iIBEQY5",
+              "oDuorUce",
+              "gHvCxQqB",
+              "Pd5Wkxvx",
+              "2Sq1sgWH",
+              "BImCxUfX",
+              "FoDUfCif",
+              "GILlUz33",
+              "molTCsgf",
+              "Puw7YiUS",
+              "qIWQyEta",
+              "ehiQHMI3",
+              "8uj3EpQc",
+              "lnHTo4mY",
+              "eOhI1y1p"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/orXAsira/848e384494a5e9a5cb60c343b7c65dcfc973a669.png",
+            "raw_icon_url": "https://cdn.modrinth.com/data/orXAsira/848e384494a5e9a5cb60c343b7c65dcfc973a669.png",
+            "issues_url": "https://github.com/litetex-oss/mcm-cape-provider/issues",
+            "source_url": "https://github.com/litetex-oss/mcm-cape-provider",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/orXAsira/images/62fdf8826a56eb710d52945fd94936850f1600f8.webp",
+                "raw_url": "https://cdn.modrinth.com/data/orXAsira/images/62fdf8826a56eb710d52945fd94936850f1600f8.webp",
+                "featured": true,
+                "title": "Config",
+                "description": "Allows you to activate and reorder different providers and shows a preview",
+                "created": "2026-04-11T17:44:34.308247Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/orXAsira/images/c8468cd5eee45add979c6a475dd2c861eaa585eb.webp",
+                "raw_url": "https://cdn.modrinth.com/data/orXAsira/images/c8468cd5eee45add979c6a475dd2c861eaa585eb.webp",
+                "featured": false,
+                "title": "Config: Custom provider",
+                "description": "Allows custom cape providers",
+                "created": "2026-04-11T17:44:55.664066Z",
+                "ordering": 0
+              }
+            ],
+            "color": 4590603,
+            "thread_id": "SjpgNlZu",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/orXAsira/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      },
+      {
+        "hit": {
+          "project_id": "Lx3FZzKE",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "cape-provider-x",
+          "author": "syanicxd",
+          "author_id": "86n7fA7f",
+          "organization": null,
+          "organization_id": null,
+          "title": "Cape Provider X (also PiCapes Mod)",
+          "description": "Fork of Cape Provider Mod with upgrades by xsyanic and extended providers (PiCapes, Cosmetica, SkinMC, etc.)",
+          "categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "game-mechanics",
+            "library",
+            "magic",
+            "technology",
+            "utility"
+          ],
+          "display_categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "magic",
+            "utility"
+          ],
+          "versions": [
+            "1.21.10",
+            "1.21.11",
+            "1.21.4",
+            "1.21.8",
+            "1.21.9",
+            "1.8.9",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3"
+          ],
+          "downloads": 26175,
+          "follows": 18,
+          "icon_url": "https://cdn.modrinth.com/data/Lx3FZzKE/21412c9dd5c35b8c9bf35d05a25673bce53fbac4_96.webp",
+          "date_created": "2025-09-27T22:36:18.717428+00:00",
+          "date_modified": "2026-10-18T09:26:39.969554+00:00",
+          "latest_version": "mFaVxaAq",
+          "license": "LGPL-2.1-or-later",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [
+            "derivative_work"
+          ],
+          "gallery": [
+            "https://cdn.modrinth.com/data/Lx3FZzKE/images/1a1e6dd7f17fc7186d4d642055fc530b8336b173_350.webp",
+            "https://cdn.modrinth.com/data/Lx3FZzKE/images/6a279699b15c6ed3f6ee96bcd9c7f311c2d60042_350.webp",
+            "https://cdn.modrinth.com/data/Lx3FZzKE/images/c375ea5cf71308d8e934dbaab3c2be550637ecae_350.webp"
+          ],
+          "featured_gallery": null,
+          "color": 1973301
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/Lx3FZzKE",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "Lx3FZzKE",
+            "slug": "cape-provider-x",
+            "project_type": "mod",
+            "team": "z5Pg0cvo",
+            "organization": null,
+            "title": "Cape Provider X (also PiCapes Mod)",
+            "description": "Fork of Cape Provider Mod with upgrades by xsyanic and extended providers (PiCapes, Cosmetica, SkinMC, etc.)",
+            "body": "# Cape Provider X\n\n<img align=\"right\" src=\"https://raw.githubusercontent.com/picapes/cape-provider-x/refs/heads/dev/src/main/resources/assets/icon.png\" width=\"192\" />\n\nAdds capes to your game!  \n\nChoose from multiple providers or configure your own.  \n\n---\n\n### ✨ About\nCape Provider X is a modified version of the [**Cape Provider** mod](https://github.com/litetex-oss/mcm-cape-provider), maintained by [@xsyanic](https://github.com/xsyanic).  \nIt contains everything from the original mod, plus additional improvements and integrations.\n\n---\n\n### 📙 How to apply capes from PiCapes?\n\n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/_d0Ekxj8KKo\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n\n---\n\n### ⚠️ Compatibility Notice\nYou **must remove any other cape-related mods** before using Cape Provider X.  \nHaving multiple cape mods installed at the same time will cause **conflicts and game crashes**.  \n\n---\n\n### 🔧 Changes in This Version\n- Tweaks and improvements by **@xsyanic**  \n- Added support for [**✨ PiCapes**](https://picapes.github.io)  \n- Added support for [SkinMC Capes](https://skinmc.net/capes)\n- Added proper support for [Cosmetica Capes](https://cosmetica.cc/) (`-p3` and above)  [Including Animated Cape Support]\n- General fixes and stability improvements \n- Cape visible in Offline mode servers too\n- Config file renamed to `config/cape-provider-x.json5` *(to avoid conflicts with the original mod’s config)*  \n  \n---\n\n### 📖 Configuration & Custom Providers\n- The [programmatic cape provider](https://github.com/litetex-oss/mcm-cape-provider/tree/dev/PROGRAMMATIC_PROVIDER.md) and `fabric.mod.json` function exactly the same as in the original.  \n- For implementing your own provider, see the [custom cape provider guide](https://github.com/litetex-oss/mcm-cape-provider#creating-a-custom-cape-provider).  \n- Just note: the config path has changed to: `config/cape-provider-x.json5`\n\n---\n\n### 🙌 Credits & Contributions\n- **Original Mod**: [Cape Provider](https://github.com/litetex-oss/mcm-cape-provider) by [@litetex](https://github.com/litetex-oss)  \n- **Modifications & Maintenance**: [@xsyanic](https://github.com/xsyanic)  \n- **Ports for Forge 1.8.9 & Fabric 1.21.4**: [@aka5h](https://modrinth.com/user/aka5h)\n- **PiCapes Integration**: [PiCapes Project](https://picapes.github.io)  \n- Community feedback, bug reports, and testing by all contributors ❤️  \n\n---\n\n💡 This project builds upon the original work, ensuring compatibility while adding modern cape sources and quality-of-life updates.\n\n",
+            "body_url": null,
+            "published": "2025-09-25T12:27:14.228244Z",
+            "updated": "2026-10-18T09:26:40.796612Z",
+            "approved": "2025-09-27T22:36:18.717428Z",
+            "queued": "2025-09-25T14:26:37.778255Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LGPL-2.1-or-later",
+              "name": "GNU Lesser General Public License v2.1 or later",
+              "url": null
+            },
+            "downloads": 26231,
+            "followers": 18,
+            "categories": [
+              "decoration",
+              "magic",
+              "utility"
+            ],
+            "additional_categories": [
+              "game-mechanics",
+              "library",
+              "technology"
+            ],
+            "loaders": [
+              "fabric",
+              "forge"
+            ],
+            "versions": [
+              "g58xFc25",
+              "D046YToh",
+              "gf7nkjsp",
+              "5fOwq3a6",
+              "ea3UURaX",
+              "4uRiP3sF",
+              "Nz5aKT9E",
+              "opBNwBRC",
+              "hZpEtXTW",
+              "6iIJGr3o",
+              "mFaVxaAq"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/Lx3FZzKE/21412c9dd5c35b8c9bf35d05a25673bce53fbac4_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/Lx3FZzKE/21412c9dd5c35b8c9bf35d05a25673bce53fbac4.png",
+            "issues_url": "https://github.com/picapes/mcm-offline-cape-provider/issues",
+            "source_url": "https://github.com/picapes/mcm-offline-cape-provider/",
+            "wiki_url": "https://picapes.github.io",
+            "discord_url": "https://dsc.gg/picapes",
+            "donation_urls": [
+              {
+                "id": "paypal",
+                "platform": "Paypal",
+                "url": "https://www.paypal.com/paypalme/syanzi"
+              }
+            ],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/1a1e6dd7f17fc7186d4d642055fc530b8336b173_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/1a1e6dd7f17fc7186d4d642055fc530b8336b173.png",
+                "featured": false,
+                "title": "Mod In-Game",
+                "description": null,
+                "created": "2025-09-25T14:18:30.721247Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/c375ea5cf71308d8e934dbaab3c2be550637ecae_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/c375ea5cf71308d8e934dbaab3c2be550637ecae.png",
+                "featured": false,
+                "title": "Extended Cape Suppliers",
+                "description": null,
+                "created": "2025-09-25T14:18:51.421306Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/6a279699b15c6ed3f6ee96bcd9c7f311c2d60042_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/Lx3FZzKE/images/6a279699b15c6ed3f6ee96bcd9c7f311c2d60042.png",
+                "featured": false,
+                "title": "Included PiCapes Support !!",
+                "description": null,
+                "created": "2025-09-25T14:19:10.258271Z",
+                "ordering": 0
+              }
+            ],
+            "color": 1973301,
+            "thread_id": "W9suRX3S",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/Lx3FZzKE/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "collectedAt": "2026-12-16T17:14:32.992678+00:00",
+  "result": {
+    "lock": {
+      "name": "ARACHNID",
+      "slug": "arachnid",
+      "projectID": 1822109,
+      "fileID": 9935954,
+      "version": "2.0.0",
+      "filename": "ARACHNID-2.0.0.jar",
+      "role": "core",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/arachnid/files/9935954"
+    },
+    "local": {
+      "path": "ARACHNID-2.0.0.jar",
+      "hashes": {
+        "sha1": "59cab9a80d8b57459e27a879148c8e78612c4109",
+        "sha256": "45b2e0afe17cb31b21f9788383a76f8a687a313107ab811b03e58f784d59b2a2",
+        "sha512": "9dd0903d1e9761f3c2ce766b49a46b4ac5f3af02aad58e3a0fb3d56ae29356f41d0af39698997fb99c2a10346c9e2a5ebae5d82218260e6900e7bc48c463276b"
+      },
+      "mods": [
+        {
+          "id": "arachnid",
+          "version": "2.0.0",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20.1,1.21)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/9dd0903d1e9761f3c2ce766b49a46b4ac5f3af02aad58e3a0fb3d56ae29356f41d0af39698997fb99c2a10346c9e2a5ebae5d82218260e6900e7bc48c463276b?algorithm=sha512",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/1822109",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/1822109/files/9935954",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}

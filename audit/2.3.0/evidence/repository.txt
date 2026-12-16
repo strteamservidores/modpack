@@ -1,0 +1,12 @@
+Branch local:
+feature/adventureplus-2.3.0-expansion
+main / v2.2.1:
+ca106bd0b3749fc32c3d0f063c274c2f540cca61
+08fa0f66c53b435e413905b91fa62c3c56e9ff2f
+Tags locais obtidas no clone:
+v2.0.0
+v2.0.1
+v2.2.0
+v2.2.1
+Diff main versus v2.2.1 exit: 0
+Diff de engine/bootstrap/workflow/payload versus v2.2.1 exit: 0

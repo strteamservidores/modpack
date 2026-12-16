@@ -1,0 +1,1088 @@
+{
+  "collectedAt": "2026-12-16T17:14:30.902890+00:00",
+  "result": {
+    "query": "BetterF3",
+    "search": {
+      "url": "https://api.modrinth.com/v2/search?query=BetterF3&limit=5",
+      "status": 200,
+      "data": {
+        "hits": [
+          {
+            "project_id": "8shC1gFX",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "betterf3",
+            "author": "TreyRuffy",
+            "author_id": "8ffpigk3",
+            "organization": null,
+            "organization_id": null,
+            "title": "BetterF3",
+            "description": "BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+            "categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "game-mechanics",
+              "neoforge",
+              "quilt",
+              "utility"
+            ],
+            "display_categories": [
+              "decoration",
+              "fabric",
+              "forge",
+              "game-mechanics",
+              "neoforge",
+              "quilt",
+              "utility"
+            ],
+            "versions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.1-pre1",
+              "1.18.2",
+              "1.19",
+              "1.19-rc1",
+              "1.19-rc2",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.3-pre2",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "22w42a",
+              "24w12a",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "downloads": 37597806,
+            "follows": 11819,
+            "icon_url": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+            "date_created": "2021-09-20T05:42:23.778430+00:00",
+            "date_modified": "2026-10-04T20:11:18.917+00:00",
+            "latest_version": "1rOnEBD0",
+            "license": "MIT",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": "https://cdn.modrinth.com/data/8shC1gFX/images/00ee650b0a73429b729db674eac8970a43ece48f_350.webp",
+            "color": 1973790
+          },
+          {
+            "project_id": "NhFO9av6",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "betterf3-stationapi",
+            "author": "ralf2oo2",
+            "author_id": "u7sMqqvy",
+            "organization": null,
+            "organization_id": null,
+            "title": "BetterF3 StationAPI",
+            "description": "BetterF3 StationAPI is a port of BetterF3 to b1.7.3 StationAPI based on the 1.16.2 version of the mod. It replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+            "categories": [
+              "babric",
+              "fabric",
+              "management",
+              "utility"
+            ],
+            "display_categories": [
+              "babric",
+              "fabric",
+              "management",
+              "utility"
+            ],
+            "versions": [
+              "b1.7.3"
+            ],
+            "downloads": 10141,
+            "follows": 11,
+            "icon_url": "https://cdn.modrinth.com/data/NhFO9av6/ec22363a112fc51e99f47559b4762e4f573a0569_96.webp",
+            "date_created": "2024-07-25T04:05:41.239952+00:00",
+            "date_modified": "2026-06-27T20:04:39.631992+00:00",
+            "latest_version": "kpncS0z4",
+            "license": "MIT",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [
+              "derivative_work"
+            ],
+            "gallery": [
+              "https://cdn.modrinth.com/data/NhFO9av6/images/19ca2e5d6851a2ea422f42c7fa6de36df698ac61_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 1710874
+          },
+          {
+            "project_id": "iZX8RqTF",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "betterf3-spark-module",
+            "author": "_zenith_",
+            "author_id": "3vWwYyZe",
+            "organization": null,
+            "organization_id": null,
+            "title": "BetterF3 - Spark Module",
+            "description": "Adds spark TPS, MSPT, CPU and GC stats to BetterF3 screen",
+            "categories": [
+              "fabric",
+              "neoforge",
+              "optimization",
+              "utility"
+            ],
+            "display_categories": [
+              "fabric",
+              "neoforge",
+              "optimization",
+              "utility"
+            ],
+            "versions": [
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.2",
+              "26.3"
+            ],
+            "downloads": 3604,
+            "follows": 5,
+            "icon_url": "https://cdn.modrinth.com/data/iZX8RqTF/066577e53d2af7c77a0dd80020b10108bf082901_96.webp",
+            "date_created": "2026-08-18T01:36:15.330458+00:00",
+            "date_modified": "2026-11-17T08:16:19.105676+00:00",
+            "latest_version": "BeCb45o3",
+            "license": "MIT",
+            "client_side": "optional",
+            "server_side": "optional",
+            "environment": [
+              "client_or_server_prefers_both"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/iZX8RqTF/images/f56e4155b3b961204c63706fe5a1d235b5653bdb_350.webp",
+              "https://cdn.modrinth.com/data/iZX8RqTF/images/79e0e2e7fe3f9ae7604a30cb7b8501f1e24fc8c2_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 3552044
+          },
+          {
+            "project_id": "wTr4BfnY",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "better-f3-reborn",
+            "author": "hypopheria",
+            "author_id": "HU6Yh1Lm",
+            "organization": null,
+            "organization_id": null,
+            "title": "Better F3 Reborn",
+            "description": "A high-performance, modular overhaul of the 1.12.2 debug menu that organizes technical data into clean, color-coded blocks. Inspired by BetterF3, it provides detailed hardware and world information optimized for technical gameplay.",
+            "categories": [
+              "forge"
+            ],
+            "display_categories": [
+              "forge"
+            ],
+            "versions": [
+              "1.12.2"
+            ],
+            "downloads": 1653,
+            "follows": 4,
+            "icon_url": "https://cdn.modrinth.com/data/wTr4BfnY/4afcd3e37c9bafe5135af4d4c0ec6a067edb66d3_96.webp",
+            "date_created": "2026-01-10T02:19:19.650829+00:00",
+            "date_modified": "2026-01-19T20:01:29.952911+00:00",
+            "latest_version": "niZk1GI9",
+            "license": "MIT",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [
+              "client_only"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/wTr4BfnY/images/be983b82175b0946ee862c68933e5cdfc671f4ae_350.webp",
+              "https://cdn.modrinth.com/data/wTr4BfnY/images/be24f1fe522277d768d0ebec3c61842bc3ef634a_350.webp",
+              "https://cdn.modrinth.com/data/wTr4BfnY/images/4f09cb6b24fa31794e088bfbbf56f0b1028aab94_350.webp",
+              "https://cdn.modrinth.com/data/wTr4BfnY/images/4e80a98edf387ab53812ef3d62caa89109930548_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 2174524
+          },
+          {
+            "project_id": "mvr4tKcF",
+            "project_type": "modpack",
+            "all_project_types": [
+              "modpack"
+            ],
+            "slug": "endermods",
+            "author": "mdj5055",
+            "author_id": "zW2rTgaD",
+            "organization": null,
+            "organization_id": null,
+            "title": "EnderMods",
+            "description": "This modpack has all my favorite mods and resource packs the main ones are barebones ,fresh animations, appleskin, continuity, shaders, watch of undying,sodium,betterf3,modmenu,lightmatica, all of Al's stuff, and way more.",
+            "categories": [
+              "fabric",
+              "optimization"
+            ],
+            "display_categories": [
+              "optimization"
+            ],
+            "versions": [
+              "1.21.10"
+            ],
+            "downloads": 1503,
+            "follows": 1,
+            "icon_url": "https://cdn.modrinth.com/data/mvr4tKcF/fbef8eb84865384d68aa9500bc11bf506ad3fa80_96.webp",
+            "date_created": "2025-11-30T01:57:39.906341+00:00",
+            "date_modified": "2025-11-26T01:55:22.269741+00:00",
+            "latest_version": "ZQAJRC6X",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "optional",
+            "server_side": "optional",
+            "environment": [
+              "client_or_server"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/mvr4tKcF/images/d6d15b4ddf11f10a6d9690af8b68446a5fc0f864_350.webp",
+              "https://cdn.modrinth.com/data/mvr4tKcF/images/45b7036848ece0d2397dd459fb8425b996df6c80_350.webp",
+              "https://cdn.modrinth.com/data/mvr4tKcF/images/83a535d93cb98e25c9f9875750304e2eb063f1bb_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 14777593
+          }
+        ],
+        "offset": 0,
+        "limit": 5,
+        "total_hits": 7
+      }
+    },
+    "projects": [
+      {
+        "hit": {
+          "project_id": "8shC1gFX",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "betterf3",
+          "author": "TreyRuffy",
+          "author_id": "8ffpigk3",
+          "organization": null,
+          "organization_id": null,
+          "title": "BetterF3",
+          "description": "BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+          "categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "game-mechanics",
+            "neoforge",
+            "quilt",
+            "utility"
+          ],
+          "display_categories": [
+            "decoration",
+            "fabric",
+            "forge",
+            "game-mechanics",
+            "neoforge",
+            "quilt",
+            "utility"
+          ],
+          "versions": [
+            "1.16",
+            "1.16.1",
+            "1.16.2",
+            "1.16.3",
+            "1.16.4",
+            "1.16.5",
+            "1.17",
+            "1.17.1",
+            "1.18",
+            "1.18.1",
+            "1.18.1-pre1",
+            "1.18.2",
+            "1.19",
+            "1.19-rc1",
+            "1.19-rc2",
+            "1.19.1",
+            "1.19.2",
+            "1.19.3",
+            "1.19.3-pre2",
+            "1.19.4",
+            "1.20",
+            "1.20.1",
+            "1.20.2",
+            "1.20.3",
+            "1.20.4",
+            "1.20.5",
+            "1.20.6",
+            "1.21",
+            "1.21.1",
+            "1.21.10",
+            "1.21.11",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "22w42a",
+            "24w12a",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3"
+          ],
+          "downloads": 37597806,
+          "follows": 11819,
+          "icon_url": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+          "date_created": "2021-09-20T05:42:23.778430+00:00",
+          "date_modified": "2026-10-04T20:11:18.917+00:00",
+          "latest_version": "1rOnEBD0",
+          "license": "MIT",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [],
+          "gallery": [],
+          "featured_gallery": "https://cdn.modrinth.com/data/8shC1gFX/images/00ee650b0a73429b729db674eac8970a43ece48f_350.webp",
+          "color": 1973790
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/8shC1gFX",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.1-pre1",
+              "1.18.2",
+              "1.19",
+              "1.19-rc1",
+              "1.19-rc2",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.3-pre2",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "22w42a",
+              "24w12a",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "8shC1gFX",
+            "slug": "betterf3",
+            "project_type": "mod",
+            "team": "uWJ0gwSz",
+            "organization": null,
+            "title": "BetterF3",
+            "description": "BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+            "body": "# BetterF3 \n![Environment: Client](https://img.shields.io/badge/environment-client-1976d2?style=flat-square)\n\n#### BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD. You can customize colors, position, add spacings, and more.\n\n#### Dependencies\n\nFabric\n* Optionally: [ModMenu](https://modrinth.com/mod/modmenu) to access the options menu\n* Included: [Cloth Config](https://modrinth.com/mod/cloth-config) to use F3 + M\n\nForge\n* Highly Recommended: [Cloth Config](https://modrinth.com/mod/cloth-config) to use F3 + M\n\n#### Features\nEach line is part of a Module, you can:\n* Change the colors of each module\n* Change the position of each module\n* Add and delete modules, as well as add spacings between them\n* Disable individual lines of a module, or disable the whole module\n* Add a shadow to the text rendered (Activated by default)\n* Change the color of the background behind all lines\n* Animations for opening/closing (with configurable speeds)\n\n#### Translations\nThis mod has been translated into multiple languages. Add or update your own language on [Crowdin](https://crowdin.com/project/betterf3)\n\n#### Development Builds\nThe latest builds can be found [here](https://github.com/TreyRuffy/BetterF3/actions/).\n\n#### Configuration\nDownloading [Cloth Config](https://modrinth.com/mod/cloth-config) allows you to press F3 + M in game to edit the F3 menu.\n##### \n\n#### Screenshots and Videos\n\n![Image](https://raw.githubusercontent.com/TreyRuffy/BetterF3/architectury/1.20/docs/readme/readme-image.png)\n![GIF](https://github.com/TreyRuffy/BetterF3/blob/architectury/1.20/docs/readme/readme-gif-image.gif?raw=true)\n\n[Video by AntVenom](https://www.youtube.com/watch?v=jbkivpOujXI&t=568s)</br>\n[Video by Boodlyneck](https://www.youtube.com/watch?v=5lcZ853-jkA&t=349s)\n\n#### Thanks to [@Nirewen](https://github.com/nirewen) for the icon.\n\n### Post any issues on the [GitHub Issues tab](https://github.com/TreyRuffy/BetterF3/issues)",
+            "body_url": null,
+            "published": "2021-09-20T05:42:23.778430Z",
+            "updated": "2026-10-04T20:11:20.139426Z",
+            "approved": "2021-09-20T05:42:23.778430Z",
+            "queued": null,
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "MIT",
+              "name": "MIT License",
+              "url": null
+            },
+            "downloads": 37619306,
+            "followers": 11822,
+            "categories": [
+              "decoration",
+              "game-mechanics",
+              "utility"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "fabric",
+              "forge",
+              "neoforge",
+              "quilt"
+            ],
+            "versions": [
+              "w841lXuC",
+              "1eRzbEj6",
+              "FGUXrYM8",
+              "hfizyzjF",
+              "yHMun8ED",
+              "u4bJ71r8",
+              "c8vyvGaW",
+              "bW0Ng49J",
+              "Uv4tFOgl",
+              "EWqUNavR",
+              "EZ6qfsTX",
+              "H4zjxa7k",
+              "4SrIvqKy",
+              "N2TDuUIv",
+              "5G2kahYC",
+              "YkAPYBjH",
+              "P6E28y68",
+              "DWvTzfFJ",
+              "k6xmp8cg",
+              "KNbHopYR",
+              "GwlU7rpA",
+              "qUyRV6XT",
+              "QIXtqgTu",
+              "RbNy07Bx",
+              "MTPw9hV7",
+              "C3hGuqnK",
+              "nuKBXZDI",
+              "83hxArpY",
+              "jFVjbyGK",
+              "vZ9QjDs5",
+              "cEflCp0r",
+              "up8zocIz",
+              "HX9I690G",
+              "NwdpRyuN",
+              "FtJ0KSLo",
+              "3Ed94XFJ",
+              "5WYwDGtD",
+              "o935ywNh",
+              "RCyVDnLg",
+              "h7DgRLng",
+              "mMlLANpz",
+              "xeIGtT2C",
+              "ytBb9iBt",
+              "cPKBdNOO",
+              "sCyychsc",
+              "7WkFnw9F",
+              "xo6HmgWj",
+              "sPcACJ3r",
+              "q61pgYQY",
+              "zlYOLCve",
+              "jwhdsLMc",
+              "cWQJKCXe",
+              "bEJZPnba",
+              "k1LlRoc9",
+              "euCaAaXx",
+              "Rbn4lbDN",
+              "AkivIlyi",
+              "CVXMTRPD",
+              "jmwTc5n8",
+              "x5zYwUMW",
+              "zttvITsK",
+              "rYpOYv1n",
+              "al1gndy9",
+              "pOSEJ8yy",
+              "VIA6xHkC",
+              "v0mwC68L",
+              "NcuBKkeE",
+              "sXO3idkS",
+              "TobtOr9W",
+              "ZW0qMBZF",
+              "e5tIjkBO",
+              "4iASq6Tm",
+              "FRL9fveN",
+              "535e2P1K",
+              "phATjGhF",
+              "VdCTYQJE",
+              "maXNB1dn",
+              "HPporrSc",
+              "9h3xhh9m",
+              "729ec3Jf",
+              "qQsaCBRd",
+              "dfWnohnD",
+              "yioiBxNH",
+              "DHCqyQtH",
+              "GioyhafN",
+              "yBR88ogY",
+              "jXPV1xrH",
+              "H64URfLd",
+              "ZX0LKxDz",
+              "OUojozcW",
+              "O4MbFLF2",
+              "nIoTbJd0",
+              "5QmRxbNU",
+              "Qw1nhj7u",
+              "HTssDOs8",
+              "KyJg8lUb",
+              "muu5JUaM",
+              "WE4MaJY3",
+              "5GMwbpQh",
+              "aRWqyAza",
+              "qX8kcwKf",
+              "GKmHNRiK",
+              "6zNdg01Z",
+              "TVXtAI9s",
+              "OHos0BN3",
+              "XB7u4eSf",
+              "1rOnEBD0"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+            "raw_icon_url": "https://cdn.modrinth.com//data/8shC1gFX/icon.png",
+            "issues_url": "https://github.com/TreyRuffy/BetterF3/issues/",
+            "source_url": "https://github.com/TreyRuffy/BetterF3",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [
+              {
+                "id": "bmac",
+                "platform": "Bmac",
+                "url": "https://www.buymeacoffee.com/TreyRuffy"
+              },
+              {
+                "id": "github",
+                "platform": "Github",
+                "url": "https://github.com/sponsors/TreyRuffy"
+              }
+            ],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/8shC1gFX/images/00ee650b0a73429b729db674eac8970a43ece48f_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/8shC1gFX/images/546fc6d22a9adeb148ea1f278eaec9a55640aa56.png",
+                "featured": true,
+                "title": "F3 Menu",
+                "description": "The colored F3 menu",
+                "created": "2022-05-20T19:58:23.772019Z",
+                "ordering": 0
+              }
+            ],
+            "color": 1973790,
+            "thread_id": "8shC1gFX",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/8shC1gFX/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "xo6HmgWj",
+              "project_id": "8shC1gFX",
+              "author_id": "8ffpigk3",
+              "featured": false,
+              "name": "BetterF3 Forge v7.0.2 (1.20/1.20.1)",
+              "version_number": "7.0.2",
+              "changelog": "## BetterF3 v7.0.2 for Minecraft 1.20/1.20.1\nPublished 2023-11-13\n\n### Fixed\n- Fix memory color toggle and time format\n- Fix log spam\n\nFull Changelog: [`v7.0.1...v7.0.2`](https://github.com/TreyRuffy/BetterF3/compare/v7.0.1...v7.0.2)",
+              "changelog_url": null,
+              "date_published": "2023-11-13T04:17:25.937180Z",
+              "downloads": 4089189,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "qidGIa0m",
+                  "hashes": {
+                    "sha512": "e88ce04d601a5953de909edaabb49dad9eea2c3a9ccccb1247fd041554b30794d4d4c315be065c90b1017cbd798199e644fe8d905125f4c431ddb8eaf170dd15",
+                    "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d"
+                  },
+                  "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/xo6HmgWj/BetterF3-7.0.2-Forge-1.20.1.jar",
+                  "filename": "BetterF3-7.0.2-Forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 468517,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_only",
+              "id": "3Ed94XFJ",
+              "project_id": "8shC1gFX",
+              "author_id": "8ffpigk3",
+              "featured": false,
+              "name": "BetterF3 Forge v7.0.1 (1.20/1.20.1)",
+              "version_number": "7.0.1",
+              "changelog": "## BetterF3 v7.0.1 for Minecraft 1.20/1.20.1\nPublished 2023-07-13\n\n### Added\n* 1.20(.1) support for Fabric and Forge\n\nFull Changelog: [`v7.0.0...v7.0.1`](https://github.com/TreyRuffy/BetterF3/compare/v7.0.0...v7.0.1)",
+              "changelog_url": null,
+              "date_published": "2023-07-13T04:22:08.273145Z",
+              "downloads": 85989,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "t6cgNgQp",
+                  "hashes": {
+                    "sha512": "24e9895e8ca9016a48bbb07f2367304fc71321f70cd78f86d090b096a49bf260b442cefb20bfb15bc42d30089a81c46a0121269b325273bc474d035670bb68bb",
+                    "sha1": "3a422b2a055ddbe7d1ca7d5ca4b6a3280ff94a4b"
+                  },
+                  "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/3Ed94XFJ/BetterF3-7.0.1-Forge-1.20.1.jar",
+                  "filename": "BetterF3-7.0.1-Forge-1.20.1.jar",
+                  "primary": true,
+                  "size": 456795,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.20",
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "environment": "client_only",
+          "id": "xo6HmgWj",
+          "project_id": "8shC1gFX",
+          "author_id": "8ffpigk3",
+          "featured": false,
+          "name": "BetterF3 Forge v7.0.2 (1.20/1.20.1)",
+          "version_number": "7.0.2",
+          "changelog": "## BetterF3 v7.0.2 for Minecraft 1.20/1.20.1\nPublished 2023-11-13\n\n### Fixed\n- Fix memory color toggle and time format\n- Fix log spam\n\nFull Changelog: [`v7.0.1...v7.0.2`](https://github.com/TreyRuffy/BetterF3/compare/v7.0.1...v7.0.2)",
+          "changelog_url": null,
+          "date_published": "2023-11-13T04:17:25.937180Z",
+          "downloads": 4089189,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "qidGIa0m",
+              "hashes": {
+                "sha512": "e88ce04d601a5953de909edaabb49dad9eea2c3a9ccccb1247fd041554b30794d4d4c315be065c90b1017cbd798199e644fe8d905125f4c431ddb8eaf170dd15",
+                "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d"
+              },
+              "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/xo6HmgWj/BetterF3-7.0.2-Forge-1.20.1.jar",
+              "filename": "BetterF3-7.0.2-Forge-1.20.1.jar",
+              "primary": true,
+              "size": 468517,
+              "file_type": null
+            }
+          ],
+          "dependencies": [
+            {
+              "version_id": null,
+              "project_id": "9s6osm5g",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ]
+        }
+      },
+      {
+        "hit": {
+          "project_id": "NhFO9av6",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "betterf3-stationapi",
+          "author": "ralf2oo2",
+          "author_id": "u7sMqqvy",
+          "organization": null,
+          "organization_id": null,
+          "title": "BetterF3 StationAPI",
+          "description": "BetterF3 StationAPI is a port of BetterF3 to b1.7.3 StationAPI based on the 1.16.2 version of the mod. It replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+          "categories": [
+            "babric",
+            "fabric",
+            "management",
+            "utility"
+          ],
+          "display_categories": [
+            "babric",
+            "fabric",
+            "management",
+            "utility"
+          ],
+          "versions": [
+            "b1.7.3"
+          ],
+          "downloads": 10141,
+          "follows": 11,
+          "icon_url": "https://cdn.modrinth.com/data/NhFO9av6/ec22363a112fc51e99f47559b4762e4f573a0569_96.webp",
+          "date_created": "2024-07-25T04:05:41.239952+00:00",
+          "date_modified": "2026-06-27T20:04:39.631992+00:00",
+          "latest_version": "kpncS0z4",
+          "license": "MIT",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [
+            "client_only"
+          ],
+          "disclosure_types": [
+            "derivative_work"
+          ],
+          "gallery": [
+            "https://cdn.modrinth.com/data/NhFO9av6/images/19ca2e5d6851a2ea422f42c7fa6de36df698ac61_350.webp"
+          ],
+          "featured_gallery": null,
+          "color": 1710874
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/NhFO9av6",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "b1.7.3"
+            ],
+            "environment": [
+              "client_only"
+            ],
+            "id": "NhFO9av6",
+            "slug": "betterf3-stationapi",
+            "project_type": "mod",
+            "team": "jlZ2uOEC",
+            "organization": null,
+            "title": "BetterF3 StationAPI",
+            "description": "BetterF3 StationAPI is a port of BetterF3 to b1.7.3 StationAPI based on the 1.16.2 version of the mod. It replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+            "body": "# BetterF3 StationAPI\n\nBetterF3 StationAPI is a port of [BetterF3](https://github.com/cominixo/BetterF3) to b1.7.3 [StationAPI](https://github.com/ModificationStation/StationAPI) based on the 1.16.2 version of the mod. It replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.\n\nThe mod icon is a combination of the BetterF3 created by [Nirewen](https://github.com/nirewen) and the StationAPI logo.\n\n## Features\nEach line is part of a Module, you can:\n\n- Change the colors of each module\n- Change the position of each module\n- Add and delete modules, as well as add spacings between them\n- Disable individual lines of a module, or disable the whole module\n- Add a shadow to the text rendered (Activated by default)\n- Change the color of the background behind all lines\n- Animations for opening/closing (with configurable speeds)\n\n## Differences with the main mod\nCurrently there is no option to change the scale of the debug HUD, this might be added at a later date.\n\nThe modules available are:\n- MinecraftModule\n- FpsModule\n- SystemModule\n- TargetModule\n- CoordsModule\n- LocationModule\n- EmptyModule\n- EntityModule\n\nOthers may be added later\n\n## Configuration\nYou will need [ModMenu](https://github.com/calmilamsy/ModMenu) to configure the f3 menu.\n\n## Requirements\n[StationAPI](https://github.com/ModificationStation/StationAPI) <br/>\n[ModMenu](https://github.com/calmilamsy/ModMenu)\n",
+            "body_url": null,
+            "published": "2024-07-19T22:08:28.768558Z",
+            "updated": "2026-06-27T20:04:40.687928Z",
+            "approved": "2024-07-25T04:05:41.239952Z",
+            "queued": "2024-07-24T17:08:55.630823Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "MIT",
+              "name": "MIT License",
+              "url": null
+            },
+            "downloads": 10151,
+            "followers": 11,
+            "categories": [
+              "management",
+              "utility"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "babric",
+              "fabric"
+            ],
+            "versions": [
+              "9IGB5AMv",
+              "cklF14PP",
+              "qWBvKjcT",
+              "zHCSNv55",
+              "8LKWQVrL",
+              "GPgn1mIM",
+              "etJJbJlG",
+              "HrnTmsoh",
+              "Hhlr2gVD",
+              "kpncS0z4"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/NhFO9av6/ec22363a112fc51e99f47559b4762e4f573a0569_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/NhFO9av6/24f1b523e57544cf6580758424f09be21e1421b8.png",
+            "issues_url": null,
+            "source_url": "https://github.com/ralf2oo2/betterf3-stapi",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/NhFO9av6/images/19ca2e5d6851a2ea422f42c7fa6de36df698ac61_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/NhFO9av6/images/8b9c95721a2cb978d1562342798a3414e65adcb5.png",
+                "featured": false,
+                "title": "Debug HUD",
+                "description": "In game screenshot of the debug hud",
+                "created": "2024-07-19T22:15:02.094257Z",
+                "ordering": 0
+              }
+            ],
+            "color": 1710874,
+            "thread_id": "qGhW1GFa",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/NhFO9av6/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      },
+      {
+        "hit": {
+          "project_id": "iZX8RqTF",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "betterf3-spark-module",
+          "author": "_zenith_",
+          "author_id": "3vWwYyZe",
+          "organization": null,
+          "organization_id": null,
+          "title": "BetterF3 - Spark Module",
+          "description": "Adds spark TPS, MSPT, CPU and GC stats to BetterF3 screen",
+          "categories": [
+            "fabric",
+            "neoforge",
+            "optimization",
+            "utility"
+          ],
+          "display_categories": [
+            "fabric",
+            "neoforge",
+            "optimization",
+            "utility"
+          ],
+          "versions": [
+            "1.21",
+            "1.21.1",
+            "1.21.10",
+            "1.21.11",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "26.2",
+            "26.3"
+          ],
+          "downloads": 3604,
+          "follows": 5,
+          "icon_url": "https://cdn.modrinth.com/data/iZX8RqTF/066577e53d2af7c77a0dd80020b10108bf082901_96.webp",
+          "date_created": "2026-08-18T01:36:15.330458+00:00",
+          "date_modified": "2026-11-17T08:16:19.105676+00:00",
+          "latest_version": "BeCb45o3",
+          "license": "MIT",
+          "client_side": "optional",
+          "server_side": "optional",
+          "environment": [
+            "client_or_server_prefers_both"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/iZX8RqTF/images/f56e4155b3b961204c63706fe5a1d235b5653bdb_350.webp",
+            "https://cdn.modrinth.com/data/iZX8RqTF/images/79e0e2e7fe3f9ae7604a30cb7b8501f1e24fc8c2_350.webp"
+          ],
+          "featured_gallery": null,
+          "color": 3552044
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/iZX8RqTF",
+          "status": 200,
+          "data": {
+            "client_side": "optional",
+            "server_side": "optional",
+            "game_versions": [
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.2",
+              "26.3"
+            ],
+            "environment": [
+              "client_or_server_prefers_both"
+            ],
+            "id": "iZX8RqTF",
+            "slug": "betterf3-spark-module",
+            "project_type": "mod",
+            "team": "MoYpypQE",
+            "organization": null,
+            "title": "BetterF3 - Spark Module",
+            "description": "Adds spark TPS, MSPT, CPU and GC stats to BetterF3 screen",
+            "body": "<details>\n<summary>why?</summary>\n\nToo lazy to type `/spark tps` && `/spark gc` every time I wanted to check server health, so now it just sits on the BetterF3 screen\n\n</details>\n\n**BetterF3 - Spark Module** adds one more module to BetterF3's screen: live TPS, MSPT, CPU and GC stats, read straight from spark\n\n***\n\n## What you get\n\n| Line          |Shows                                                                                            |\n| ------------- |------------------------------------------------------------------------------------------------ |\n| TPS           |5s, 10s, 1m, 5m, 15m averages                                                                    |\n| MSPT          |mean + 95th percentile tick time (10s window)                                                    |\n| GC Young      |avg pause / frequency - the normal small collections, happens constantly, nothing to worry about |\n| GC Full       |avg pause / frequency - full GC, G1 tries hard to avoid these.                                   |\n| GC Concurrent |avg pause / frequency - background marking work, runs alongside the game without stopping it     |\n| CPU           |this client's own process/system load          |\n\n## ![preview](https://i.imgur.com/l9ueC9t.png)\n\n***\n\n## Config\n\nNo separate config - it's just another BetterF3 module. Open F3+M (needs Cloth Config, same as any BetterF3 module) to toggle it, move it, or recolor individual lines.\n\n## ![preview](https://i.imgur.com/tDnNr7c.png)\n\n## Server && LAN\n\nHosting your own world (singleplayer or LAN)? Just works, no setup.\n\nPlaying on someone else's server is different if you want real numbers instead of a \"not installed on server\" placeholder, the server owner needs this same jar (+ spark) on the server too. No config involved, it just starts broadcasting once both sides have it.\n\n### Why does the server need this too?\n\nSpark only ever reports on the machine it's running on. As a normal player, that machine is the server's, not yours - your client can't see into it unless something on that end shares the data. This addon is that something.\n\n***\n\n## License\n\nMIT. It reads data through spark's MIT-licensed spark-api, and displays it through BetterF3's public module API - both used as intended, nothing bundled from either.",
+            "body_url": null,
+            "published": "2026-07-30T22:11:59.868691Z",
+            "updated": "2026-11-17T08:16:19.431874Z",
+            "approved": "2026-08-18T01:36:15.330458Z",
+            "queued": "2026-07-31T19:54:27.257680Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "MIT",
+              "name": "MIT License",
+              "url": "https://github.com/cursssed/BetterF3-Spark-Module/blob/main/LICENSE.txt"
+            },
+            "downloads": 3627,
+            "followers": 5,
+            "categories": [
+              "optimization",
+              "utility"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "fabric",
+              "neoforge"
+            ],
+            "versions": [
+              "u4bAbvRl",
+              "eozNN1dF",
+              "whLOoSNz",
+              "Hvvuqn9G",
+              "BeCb45o3"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/iZX8RqTF/066577e53d2af7c77a0dd80020b10108bf082901_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/iZX8RqTF/066577e53d2af7c77a0dd80020b10108bf082901.png",
+            "issues_url": "https://github.com/cursssed/BetterF3-Spark-Module/issues",
+            "source_url": "https://github.com/cursssed/BetterF3-Spark-Module",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/iZX8RqTF/images/f56e4155b3b961204c63706fe5a1d235b5653bdb_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/iZX8RqTF/images/f56e4155b3b961204c63706fe5a1d235b5653bdb.png",
+                "featured": false,
+                "title": "BetterF3 + Spark",
+                "description": null,
+                "created": "2026-07-31T13:51:35.174063Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/iZX8RqTF/images/79e0e2e7fe3f9ae7604a30cb7b8501f1e24fc8c2_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/iZX8RqTF/images/79e0e2e7fe3f9ae7604a30cb7b8501f1e24fc8c2.png",
+                "featured": false,
+                "title": "F3+M Addon Settings",
+                "description": null,
+                "created": "2026-07-31T13:52:45.051016Z",
+                "ordering": 1
+              }
+            ],
+            "color": 3552044,
+            "thread_id": "NztOeZs1",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/iZX8RqTF/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      }
+    ]
+  }
+}

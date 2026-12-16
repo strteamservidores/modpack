@@ -1,0 +1,452 @@
+[
+  {
+    "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/e45d040345b86b7bb9f4548477937932c3fc2bcb72bad0f0246b50282eaf445f70c8af8264ee6290bc24ef9981802f791c0ee0cb9b710b07d1d99bf360f48131?algorithm=sha512",
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "filename": "crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/77ebefda3a01fda14fb26de83dde59eb089a78a153d25a5aacb8820160223aace905cb62b80aaffb51d21152c0bb83a79c61dfcd0e007f3bba1740764d5af049?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.19",
+          "1.19.1",
+          "1.19.2",
+          "1.19.3",
+          "1.19.4",
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "server_only",
+        "id": "qEzldNOk",
+        "project_id": "Z5GdSH3X",
+        "author_id": "IiPQziqF",
+        "featured": false,
+        "name": "CrashExploitFixer Forge 2.0.0+1.20.4",
+        "version_number": "forge-2.0.0+1.20.4",
+        "changelog": "### Added\n\n- Limit initial collection capacity\n- Limit translation content visits\n",
+        "changelog_url": null,
+        "date_published": "2026-05-18T10:29:14.824220Z",
+        "downloads": 791214,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "1PBiengf",
+            "hashes": {
+              "sha512": "77ebefda3a01fda14fb26de83dde59eb089a78a153d25a5aacb8820160223aace905cb62b80aaffb51d21152c0bb83a79c61dfcd0e007f3bba1740764d5af049",
+              "sha1": "e13d5c490b438c93a7d7169454fc12821efd6471"
+            },
+            "url": "https://cdn.modrinth.com/data/Z5GdSH3X/versions/qEzldNOk/crashexploitfixer-forge-2.0.0%2B1.20.4-all-srg.jar",
+            "filename": "crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+            "primary": true,
+            "size": 1329029,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "filename": "distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/5d5a10b33b597a0eb2d4204f3b5db3aff17fbec9d4480845446f168ce01a4be856890e96c82c8d762bd9d58b5d7b7ffae7db1fd5890f44ec95aca4bd279606c7?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_only",
+        "id": "tmdAnJOP",
+        "project_id": "gbJLUhZP",
+        "author_id": "dSn53j6E",
+        "featured": false,
+        "name": "DistractionFreeRecipes Forge 1.2.1 for 1.20.1",
+        "version_number": "1.2.1",
+        "changelog": "## 1.2.0\r\n- Added hide/show recipes button support\r\n- Added help text support to EMI\r\n\r\n## 1.1.0\r\n- Added JEI and REI support\r\n- Added option for help text rendering over the empty search list\r\n\r\n## 1.0.0\r\n- Initial release",
+        "changelog_url": null,
+        "date_published": "2025-01-21T15:35:59.132603Z",
+        "downloads": 1155403,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "BiQLk5gC",
+            "hashes": {
+              "sha1": "8cb739a7b1707d535b29a01e8b7d45e31d2874c0",
+              "sha512": "5d5a10b33b597a0eb2d4204f3b5db3aff17fbec9d4480845446f168ce01a4be856890e96c82c8d762bd9d58b5d7b7ffae7db1fd5890f44ec95aca4bd279606c7"
+            },
+            "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/tmdAnJOP/distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+            "filename": "distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+            "primary": true,
+            "size": 241822,
+            "file_type": null
+          },
+          {
+            "id": "fF7n1nS7",
+            "hashes": {
+              "sha512": "e45fcf40c84d2d628d465cfb99cac4d762eb04c853b993c3693fa43716b78503a14674e241c3a65c2d844392beba3f33a090b158b5421773e2b2d64f71e08d68",
+              "sha1": "5575d3e92d1f40e1689324efe97bec699ba0a9ce"
+            },
+            "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/tmdAnJOP/distraction_free_recipes-forge-1.2.1-1.20.1-sources.jar",
+            "filename": "distraction_free_recipes-forge-1.2.1-1.20.1-sources.jar",
+            "primary": false,
+            "size": 53136,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "vBbPDuOs",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "filename": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/2a8d07bb12f1f718c93d41de8fd2c3a489e46eed6f2f8bbe1a4ca69ebedd7e6cf1b8977c47190dd3a037ea44079d7f8d5b9e7044268a4d9aa380659e235bae06?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_and_server",
+        "id": "AqaB0PbS",
+        "project_id": "9mtu0sUO",
+        "author_id": "2BxNHwNQ",
+        "featured": false,
+        "name": "[forge] Fast IP Ping v1.0.12 for mc1.20.4",
+        "version_number": "v1.0.12-mc1.20.4-forge",
+        "changelog": "- MC 26.2 && MC 26.3\n\n-------\n\nBuild Information\n\n- File name: `fast-ip-ping-v1.0.12-mc1.20.4-forge.jar`\n- SHA-256: `559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a`\n- Built from: https://github.com/Fallen-Breath/fast-ip-ping/actions/runs/35250740027",
+        "changelog_url": null,
+        "date_published": "2026-09-17T17:26:42.107362Z",
+        "downloads": 207021,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "igKuBTGd",
+            "hashes": {
+              "sha512": "2a8d07bb12f1f718c93d41de8fd2c3a489e46eed6f2f8bbe1a4ca69ebedd7e6cf1b8977c47190dd3a037ea44079d7f8d5b9e7044268a4d9aa380659e235bae06",
+              "sha1": "64414cc4229c909af4095ab5e8a4f3762cd55185"
+            },
+            "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/AqaB0PbS/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+            "filename": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+            "primary": true,
+            "size": 10409,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_only",
+        "id": "rvsLEEZU",
+        "project_id": "5ZwdcRci",
+        "author_id": "XEedK03N",
+        "featured": false,
+        "name": "ImmediatelyFast 1.5.5",
+        "version_number": "1.5.5+1.20.4-forge",
+        "changelog": "* Fixed villager profession level layer render order\r\n",
+        "changelog_url": null,
+        "date_published": "2026-06-30T21:36:34.225717Z",
+        "downloads": 3289752,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "JSBoPf73",
+            "hashes": {
+              "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2",
+              "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323"
+            },
+            "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+            "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+            "primary": true,
+            "size": 532063,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.18",
+          "1.18.1",
+          "1.18.2",
+          "1.19",
+          "1.19.1",
+          "1.19.2",
+          "1.19.3",
+          "1.19.4",
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4"
+        ],
+        "loaders": [
+          "fabric",
+          "forge",
+          "neoforge",
+          "quilt"
+        ],
+        "environment": "client_or_server_prefers_both",
+        "id": "9F4NGhGR",
+        "project_id": "c7m1mi73",
+        "author_id": "1wRstasz",
+        "featured": false,
+        "name": "Packet Fixer 3.3.2",
+        "version_number": "3.3.2",
+        "changelog": "- **Changed:** Do not increase string size with allSizesUnlimited.",
+        "changelog_url": null,
+        "date_published": "2026-04-04T11:16:12.792796Z",
+        "downloads": 3643703,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "fQjFdh6F",
+            "hashes": {
+              "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+              "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9"
+            },
+            "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+            "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+            "primary": true,
+            "size": 188661,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "filename": "veinmining-forge-1.5.0+1.20.1.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/6a5423885a35b2c28561f28bd12e3f03b52c296bc1f4d050cd03a4b5485e0cdc90b3ac8bff0880353436af061f16a7342dc197a95ee28e88cc76c770341151fa?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "environment": "client_and_server",
+        "id": "qV4B4EMI",
+        "project_id": "bRAPbNyF",
+        "author_id": "zbpHS3ry",
+        "featured": false,
+        "name": "veinmining-forge-1.5.0+1.20.1",
+        "version_number": "1.5.0+1.20.1",
+        "changelog": "The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).\n\nThis is a copy of the changelog for the most recent version. For the full version history, go [here](https://github.com/illusivesoulworks/veinmining/blob/1.20.x/CHANGELOG.md).\n\n## [1.5.0+1.20.1] - 2024.06.27\n### Added\n- Added datapack method for specifying block groups\n- Added `enableEnchantmentWarnings`, `enableEnchantmentTooltips`, and `enableEnchantmentNotifications` configuration\n  fields to `veinmining-client.toml` to better guide users about potential usage and errors\n### Changed\n- Expanded configuration comments for activation state fields\n",
+        "changelog_url": null,
+        "date_published": "2024-06-28T03:44:46.557061Z",
+        "downloads": 2123266,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "vEnu1MC8",
+            "hashes": {
+              "sha512": "6a5423885a35b2c28561f28bd12e3f03b52c296bc1f4d050cd03a4b5485e0cdc90b3ac8bff0880353436af061f16a7342dc197a95ee28e88cc76c770341151fa",
+              "sha1": "e484d2f2556bb638c4c3da5e5542eae70035f98a"
+            },
+            "url": "https://cdn.modrinth.com/data/bRAPbNyF/versions/qV4B4EMI/veinmining-forge-1.5.0%2B1.20.1.jar",
+            "filename": "veinmining-forge-1.5.0+1.20.1.jar",
+            "primary": true,
+            "size": 230264,
+            "file_type": null
+          },
+          {
+            "id": "oif7XzUL",
+            "hashes": {
+              "sha512": "fa65da366eb0ed59ce84a25021903cec47fb608e067f3c644e0cfb92c06996e7cf3c69d084cd79f05c9b9c0a099e45e3029d559dbd2dabf8373715f71849be96",
+              "sha1": "0367cdd7ac2f447c48ffea60a833e209d90e0e48"
+            },
+            "url": "https://cdn.modrinth.com/data/bRAPbNyF/versions/qV4B4EMI/veinmining-forge-1.5.0%2B1.20.1-sources.jar",
+            "filename": "veinmining-forge-1.5.0+1.20.1-sources.jar",
+            "primary": false,
+            "size": 41482,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "filename": "xenon-0.3.31+mc1.20.1.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/4bc040555bda9940bd276d7591b224b506490cbc9eb5d23e60645eb0a2404ac2ca1f8108637969c906072cbd8d325f364e611e524778404a445bd8eecbda760c?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_only",
+        "id": "GPtbF9kb",
+        "project_id": "aWDwN8NN",
+        "author_id": "dSn53j6E",
+        "featured": false,
+        "name": "Xenon 0.3.31",
+        "version_number": "0.3.31",
+        "changelog": "Fix issue joining servers",
+        "changelog_url": null,
+        "date_published": "2024-09-24T12:55:48.826642Z",
+        "downloads": 1840451,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "PK76fZEM",
+            "hashes": {
+              "sha1": "93e7c3938f88dbd24591412033572f42f90d3cb4",
+              "sha512": "4bc040555bda9940bd276d7591b224b506490cbc9eb5d23e60645eb0a2404ac2ca1f8108637969c906072cbd8d325f364e611e524778404a445bd8eecbda760c"
+            },
+            "url": "https://cdn.modrinth.com/data/aWDwN8NN/versions/GPtbF9kb/xenon-0.3.31%2Bmc1.20.1.jar",
+            "filename": "xenon-0.3.31+mc1.20.1.jar",
+            "primary": true,
+            "size": 2093415,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "vqqx0QiE",
+            "file_name": null,
+            "dependency_type": "incompatible"
+          },
+          {
+            "version_id": null,
+            "project_id": "S1tndFDa",
+            "file_name": null,
+            "dependency_type": "incompatible"
+          },
+          {
+            "version_id": null,
+            "project_id": "sk9rgfiA",
+            "file_name": null,
+            "dependency_type": "incompatible"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "filename": "puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+    "hashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/a552af6d64c56498d7056551438a6b899979909dbfe02cb04da5d2c98a1eac11ad9d0dabed20ef037ac1879e64b3bae535af3787d8b8a56f48b135aa4e6f16e7?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.19.2",
+          "1.19.3",
+          "1.19.4",
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "server_only",
+        "id": "WUgsnq8e",
+        "project_id": "xlybdB0E",
+        "author_id": "3fJOgX88",
+        "featured": false,
+        "name": "Pufferfish's Biome Dither 1.0.0",
+        "version_number": "1.0.0",
+        "changelog": "- Added dither on the vertical axis.\n",
+        "changelog_url": null,
+        "date_published": "2025-09-13T11:57:06.714752Z",
+        "downloads": 340488,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "dLlvNJWI",
+            "hashes": {
+              "sha512": "a552af6d64c56498d7056551438a6b899979909dbfe02cb04da5d2c98a1eac11ad9d0dabed20ef037ac1879e64b3bae535af3787d8b8a56f48b135aa4e6f16e7",
+              "sha1": "a7b06b88bc6e4f8434435d668f48db444ee36587"
+            },
+            "url": "https://cdn.modrinth.com/data/xlybdB0E/versions/WUgsnq8e/puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+            "filename": "puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+            "primary": true,
+            "size": 4807,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    }
+  }
+]

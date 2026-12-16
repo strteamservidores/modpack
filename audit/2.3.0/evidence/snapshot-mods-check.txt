@@ -1,0 +1,1 @@
+PASS: all 396 top-level JARs in isolated snapshot match source inventory SHA256; no extra top-level JARs.

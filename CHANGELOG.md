@@ -1,3 +1,11 @@
+## v2.3.0 - Expansão em auditoria (não lançada)
+
+- Branch experimental com inventário recursivo Adventure+/BMC4, sete pareceres e matriz de homologação em `audit/2.3.0`.
+- SHA256 local dos 15 itens existentes no lock; SHA512 oficial Modrinth confirmado para 12. Validação CurseForge pendente (API 403); hashes locais não equivalem a homologação.
+- Baseline 2.2.1 pinado preservado; cópias de mundos verificadas e rollback offline de cache/instalador ensaiado. Testes de jogo, desempenho, rede real e rollback completo permanecem pendentes.
+- Integração bloqueada: Aether local diverge do arquivo Modrinth, seleção Fabric/Flywheel não resolvida e licenças/testes incompletos. Nenhum mod novo integrado; VeinMiner adicional rejeitado por duplicidade e Cape Provider continua excluído.
+- Motor, payload Stability, versão instalada e canal permanecem 2.2.1 / 1.8 / stable. Nenhuma atualização publicada aos jogadores.
+
 ## v2.2.1 - Performance Lite
 
 - Chunky 1.3.146 e Dynamic FPS 3.9.5 (Forge 1.20.1), fixados por versao, ID e hash do arquivo testado.

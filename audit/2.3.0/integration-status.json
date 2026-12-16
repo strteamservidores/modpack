@@ -1,0 +1,15 @@
+{
+  "targetVersion": "2.3.0",
+  "stage": "baseline-blocked",
+  "approvedForIntegration": [],
+  "integratedCandidates": [],
+  "publishApproved": false,
+  "blockers": [
+    "Aether local differs from Modrinth; CurseForge API validation and functional test pending",
+    "CurseForge API returns 403; official file identities and SHA1 not completed",
+    "Fabric and Flywheel runtime selection unresolved",
+    "EMI-absent Distraction Free Recipes behavior pending",
+    "Fixed-scenario RAM/FPS/MSPT baseline not recorded",
+    "Naturalist exact redistribution license not verified"
+  ]
+}

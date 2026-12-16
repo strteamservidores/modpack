@@ -1,0 +1,226 @@
+{
+  "collectedAt": "2026-12-16T17:14:32.497917+00:00",
+  "result": {
+    "lock": {
+      "name": "Iron's Lib",
+      "slug": "irons-lib",
+      "projectID": 1492763,
+      "fileID": 9687937,
+      "version": "2.4.0",
+      "filename": "irons_lib-1.20.1-2.4.0.jar",
+      "role": "library",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/irons-lib/files/9687937"
+    },
+    "local": {
+      "path": "irons_lib-1.20.1-2.4.0.jar",
+      "hashes": {
+        "sha1": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0",
+        "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+        "sha512": "583d8354257e39583124b6150c6b0f0109267bcbfbdbe046451157bc5066515d0e691f8c4a5776034569275dd878ad1f6e94a1f50d00037d34ae6a977265242c"
+      },
+      "mods": [
+        {
+          "id": "irons_lib",
+          "version": "1.20.1-2.4.0",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47.4.0,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "geckolib",
+              "mandatory": true,
+              "versionRange": "[1.20.1:4.8.2,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/583d8354257e39583124b6150c6b0f0109267bcbfbdbe046451157bc5066515d0e691f8c4a5776034569275dd878ad1f6e94a1f50d00037d34ae6a977265242c?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_and_server",
+        "id": "GxKHQobH",
+        "project_id": "9nfaJPtX",
+        "author_id": "aeXCUa9J",
+        "featured": false,
+        "name": "irons_lib-1.20.1-2.4.0",
+        "version_number": "1.20.1-2.4.0",
+        "changelog": "### Additions\n- Added New Statue Poses\n  - Salute\n  - Scout Salute\n  - Dinnerbone\n  - Him\n  - Dafoe I, II\n  - Mantis\n  - Perched\n- Added Recipe for Patreon Statue\n  - Crafted in Stonecutter from Chiseled Stone Brick\n\n### Changes\n- Improve Statue Pose screen scrolling\n\n### Fixes\n- Fixed long-time servers uptime issue",
+        "changelog_url": null,
+        "date_published": "2026-11-18T17:30:51.233736Z",
+        "downloads": 40776,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "wP0yF9JY",
+            "hashes": {
+              "sha512": "583d8354257e39583124b6150c6b0f0109267bcbfbdbe046451157bc5066515d0e691f8c4a5776034569275dd878ad1f6e94a1f50d00037d34ae6a977265242c",
+              "sha1": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0"
+            },
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar",
+            "filename": "irons_lib-1.20.1-2.4.0.jar",
+            "primary": true,
+            "size": 1152936,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "8BmcQJ2H",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/1492763",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/1492763/files/9687937",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "modrinthProject": {
+      "url": "https://api.modrinth.com/v2/project/9nfaJPtX",
+      "status": 200,
+      "data": {
+        "client_side": "required",
+        "server_side": "required",
+        "game_versions": [
+          "1.20.1",
+          "1.21.1",
+          "26.1.2"
+        ],
+        "environment": [
+          "client_and_server"
+        ],
+        "id": "9nfaJPtX",
+        "slug": "irons-lib",
+        "project_type": "mod",
+        "team": "FaSPRD0v",
+        "organization": null,
+        "title": "Iron's Lib",
+        "description": "Provides common functionality and content for Iron's mods",
+        "body": "Iron's Lib is a library adding easy-to-reuse frameworks for my mods, as well as a Patreon Integration API layer.\n\n**Transmogs**\n\n*   Apply unique armor models to items\n*   Highly customizable Armor interfaces\n*   Automatic cape physics handling\n\n**Statues**\n\n*   Dynamic Player statue asset generation\n*   Dynamic multiblock handling\n*   Static model rendering\n\n**Attributes**\n\n*   Lightweight and non-intrusive implementation of common RPG-style attributes\n    *   Armor Pierce, Mining Speed, Experience Gained, Arrow Damage, Crit Damage, Dodge Chance, Healing Received, Projectile Damage\n*   Attribute Remapper to dynamically hotswap item attributes in game for maximum compatibility\n    *   Native compat with Apothic Attributes\n    *   Entrypoints for both code and datapacks\n\n**Kinetic Weapon (Spear) Component Backport**\n*   On 1.20.1 and 1.21.1, adds a full-parity backport of the spear's charge attack component suite (`kinetic_weapon`, `use_effects`, `attack_range`).\n*   Surpassing vanilla, also includes a `KineticAnimation` interface for custom first or third person charge animations\n\n**Soul Fire Burning**\n\n*   Lightweight and visual-only Soul Fire Burning implementation\n*   Mark a creature's next burn as soul fire, and they will burn blue\n\n**Patreon Integration**\n\n*   Patreon integration services for all of the above features",
+        "body_url": null,
+        "published": "2026-03-27T18:56:12.878182Z",
+        "updated": "2026-12-16T01:17:14.381161Z",
+        "approved": "2026-04-02T01:33:20.399951Z",
+        "queued": "2026-03-27T18:59:20.541972Z",
+        "status": "approved",
+        "requested_status": "approved",
+        "moderator_message": null,
+        "license": {
+          "id": "LicenseRef-All-Rights-Reserved",
+          "name": "",
+          "url": null
+        },
+        "downloads": 1549548,
+        "followers": 50,
+        "categories": [],
+        "additional_categories": [],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "versions": [
+          "8OL8fkBr",
+          "HtBJ3Dmt",
+          "cDcVfrkg",
+          "bMwxBAZy",
+          "FPYSRrdq",
+          "sRMMFgei",
+          "VwY0d2aP",
+          "2K9JED9J",
+          "W72V7EWO",
+          "DbpRfa2k",
+          "sQyzhxuH",
+          "iQWDmCnb",
+          "n00NoujC",
+          "Amh0zJOl",
+          "LCz9eJnc",
+          "ESO95eEr",
+          "lUwUKYPl",
+          "jckjV2ei",
+          "6HqXQkgC",
+          "IptroA3L",
+          "dgH7P81J",
+          "zz8rzpv9",
+          "GxKHQobH",
+          "26w23ufT",
+          "YNGow24p",
+          "uj5RMnom",
+          "UhUo5Pkj",
+          "YaLDMXYq"
+        ],
+        "icon_url": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea_96.webp",
+        "raw_icon_url": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea.png",
+        "issues_url": null,
+        "source_url": null,
+        "wiki_url": null,
+        "discord_url": null,
+        "donation_urls": [],
+        "gallery": [
+          {
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/images/6cdd132bfd91b5f194f1a1775ab7215cdf88fe60_350.webp",
+            "raw_url": "https://cdn.modrinth.com/data/9nfaJPtX/images/6cdd132bfd91b5f194f1a1775ab7215cdf88fe60.png",
+            "featured": false,
+            "title": null,
+            "description": null,
+            "created": "2026-03-27T18:59:03.510682Z",
+            "ordering": 0
+          },
+          {
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/images/2a9f6f6cc727599f71d01c3b7c77801bc0fc0583_350.webp",
+            "raw_url": "https://cdn.modrinth.com/data/9nfaJPtX/images/2a9f6f6cc727599f71d01c3b7c77801bc0fc0583.png",
+            "featured": false,
+            "title": null,
+            "description": null,
+            "created": "2026-03-27T18:59:09.484554Z",
+            "ordering": 0
+          },
+          {
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/images/4b4173510cf4797febae164f0d43b82bb23b1343_350.webp",
+            "raw_url": "https://cdn.modrinth.com/data/9nfaJPtX/images/4b4173510cf4797febae164f0d43b82bb23b1343.png",
+            "featured": false,
+            "title": null,
+            "description": null,
+            "created": "2026-10-25T23:40:51.835224Z",
+            "ordering": 0
+          },
+          {
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/images/bba1c73203adda040b46f0d03f21a113c071616a_350.webp",
+            "raw_url": "https://cdn.modrinth.com/data/9nfaJPtX/images/bba1c73203adda040b46f0d03f21a113c071616a.png",
+            "featured": false,
+            "title": null,
+            "description": null,
+            "created": "2026-10-25T23:40:58.746862Z",
+            "ordering": 0
+          }
+        ],
+        "color": 657930,
+        "thread_id": "6msFLPfb",
+        "monetization_status": "monetized"
+      }
+    }
+  }
+}

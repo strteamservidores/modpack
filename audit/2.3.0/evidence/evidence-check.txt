@@ -1,0 +1,1 @@
+PASS: 15 local SHA256; 12 official SHA512; five candidate files match API SHA1/SHA512; seven reports; local document links resolve; integration remains blocked.

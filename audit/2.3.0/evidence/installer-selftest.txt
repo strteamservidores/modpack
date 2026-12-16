@@ -1,0 +1,21 @@
+STABILITY SELFTEST OK: payload e sintaxe.
+AUTOTESTE BMC4 OK: nomes com colchetes e SHA1.
+AUTOTESTE MULTIPLAYER OK: World Host, Luna e preservacao Netherite Tweaks.
+AUTOTESTE PERFORMANCE OK: Chunky e Dynamic FPS.
+AUTOTESTE TOML OK: ID Forge e dependencias com comentarios inline.
+CreativeCore | 9542632
+Curios API | 6418456
+GeckoLib | 8285794
+playerAnimator | 4587214
+Iron's Lib | 9687937
+Simple Voice Chat | 8928453
+PlayerRevive | 6048921
+Lootr | 7263076
+Create | 7178761
+Iron's Spells 'n Spellbooks | 9702213
+ARACHNID | 9935954
+Create Repair | 7927972
+World Host | 6658865
+Chunky | 4FTDk9wv
+Dynamic FPS | JsDP4XZK
+AUTOTESTE OK: 15 registros individuais; correspondencia exata e duplicidade conferidas.

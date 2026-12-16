@@ -1,0 +1,73 @@
+{
+  "collectedAt": "2026-12-16T17:14:32.528693+00:00",
+  "result": {
+    "lock": {
+      "name": "Simple Voice Chat",
+      "slug": "simple-voice-chat",
+      "projectID": 416089,
+      "fileID": 8928453,
+      "version": "2.6.24",
+      "filename": "voicechat-forge-1.20.1-2.6.24.jar",
+      "role": "core",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat/files/8928453"
+    },
+    "local": {
+      "path": "voicechat-forge-1.20.1-2.6.24.jar",
+      "hashes": {
+        "sha1": "b8a455d047f9913078f244c815f557123ba59891",
+        "sha256": "27836959ce2d5b6879cb9dc2b9a698fa7434c8641e46290e98fd8641b732dc4a",
+        "sha512": "d8c7e4dfece364581868adeb9c4431f198ec8732bbc9fefb31ee5df6f09fd1ca4e9957d8c34fe1fa02ea214a66303d6855985f0744e0ec51d1e3148f7dd8b0db"
+      },
+      "mods": [
+        {
+          "id": "voicechat",
+          "version": "1.20.1-2.6.24",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47.0.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20,1.20.1]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "cloth_config",
+              "mandatory": false,
+              "versionRange": "[11.0.99,)",
+              "ordering": "AFTER",
+              "side": "BOTH"
+            }
+          ]
+        },
+        {
+          "id": "voicechat_api",
+          "version": "2.6.24",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": []
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/d8c7e4dfece364581868adeb9c4431f198ec8732bbc9fefb31ee5df6f09fd1ca4e9957d8c34fe1fa02ea214a66303d6855985f0744e0ec51d1e3148f7dd8b0db?algorithm=sha512",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/416089",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/416089/files/8928453",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}

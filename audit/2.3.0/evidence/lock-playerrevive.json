@@ -1,0 +1,267 @@
+{
+  "collectedAt": "2026-12-16T17:14:33.712772+00:00",
+  "result": {
+    "lock": {
+      "name": "PlayerRevive",
+      "slug": "playerrevive",
+      "projectID": 266890,
+      "fileID": 6048921,
+      "version": "2.0.31",
+      "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "role": "core",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/playerrevive/files/6048921"
+    },
+    "local": {
+      "path": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "hashes": {
+        "sha1": "84c039f20b8f048c835c429c2c4a9fd82a5e65f6",
+        "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+        "sha512": "26ec9d4f4ff24a3e708f5485e40149214df76734af90848429bc7cedf397230a8e7b8b11aa21f11e50ea2987c862f09186ecd1b55b7ded31c5c99d661ede686a"
+      },
+      "mods": [
+        {
+          "id": "playerrevive",
+          "version": "2.0.31",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[46,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20,1.21)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "creativecore",
+              "mandatory": true,
+              "ordering": "NONE",
+              "side": "BOTH",
+              "versionRange": "2.11.20"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/26ec9d4f4ff24a3e708f5485e40149214df76734af90848429bc7cedf397230a8e7b8b11aa21f11e50ea2987c862f09186ecd1b55b7ded31c5c99d661ede686a?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "environment": "client_and_server",
+        "id": "fUdn8MeF",
+        "project_id": "ABIMzABM",
+        "author_id": "YTAyzo4h",
+        "featured": false,
+        "name": "2.0.31",
+        "version_number": "2.0.31",
+        "changelog": "* Added disableAllGUIAccess option (disabled by default)\n",
+        "changelog_url": null,
+        "date_published": "2025-01-03T12:43:40.830979Z",
+        "downloads": 4249596,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "BY9GQiEH",
+            "hashes": {
+              "sha1": "84c039f20b8f048c835c429c2c4a9fd82a5e65f6",
+              "sha512": "26ec9d4f4ff24a3e708f5485e40149214df76734af90848429bc7cedf397230a8e7b8b11aa21f11e50ea2987c862f09186ecd1b55b7ded31c5c99d661ede686a"
+            },
+            "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+            "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+            "primary": true,
+            "size": 5298162,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "OsZiaDHq",
+            "file_name": null,
+            "dependency_type": "required"
+          }
+        ]
+      }
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/266890",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/266890/files/6048921",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "modrinthProject": {
+      "url": "https://api.modrinth.com/v2/project/ABIMzABM",
+      "status": 200,
+      "data": {
+        "client_side": "required",
+        "server_side": "required",
+        "game_versions": [
+          "1.18.2",
+          "1.19.2",
+          "1.19.3",
+          "1.19.4",
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.4",
+          "1.20.6",
+          "1.21",
+          "1.21.1",
+          "1.21.10",
+          "1.21.11",
+          "1.21.3",
+          "1.21.4",
+          "1.21.5",
+          "1.21.6",
+          "1.21.8",
+          "1.21.9",
+          "26.1",
+          "26.1.2",
+          "26.2",
+          "26.3",
+          "26.4"
+        ],
+        "environment": [
+          "client_and_server"
+        ],
+        "id": "ABIMzABM",
+        "slug": "playerrevive",
+        "project_type": "mod",
+        "team": "qugXKgNz",
+        "organization": null,
+        "title": "PlayerRevive",
+        "description": "Revive your friends.",
+        "body": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/vE3eal-TyMY\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n\nEver tried to play in hardcore mod? You can die within seconds. One step too far can be your end. This can be pretty frustrating, especially if you play with friends. You might want to have things difficult, but not like that? PlayerRevive is a good compromise. It allows to revive a player within 60 seconds after death. A stupid mistake must not be your end. Now it's up to your friends.\n\nIt is recommended to install <a href=\"https://modrinth.com/mod/enhancedvisuals\">EnhancedVisuals</a> for a more epic and thrilling experience.\n\nRequires <a href=\"https://modrinth.com/mod/creativecore\">CreativeCore</a>\n\n**Music**\n\nZander Noriega - Perpetual Tension https://opengameart.org/content/perpetual-tension\n\nDream Raid - Matthew Pablo https://opengameart.org/content/dream-raid-cinematic-action-soundtrack\n\nLooking for a server to play with your friends. Our sponsor got you covered:\n\n[<img src=\"https://www.bisecthosting.com/images/logos/dark_text@1538x500.png \" width=\"250\">\n](https://bisecthosting.com/teamcreative)\n\nUse the promo code teamcreative to get 25% off the first month on any of the gaming servers!\n\n[<img src=\"https://i.imgur.com/g2vJewK.png\" width=\"250\">](https://www.patreon.com/creativemd)\n\n**Addons**\n\n[[TaCZ/SBW] PlayerRevive gun mod compitability](https://modrinth.com/mod/taczsbw-playerrevive-gun-mod-compitability)\n",
+        "body_url": null,
+        "published": "2022-11-14T11:16:14.925753Z",
+        "updated": "2026-12-14T08:59:19.762623Z",
+        "approved": "2022-11-14T16:35:25.161862Z",
+        "queued": null,
+        "status": "approved",
+        "requested_status": "approved",
+        "moderator_message": null,
+        "license": {
+          "id": "LGPL-2.1-only",
+          "name": "GNU Lesser General Public License v2.1 only",
+          "url": null
+        },
+        "downloads": 4904394,
+        "followers": 338,
+        "categories": [
+          "adventure",
+          "game-mechanics"
+        ],
+        "additional_categories": [],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "versions": [
+          "e4oiSYFw",
+          "E34gNXMb",
+          "A4nHt9xj",
+          "tvXln5QJ",
+          "1v6iLpGT",
+          "JQcZVd3x",
+          "dC7k4Bz3",
+          "w60BBWjS",
+          "GWG7Zaw3",
+          "JCgBzrrJ",
+          "oVQoqyvk",
+          "tgRLDh35",
+          "4G7QhgT2",
+          "YOKwId5Z",
+          "zEy6fftP",
+          "GwmUQu29",
+          "7km3QixP",
+          "mFv4apLy",
+          "jI1BUvWL",
+          "Ng5ZayNd",
+          "BxqXVdwD",
+          "IuLPLcqc",
+          "xAZGMuV1",
+          "Z2ompZ97",
+          "toPTsfcD",
+          "qLBm2rUd",
+          "XNLaE0gF",
+          "QKns6hTI",
+          "5qdIMp3y",
+          "QFJ3rpAX",
+          "ehs35I4y",
+          "MQOdwQFF",
+          "HzuCK5ny",
+          "Ppg6V9Bu",
+          "A4SZnJR8",
+          "GCpJV8zZ",
+          "8WU4fJhd",
+          "n9D4AiNg",
+          "fUdn8MeF",
+          "s66R1wDq",
+          "D5stTJng",
+          "y9UKeWmz",
+          "PF4xleRQ",
+          "6DBtG2Iz",
+          "Y9NZoJQQ",
+          "hy5sDLG6",
+          "J8i77Jjf",
+          "62BlDoHF",
+          "a26JHFO8",
+          "CoZtKUy9",
+          "8xBYNbZZ",
+          "7KCsMjF2",
+          "Bo4eYe5w",
+          "10KVBFJJ",
+          "6WRlmZHW",
+          "RiN4vgwv",
+          "Wn0IlSGC",
+          "shEgZrX5",
+          "er4EcBdZ",
+          "LS7UoW1b",
+          "2xdBrH21",
+          "irF42vxI",
+          "WIzp0ga0",
+          "jGQAgoLA",
+          "WkALsK2l",
+          "sbc0bBN0",
+          "J92QqxVe",
+          "fJ5nNBOx"
+        ],
+        "icon_url": "https://cdn.modrinth.com/data/ABIMzABM/90095b71739ffdb88626df50c4a9ecc937488f6b_96.webp",
+        "raw_icon_url": "https://cdn.modrinth.com/data/ABIMzABM/784d0abe1289b5090a7bab928ed4db32389a6b83.png",
+        "issues_url": "https://github.com/CreativeMD/PlayerRevive/issues",
+        "source_url": "https://github.com/CreativeMD/PlayerRevive",
+        "wiki_url": null,
+        "discord_url": "https://discord.gg/W9QM3fS",
+        "donation_urls": [
+          {
+            "id": "patreon",
+            "platform": "Patreon",
+            "url": "https://www.patreon.com/creativemd"
+          }
+        ],
+        "gallery": [],
+        "color": 9262649,
+        "thread_id": "ABIMzABM",
+        "monetization_status": "monetized"
+      }
+    }
+  }
+}

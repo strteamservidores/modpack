@@ -1,0 +1,66 @@
+{
+  "collectedAt": "2026-12-16T17:14:32.029451+00:00",
+  "result": {
+    "lock": {
+      "name": "GeckoLib",
+      "slug": "geckolib",
+      "projectID": 388172,
+      "fileID": 8285794,
+      "version": "4.8.4",
+      "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+      "role": "library",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/8285794"
+    },
+    "local": {
+      "path": "geckolib-forge-1.20.1-4.8.4.jar",
+      "hashes": {
+        "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+        "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+        "sha512": "e3ddb9b3688c5dc7e32befe5b7849447acf08e7f839c453e2e7034dd01e194118a6a496205aa89dba797709fec0c06b8ea4680536ef6b33fb0c29a976c09d576"
+      },
+      "mods": [
+        {
+          "id": "geckolib",
+          "version": "4.8.4",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.20.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "geckoanimfix",
+              "mandatory": false,
+              "versionRange": "[9.removeoculusgeckolibcompat,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/e3ddb9b3688c5dc7e32befe5b7849447acf08e7f839c453e2e7034dd01e194118a6a496205aa89dba797709fec0c06b8ea4680536ef6b33fb0c29a976c09d576?algorithm=sha512",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/388172",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/388172/files/8285794",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}

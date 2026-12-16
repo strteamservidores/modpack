@@ -1,0 +1,272 @@
+{
+  "collectedAt": "2026-12-16T17:14:33.418356+00:00",
+  "result": {
+    "lock": {
+      "name": "Iron's Spells 'n Spellbooks",
+      "slug": "irons-spells-n-spellbooks",
+      "projectID": 855414,
+      "fileID": 9702213,
+      "version": "3.16.4",
+      "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "role": "core",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks/files/9702213"
+    },
+    "local": {
+      "path": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "hashes": {
+        "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
+        "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+        "sha512": "c370a1d5f63a4d1b0fc6102acb01bde5af0512cc3aa8ef501f02c14b38ebc26eb12860dc1107b53128920b99919ffdd7850faffae2e4b3af3e16b243b16938f9"
+      },
+      "mods": [
+        {
+          "id": "irons_spellbooks",
+          "version": "1.20.1-3.16.4",
+          "loader": "META-INF/mods.toml",
+          "side": "unknown (Forge metadata does not declare whole-mod side)",
+          "dependencies": [
+            {
+              "modId": "forge",
+              "mandatory": true,
+              "versionRange": "[47.4.0,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "playeranimator",
+              "mandatory": true,
+              "versionRange": "[1.0.2-rc1+1.20,)",
+              "ordering": "AFTER",
+              "side": "BOTH"
+            },
+            {
+              "modId": "geckolib",
+              "mandatory": true,
+              "versionRange": "[1.20.1:4.8.2,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "curios",
+              "mandatory": true,
+              "versionRange": "[5.14.1+1.20.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "irons_lib",
+              "mandatory": true,
+              "versionRange": "[1.20.1-2,1.20.1-3)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      ]
+    },
+    "modrinthHashLookup": {
+      "url": "https://api.modrinth.com/v2/version_file/c370a1d5f63a4d1b0fc6102acb01bde5af0512cc3aa8ef501f02c14b38ebc26eb12860dc1107b53128920b99919ffdd7850faffae2e4b3af3e16b243b16938f9?algorithm=sha512",
+      "status": 200,
+      "data": {
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "environment": "client_and_server",
+        "id": "cBUZsds9",
+        "project_id": "s4OWxYQQ",
+        "author_id": "aeXCUa9J",
+        "featured": false,
+        "name": "virons_spellbooks-1.20.1-3.16.4",
+        "version_number": "1.20.1-3.16.4",
+        "changelog": "https://iron.wiki/changelog",
+        "changelog_url": null,
+        "date_published": "2026-11-19T16:15:55.102816Z",
+        "downloads": 48833,
+        "version_type": "release",
+        "status": "listed",
+        "requested_status": null,
+        "files": [
+          {
+            "id": "4ghh5fqx",
+            "hashes": {
+              "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
+              "sha512": "c370a1d5f63a4d1b0fc6102acb01bde5af0512cc3aa8ef501f02c14b38ebc26eb12860dc1107b53128920b99919ffdd7850faffae2e4b3af3e16b243b16938f9"
+            },
+            "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar",
+            "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+            "primary": true,
+            "size": 15553271,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      }
+    },
+    "curseforgeProject": {
+      "url": "https://api.curseforge.com/v1/mods/855414",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "curseforgeFile": {
+      "url": "https://api.curseforge.com/v1/mods/855414/files/9702213",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "modrinthProject": {
+      "url": "https://api.modrinth.com/v2/project/s4OWxYQQ",
+      "status": 200,
+      "data": {
+        "client_side": "required",
+        "server_side": "required",
+        "game_versions": [
+          "1.18.2",
+          "1.19.2",
+          "1.20.1",
+          "1.21",
+          "1.21.1"
+        ],
+        "environment": [
+          "client_and_server"
+        ],
+        "id": "s4OWxYQQ",
+        "slug": "irons-spells-n-spellbooks",
+        "project_type": "mod",
+        "team": "Xd22h5Rp",
+        "organization": null,
+        "title": "Iron's Spells 'n Spellbooks",
+        "description": "A magic mod bringing back the classic RPG spellcasting fantasy. (irons spells and spellbooks)",
+        "body": "![Loader](https://img.shields.io/badge/Loader-NeoForge-ecebe6?labelColor=B446C6&amp;style=for-the-badge)![Available](https://img.shields.io/badge/Available-1.18.2%20%7C%201.19.2%20%7C%201.20.1%20%7C%201.21-ecebe6?labelColor=B446C6&style=for-the-badge)[![Discord](https://img.shields.io/discord/1104430139275743293.svg?label=&amp;logo=discord&amp;logoColor=ffffff&amp;color=7389D8&amp;labelColor=6A7EC2&amp;style=for-the-badge)](https://discord.gg/TRzEdrndM2)[![Patreon](https://shields.io/badge/-Patreon-f86754?style=for-the-badge&amp;logo=patreon&amp;logoColor=white)](https://www.patreon.com/Iron431)\n\n![Logo](https://iron431.github.io/Irons-Spellbooks-Docs/img/spellbooks-title-small-background.png)\n\nIron's Spells 'n Spellbooks introduces the classic RPG spellcasting fantasy to the game. Fight dangerous wizards, raid a plethora of structures, delve through dungeons, collect resources and spells, and find powerful magical artifacts!\n * * *\n\n## Featuring:\n- Over 100 upgradable spells\n- 2 Spellcasting Bosses\n- 9 Spellcasting Enemies/Allies/Merchants\n- 12 wizard armor sets\n- 11 randomly generated structures\n- Weapon Imbuement and Armor Upgrade Systems\n- Extensive configuration options (including per-spell settings)\n- Native compatibility with JEI, JEED, Apotheosis, Tetra, Better Combat, Patchouli, and others!\n- And much more!\n\n* * *\n## FAQ:\nQ: How do I get started with Spells 'n Spellbooks? <br>\nA: https://www.iron.wiki/progression/\n\nQ: Will there be a port to 1.20.1 (or any other versions/modloader) <br>\nA: TLDR: No. These mods are a hobby project and development for a single version takes *months* of personal commitment. However, they are open-source and open to community contributions: https://github.com/iron431/. Early access is available on Patreon (https://www.patreon.com/Iron431)\n\nQ: My Models are are broken/won’t render <br>\nA: If you have Optifine, it’s that. Optifine is meant for vanilla clients. Use the many alternatives (such as Oculus) that work with forge\n* * *\n![Tyros](https://iron.wiki/img/screenshots/echo_of_the_flamebearer.png)\n![Inscription Table](https://iron.wiki/img/screenshots/inscription_table.png)\n![Scroll Forge](https://iron.wiki/img/screenshots/scroll_forge.png)\n![Scroll Forge](https://iron.wiki/img/screenshots/structures.png)\n![Scroll Forge](https://iron.wiki/img/screenshots/magic_loot.png)\n![Scroll Forge](https://iron.wiki/img/screenshots/ancient_city_loot.png)\n* * *\n## For Developers:\n__[https://iron.wiki/developers](https://iron.wiki/developers)__\n* * *\n## Support:\n[![Patreon](https://shields.io/badge/-Patreon-f86754?style=for-the-badge&amp;logo=patreon&amp;logoColor=white)](https://www.patreon.com/Iron431)\n* * *\n[![Essential](https://iron.wiki/img/ad/essential.jpg)](https://essential.gg)\n\n[![Bisect](https://www.bisecthosting.com/partners/custom-banners/1b3bc821-298d-4efc-96d2-7dff77d7069a.png)](https://bisecthosting.com/iron)",
+        "body_url": null,
+        "published": "2023-05-07T16:51:17.271987Z",
+        "updated": "2026-11-19T16:16:23.649162Z",
+        "approved": "2023-06-02T03:15:33.163976Z",
+        "queued": "2023-05-31T22:32:37.766599Z",
+        "status": "approved",
+        "requested_status": "approved",
+        "moderator_message": null,
+        "license": {
+          "id": "LicenseRef-All-Rights-Reserved",
+          "name": "",
+          "url": "https://github.com/iron431/Irons-Spells-n-Spellbooks#readme"
+        },
+        "downloads": 6327100,
+        "followers": 1908,
+        "categories": [
+          "adventure",
+          "equipment",
+          "magic"
+        ],
+        "additional_categories": [
+          "game-mechanics",
+          "mobs"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "versions": [
+          "AnHXUuLL",
+          "kKaesIoI",
+          "4exdsSoN",
+          "MfvyteHV",
+          "OpV6N6a3",
+          "hpcuIu4g",
+          "EhvXZOsI",
+          "f8mz7pmJ",
+          "ySXFDJ1I",
+          "NK9zQZ4h",
+          "PCgC4yrt",
+          "qkN5fpMc",
+          "Zm0S12nr",
+          "vrVyUVot",
+          "TJVgrTUZ",
+          "eCA1X6b0",
+          "N1fJJE3r",
+          "Q9mGU6DQ",
+          "61URWOvE",
+          "ySlhvuzS",
+          "o59Bw0yT",
+          "NrxK8xqM",
+          "ZjoyUemh",
+          "UqWMcbiF",
+          "pe2avlsH",
+          "wGsQZ6ix",
+          "ZRSm1rxa",
+          "bLSKfWxv",
+          "dh8hxGbr",
+          "LPJkODSN",
+          "tBPmwNuN",
+          "uFQV8Hvg",
+          "MFZcISkA",
+          "sAasDIqM",
+          "sqjadU55",
+          "42WAV6jL",
+          "aiINLOkN",
+          "qoBnKL48",
+          "5N3s3wn6",
+          "vStuMBk4",
+          "XT2DT00u",
+          "i4wOaL4l",
+          "aWaheue9",
+          "uUoaTkvx",
+          "SIe0lwUd",
+          "9IkMSFyF",
+          "84HmrYr3",
+          "CyKAZm7z",
+          "K4HCDykO",
+          "9dM8iFPD",
+          "uYnBmwyP",
+          "iOTl8hda",
+          "lWV4r0pV",
+          "ffmzJG9V",
+          "9PTiIbvt",
+          "K26TSnWZ",
+          "4GN2MStD",
+          "Ig16do6R",
+          "7vZVzEH1",
+          "EYI4XI6n",
+          "5pHjdPbv",
+          "T1VAZjU6",
+          "Cu7ovsnN",
+          "jvt8eUvx",
+          "sPqLXk3a",
+          "Az9kyOso",
+          "GpAw0Y4D",
+          "6x6YEfIw",
+          "AvHIYbZi",
+          "JFQZeALX",
+          "l6y70Qts",
+          "9v34JOKI",
+          "RtvqnbKi",
+          "hZaEegS9",
+          "slKLosTb",
+          "cBUZsds9",
+          "Gzh2DpBL"
+        ],
+        "icon_url": "https://cdn.modrinth.com/data/s4OWxYQQ/6a1f5c6adb434a6c56c1975af6f4fbde3ba907ff.png",
+        "raw_icon_url": "https://cdn.modrinth.com/data/s4OWxYQQ/6a1f5c6adb434a6c56c1975af6f4fbde3ba907ff.png",
+        "issues_url": "https://github.com/iron431/Irons-Spells-n-Spellbooks/issues",
+        "source_url": "https://github.com/iron431/Irons-Spells-n-Spellbooks",
+        "wiki_url": "https://www.iron.wiki",
+        "discord_url": "https://discord.gg/TRzEdrndM2",
+        "donation_urls": [
+          {
+            "id": "bmac",
+            "platform": "Bmac",
+            "url": "https://www.buymeacoffee.com/iron431"
+          },
+          {
+            "id": "patreon",
+            "platform": "Patreon",
+            "url": "https://www.patreon.com/Iron431"
+          }
+        ],
+        "gallery": [],
+        "color": 4473698,
+        "thread_id": "s4OWxYQQ",
+        "monetization_status": "monetized"
+      }
+    }
+  }
+}

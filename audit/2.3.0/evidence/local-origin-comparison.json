@@ -1,0 +1,5061 @@
+[
+  {
+    "filename": "abridged-2.0.0-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "adorabuild-structures-2.8.0-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "advancednetherite-forge-2.1.3-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether-redux-2.0.19-1.20.1-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether-ruined-portal-3.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "aether_delight_1.0.0_forge_1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "aether_emissivity-1.20.1-1.0.0-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether_enhanced_extinguishing-1.20.1-1.0.0-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether_overworld_ores-1.20.1-1.0.2-neoforge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "aether_protect_your_moa-1.20.1-1.0.0-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "aether_treasure_reforging-1.20.1-1.0.1-neoforge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "AetherVillages-1.20.1-1.0.7-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "alexsmobs-1.22.9.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "alltheleaks-1.1.4+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "alternate_current-mc1.20-1.7.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "amendments-1.20-2.2.6.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "another_furniture-forge-1.20.1-3.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ARACHNID-2.0.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "architectury-9.2.14-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ascended_quark-1.20.1-1.1.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ash_api-forge-3.0.2+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "athena-forge-1.20.1-3.1.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Audio Improvements v2.0.1 (Forge 1.20.1).jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "AutochefsDelight-1.20.1-Forge-1.0.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "azurelib-neo-1.20.1-3.2.7.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "BadOptimizations-2.4.1-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "baguettelib-1.20.1-Forge-2.0.7.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "balm-forge-1.20.1-7.3.44.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "BarteringStation-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "bclib-3.0.14.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "BeeFix-1.20-1.0.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "better-end-4.0.11.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "better-nether-9.0.10.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "betterend-crashed-ships-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "BetterModsButton-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "betterworldloading20-1.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "BHMenu-Forge-1.20.1-2.4.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "biomemusic-1.20.1-4.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "blended-compat-1.1.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "blossom.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "blue_skies-1.20.1-1.3.31.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "blueprint-1.20.1-7.1.5.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "blueprintfix-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "bmcpalegardenpatcher-0.2.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "boatload-1.20.1-5.0.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "bygonenether-1.3.2-1.20.x.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "caelus-forge-3.2.0+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "carryon-forge-1.20.1-2.1.2.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "cataclysmfortresses-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "certain_questing_additions-forge-1.2.0.3+mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "cerulean-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "charmofundying-forge-6.5.0+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "chat_heads-0.15.7-forge-1.20.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "chefs-delight-1.0.5-forge-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "cherishedworlds-forge-6.1.7+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "chipped-forge-1.20.1-3.0.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "chunkactivitytracker-forge-1.0.1-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "chunksending-1.20.1-4.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Chunky-1.3.146.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "citadel-2.6.3-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "citresewn-1.20.1-5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "clientcrafting-1.20.1-2.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "clientsort-forge-3.82.2+1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ClimateRivers-v20.1.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "cloth-config-11.1.136-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "collective-1.20.1-8.82.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "colorwheel-forge-1.3.2-mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "comforts-forge-6.4.0+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ConfiguredDefaults-v8.0.4-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "connectivity-1.20.1-7.7.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Connector-1.0.0-beta.49+1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ConnectorExtras-1.11.2+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "continuity-3.0.0+1.20.1.forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Controlling-forge-1.20.1-12.0.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "coroutil-forge-1.20.1-1.3.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "crabbersdelight-1.20.1-1.2.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": false
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": false
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "crawlondemand-1.20-1.20.1-1.3.0+forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "create-1.20.1-6.0.8.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "cristellib-1.1.6-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "cupboard-1.20.1-4.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "curios-forge-5.14.1+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "custom-lan-1.20-1.20.1-v2.3.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "CutThrough-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "darkwindowbar-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "decorative_blocks-forge-1.20.1-4.1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "deep_aether-1.20.1-1.1.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "deeperdarker-forge-1.20.1-1.3.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "DeleteWorldsToTrash-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Delightful-1.20.1-3.8.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "despawntweaks-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "deuf-1.20.1-1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "diagonalwallfix-1.0.0-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "dimensionalsycnfixes-1.20.1-0.0.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "does_it_tick-forge-1.1.4-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "dolphin_fix-1.0-1.20.1 (FORGE).jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "dragon_mounts_patches-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "dragonloot-1.1.16-1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "dragonmounts-1.20.1-1.2.3-beta.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "dungeons-and-taverns-ancient-city-overhaul-1 [Forge].jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "DungeonsArise-1.20.x-2.1.58-release.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "dynamic-fps-3.9.5+minecraft-1.20.0-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "earlybedtime-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "easydisenchanting-forge-1.0.1-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "elevatorid-1.20.1-1.9.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ElysiumAPI-1.20.1-1.1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "elytraslot-forge-6.4.4+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "endersdelight-1.1.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "entity_model_features-3.3.12-1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "entity_texture_features-7.2.7-1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "entityculling-forge-1.11.3-mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Epic Jungle Temples v1.0.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Epic Witch Huts v1.3.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "epic-structures-igloo-1.0.5 1.20+.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "everycomp-1.20-2.9.29-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "explorations-forge-1.20.1-1.6.5.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "explore_ruins_aether-1.0.0-forge-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "extra_compat-1.5.25.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "fakedate-1.1.1+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "FallingTree-1.20.1-4.3.6.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "fancymenu_forge_3.9.14_MC_1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "farmers-cutting-the-aether-1.20.1-1.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "FarmersDelight-1.20.1-1.3.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "FarmersStructures-1.0.4-1.20.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "farsight-1.20.1-5.8.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "fastasyncworldsave-1.20.1-2.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "fasterrandom-5.1.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "fastpaintings-1.20-1.2.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ferritecore-6.0.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "flib-1.20.1-0.0.16.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "foolproof-forge-1.0.4-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ForgeConfigScreens-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "forgery-3.6.6+1.20.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "formations-1.0.4-forge-mc1.20.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "formationsnether-1.0.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "formationsoverworld-1.0.5-mc1.20.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "framework-forge-1.20.1-0.8.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "friendsandfoes-forge-5.0.4+mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ftb-filter-system-forge-20.0.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ftb-library-forge-2001.2.13.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ftb-quests-forge-2001.4.22.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ftb-teams-forge-2001.3.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ftb-xmod-compat-forge-2.1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ftbquestsfreezefix-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "fzzy_config-0.7.7+1.20.1+forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "gallery-1.20.1-1.0.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Galosphere-1.20.1-1.5.2-Forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "gardens-of-the-dead-forge-4.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Geophilic v3.7.mod.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "GeophilicBackported-v1.3.3 1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "gnetum-2.5.1+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "goblintraders-forge-1.20.1-1.11.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "golem_spawn_fix-1.0.2-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "gpumemleakfix-1.20.1-1.8.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "guardvillagers-1.20.1-1.6.19.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "handcrafted-forge-1.20.1-3.0.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "hapi-forge-1.20.1-1.1.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "hearth_and_home-forge-1.20.1-2.0.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Hearths v1.0.5.mod.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Highlighter-1.20.1-forge-1.1.9.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "hybrid_birds-forge-1.20.1-1.3.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "hybrid_delights-forge-1.20.1-1.3.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Iceberg-1.20.1-forge-1.1.25.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "IllagerInvasion-v8.0.7-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "immersivearmorhud-forge-1.0.1-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "immersivelanterns-forge-1.0.6-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "immersivemessages-forge-1.0.18-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "immersivetips-forge-1.0.2-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "improved-village-placement-1.1.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "incubation-1.20.1-4.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ingeniumapi-1.0.2-FORGE-MC-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "inmis-2.7.2-2.9.4-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "iris_shader_folder-1.4.3-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "IrisSearch-1.8.4-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "irons_lib-1.20.1-2.4.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "item-filters-forge-2001.1.0-build.59.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "item_split_bug_fix-1.20.1-1.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Ixeris-4.6.11-1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Jade-1.20.1-Forge-11.13.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Jadens-Nether-Expansion-2.3.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "jei-1.20.1-forge-15.21.0.138.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "justenoughbreeding-forge-1.20.x-1.4.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "justzoom_forge_3.1.0_MC_1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Kambrik-6.1.1+1.20.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Kiwi-1.20.1-Forge-11.10.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "kleeslabs-forge-1.20.1-15.0.12.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "kotlinforforge-4.12.0-all.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "L_Enders_Cataclysm-3.31.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "leaderboards-1.20.1-Forge-2.0.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "LeavesBeGone-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "lionfishapi-3.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "lithostitched-forge-1.20.1-1.4.12.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "lmft-1.0.4+1.20.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "loadingprotection-1.0.2-1.20.1-2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Log-Begone-Forge-1.20.1-1.0.8.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "LongerChatHistory-1.3-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "LongNbtKiller-Forge-1.20.1-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "lootintegrations-1.20.1-4.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "lootintegrations_moog-2.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "lootintegrations_yungs-1.6.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "lootr-forge-1.20-0.7.35.94.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "lost_aether_content-1.20.1-1.2.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "MagnumTorch-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "mapdistancefix-forge-1.1.1+mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "mediumcore-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "memorysettings-1.20.1-6.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "mezz_config-1.20.1-forge-0.6.11.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "midnightlib-forge-1.9.2+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "MindfulDarkness-v8.0.3-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "miningspeedtooltips-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "misctweaks-1.1.4+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "missingmodschecker-forge-1.0.1-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "mixintracereforged-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "modernfix-forge-5.27.91+mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "modpack-update-checker-1.20.1-forge-0.15.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "MoogsEndStructures-universal-1.20-2.1.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MoogsGlowUp-forge-1.20.1-2.3.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MoogsMissingVillages-universal-1.20-2.2.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MoogsNetherStructures-universal-1.20-3.1.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MoogsStructureLib-forge-1.20-3.4.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "moonlight-1.20-2.16.38B-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "mowzies_cataclysm-1.2.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "mowziesmobs-1.8.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "nanny-1.0.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "NBTac-FORGE-1.20.1-2.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "neruina-3.3.5+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "NetherChested-v8.0.4-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "netherite_tweaks_luna-1.2.3-forge-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "netherportalfix-forge-1.20-13.0.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "NightConfigFixes-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "no-report-button-forge-1.5.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "oceansdelight-1.0.2-1.20.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "oculus-mc1.20.1-1.8.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "oldcannons-1.0.3.5-FORGE-MC-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "packanalytics-forge-1.0.4-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "particle_core-0.3.3+1.20.1+forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ParticleEffects-1.6.0+1.20.1+forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "passengersportalfix-forge-0.0.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Patchouli-1.20.1-85-FORGE.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Paxi-1.20-Forge-4.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "pet_cemetery-1.20.1-2.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "PhilipsRuins1.20.1-5.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Ping-Wheel-1.12.1-forge-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Platform-forge-1.20.1-1.4.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "polymorph-forge-0.49.10+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Quark-4.0-462.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Quest Kill Task-0.2.0+1.20.1-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Raided-1.20.1-0.1.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "rebind_narrator-1.20.1-forge-2026.08.31.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "recipeessentials-1.20.1-4.7.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "redirected-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "reintegrated_chipped-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "repurposed_structures-7.1.25+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "reset_controls_confirmation-forge-1.0.0-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "resourcefullib-forge-1.20.1-2.1.29.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "ResourcePackOverrides-v8.0.3-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "revampedwolf-1.20.1-6.1.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "sawmill-1.20-1.4.11.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Searchables-forge-1.20.1-1.0.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "ServerBrowser-1.20.1-FORGE-1.3.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "shieldexp-forge-1.20.1-1.3.7.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "shippy_ships-201.25.1-FORGE.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "simple_snowy_fix-forge-1.19-1.20.1-2.1.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "SimpleDiscordRichPresence-forge-4.0.3-build.40+mc1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "SimpleStorageNetwork-1.20.1-1.13.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "SkeletonAIFix-v20.1.1-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "smarterfarmers-1.20-2.1.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "smoothchunk-1.20.1-4.4.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "smoothmovement-1.20.1-3.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "snowundertrees-1.20.1-1.4.12.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "soulfulnether-1.0.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "spark-1.10.53-forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "sparsestructures-forge-1.20.1-3.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "spawnersplus-4.3.3-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "stalwart-dungeons-1.20.1-1.2.8.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Stoneworks-v8.0.0-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Stony Cliffs FML v1.1.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "stop_rendering-forge-1.0.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Structory_1.20.x_v1.3.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Structory_Towers_1.20.x_v1.0.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "structure_gel-1.20.1-2.16.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "structure_layout_optimizer-forge-1.0.11.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "structureessentials-1.20.1-5.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "StylishEffects-v8.0.4-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "supplementaries-1.20-3.1.44-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "suppsquared-1.20-1.1.29.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "takesapillage-1.0.3-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "temporalapi-1.6.7.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "the-conjurer-1.20.1-1.1.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "tidal-towns-2.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "TradingPost-v8.0.2-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "transparent-forge-8.0.1+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Twigs-1.20.1-3.1.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "TwilightCaveFix-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "twilightdelight-2.2.8.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "twilightforest-1.20.1-4.3.2508-universal.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "txnilib-forge-1.0.24-1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "umbral_skies-1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "underlay-1.0.5-forge-mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "v_slab_compat-1.20-2.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "VanillaBackport-forge-1.20.1-1.2.2.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "vanillin-forge-1.20.1-1.1.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "vb-compat-2.3-1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "veinmining-forge-1.5.0+1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "villagernames-1.20.1-8.9.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "villagesandpillages-forge-2.0.0+mc1.20.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "voicechat-forge-1.20.1-2.6.24.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "voidtotem-forge-1.20-3.0.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "wakes-1.20.1-Forge-1.4.1.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "watut-forge-1.20.1-1.2.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "waystones-forge-1.20.1-14.1.21.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "whatareyouvotingfor2023-1.20.1-1.2.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "wither_spawn_fix-1.0.0.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "world-host-0.5.2+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "worldplaytime-1.2.3-1.20.x-FORGE.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "XaeroPlus-2.37.2+forge-1.20.1-WM1.47.0-MM26.6.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "xenon-0.3.31+mc1.20.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "xptome-1.20.1-2.2.1.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "youre-in-grave-danger-forge-1.20.1-2.0.23.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+    "observedInLocalBmc4": [],
+    "officialOriginVerified": false,
+    "label": "not found in local BMC4 inventories"
+  },
+  {
+    "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "YungsMenuTweaks-1.20.1-Forge-1.0.2.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  },
+  {
+    "filename": "Zeta-1.0-31.jar",
+    "observedInLocalBmc4": [
+      {
+        "instance": "Better MC [FORGE] BMC4 (1)",
+        "sameHash": true
+      },
+      {
+        "instance": "Better MC [FORGE] BMC4 (2)",
+        "sameHash": true
+      }
+    ],
+    "officialOriginVerified": false,
+    "label": "local BMC4 observation"
+  }
+]

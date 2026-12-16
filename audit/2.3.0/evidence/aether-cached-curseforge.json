@@ -1,0 +1,16 @@
+{
+  "projectId": 255308,
+  "fileId": 6134920,
+  "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+  "hashes": [
+    {
+      "type": 1,
+      "value": "fb6af601028e399016271bc166fd1de888680de7"
+    },
+    {
+      "type": 2,
+      "value": "3508066e170a010e8a466eea05579b85"
+    }
+  ],
+  "provenance": "local CurseForge cache, NOT a new official API response"
+}

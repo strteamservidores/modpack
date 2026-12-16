@@ -1,0 +1,1812 @@
+{
+  "collectedAt": "2026-12-16T17:14:30.892503+00:00",
+  "result": {
+    "query": "Simply Swords",
+    "search": {
+      "url": "https://api.modrinth.com/v2/search?query=Simply+Swords&limit=5",
+      "status": 200,
+      "data": {
+        "hits": [
+          {
+            "project_id": "bK3Ubu9p",
+            "project_type": "mod",
+            "all_project_types": [
+              "mod"
+            ],
+            "slug": "simply-swords",
+            "author": "Chronos_Sacaria",
+            "author_id": "RKeVc148",
+            "organization": "Timefall Development",
+            "organization_id": "KpEDz87R",
+            "title": "Simply Swords",
+            "description": "Adds Spears, Glaives, Chakrams, Katanas, Greathammer/axes, Rapiers, and many more weapons!",
+            "categories": [
+              "equipment",
+              "fabric",
+              "forge",
+              "magic",
+              "neoforge"
+            ],
+            "display_categories": [
+              "equipment",
+              "fabric",
+              "forge",
+              "magic",
+              "neoforge"
+            ],
+            "versions": [
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.20",
+              "1.20.1",
+              "1.21.1"
+            ],
+            "downloads": 10676623,
+            "follows": 1996,
+            "icon_url": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
+            "date_created": "2023-04-13T22:37:52.700211+00:00",
+            "date_modified": "2026-08-27T11:58:57.432186+00:00",
+            "latest_version": "nS0Yahr5",
+            "license": "LicenseRef-Custom",
+            "client_side": "required",
+            "server_side": "required",
+            "environment": [
+              "client_and_server"
+            ],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/81a6fb78cbddd92d45c67885ea258e907f369b4a_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/161381ffe5ad814adebcbc14e5d8b75be334d825_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/ae58d2884ef6c870854121e14d959f74647372a0_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/86bf05f72e1413bbafeceea80adf1d84d08b09f5_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/48110a104db3bd58f72e6fb7bb5112fd94de99cd_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/0a2baa5a28d35a9e18deda8cc1a04420ff08d509.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/a8c87d1ed72fa4f7e802f7a393be2a77ddb891a5.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/951bb95b13a991bc45cc3fe39ec814d107cbc27c.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/4bb94554715980e0facbff1bc12be4b3ceef8129.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/3ed8044bfa0a13391dc61fe38ec5fee86e10d666.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/0cd2879cd81ba30ae95076b243a75d973c7e36d8_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/15fd24f913da9bac5e408a3b1c8e56456f0864e6.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/4c6012de8437af9056e7b9921cb6452ce045de82.gif",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/a2dbd508740f6daa87093769ae02701297b4da7d_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/7ef47b21307682bbc71cf7642995694b3f59e0fa_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/cf2c26eac8be8877be0d5944d4b1c5ee8e2c2ef9_350.webp",
+              "https://cdn.modrinth.com/data/bK3Ubu9p/images/7f8412146b3b5792c9c9aaecb0d43849a04ef977_350.webp"
+            ],
+            "featured_gallery": null,
+            "color": 394245
+          },
+          {
+            "project_id": "abPebRRB",
+            "project_type": "resourcepack",
+            "all_project_types": [
+              "resourcepack"
+            ],
+            "slug": "simply-swords-reforged",
+            "author": "Eftann",
+            "author_id": "8qpuJYgJ",
+            "organization": null,
+            "organization_id": null,
+            "title": "Simply Swords Reforged",
+            "description": "Its a resource pack that will change models of all unique weapons from Simply Swords mod to make them Epic and 3D!",
+            "categories": [
+              "16x",
+              "combat",
+              "equipment",
+              "minecraft",
+              "modded",
+              "models",
+              "themed",
+              "vanilla-like"
+            ],
+            "display_categories": [
+              "combat",
+              "minecraft",
+              "modded",
+              "models"
+            ],
+            "versions": [
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21.1"
+            ],
+            "downloads": 1052970,
+            "follows": 170,
+            "icon_url": "https://cdn.modrinth.com/data/abPebRRB/dcc93be5a456d50e4907c8f3fe6d24d4f0f0f44c.png",
+            "date_created": "2024-09-03T23:49:37.487728+00:00",
+            "date_modified": "2026-09-10T18:37:18.277542+00:00",
+            "latest_version": "SOVHzAjk",
+            "license": "LicenseRef-All-Rights-Reserved",
+            "client_side": "required",
+            "server_side": "unsupported",
+            "environment": [],
+            "disclosure_types": [],
+            "gallery": [
+              "https://cdn.modrinth.com/data/abPebRRB/images/52485526cb98c52bd90df1f6cce3bb5049b2cf88_350.webp",
+              "https://cdn.modrinth.com/data/abPebRRB/images/548264a99933d9d2b9c1f9e041ed43decfe61f26_350.webp",
+              "https://cdn.modrinth.com/data/abPebRRB/images/68ad958fb21d76fda55479bb128e116cf36f82de_350.webp",
+              "https://cdn.modrinth.com/data/abPebRRB/images/031cec9815404fdb289c82de5d4fb00eacdc7cc8_350.webp",
+              "https://cdn.modrinth.com/data/abPebRRB/images/175ef838104249377a03c0b1cf9cbd2923642e45_350.webp",
+              "https://cdn.modrinth.com/data/abPebRRB/images/dc20aeac274b6838c082db1774aa0886340e69a1_350.webp"
+            ],
+            "featured_gallery": "https://cdn.modrinth.com/data/abPebRRB/images/20d9f39053e9dd5a3b0e53aa605b4d9170f15e24_350.webp",
+            "color": 11546628
+          },
+          {
+            "project_id": "7geFttOM",
+            "project_type": "mod",
+            "all_project_types": [
+              "datapack"
+            ],
+            "slug": "simply-swords-all-the-festering-strike",
+            "author": "almdudlerking",
+            "author_id": "BWGWszYU",
+            "organization": null,
+            "organization_id": null,
+            "title": "Simply Swords - All the Festering Strike",
+            "description": "This Datapack adds festering strike to all scythes, the toxic longsword and the tainted relic from Simply Swords",
+            "categories": [
+              "datapack",
+              "game-mechanics",
+              "magic",
+              "utility"
+            ],
+            "display_categories": [
+              "datapack",
+              "game-mechanics",
+              "magic",
+              "utility"
+            ],
+            "versions": [
+              "1.20",
+              "1.20.1"
+            ],
+            "downloads": 939604,
+            "follows": 0,
+            "icon_url": "https://cdn.modrinth.com/data/7geFttOM/7056347b7e659f8e75c1a03b5c38d743eefa330e_96.webp",
+            "date_created": "2025-12-23T02:01:25.981167+00:00",
+            "date_modified": "2026-09-19T00:10:14.423954+00:00",
+            "latest_version": "qaIXgjsV",
+            "license": "LGPL-3.0-only",
+            "client_side": "optional",
+            "server_side": "required",
+            "environment": [],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 8158332
+          },
+          {
+            "project_id": "rwGfM44i",
+            "project_type": "mod",
+            "all_project_types": [
+              "datapack"
+            ],
+            "slug": "simply-swords-all-the-death-strike",
+            "author": "almdudlerking",
+            "author_id": "BWGWszYU",
+            "organization": null,
+            "organization_id": null,
+            "title": "Simply Swords - All the Death Strike",
+            "description": "This Datapack adds the spell \"Death Strike\" to all Greataxes and the watching warglaive from Simply swords",
+            "categories": [
+              "datapack",
+              "game-mechanics",
+              "magic",
+              "utility"
+            ],
+            "display_categories": [
+              "datapack",
+              "game-mechanics",
+              "magic",
+              "utility"
+            ],
+            "versions": [
+              "1.20",
+              "1.20.1"
+            ],
+            "downloads": 939389,
+            "follows": 0,
+            "icon_url": "https://cdn.modrinth.com/data/rwGfM44i/7056347b7e659f8e75c1a03b5c38d743eefa330e_96.webp",
+            "date_created": "2025-12-23T02:01:16.184442+00:00",
+            "date_modified": "2026-09-19T00:09:55.633738+00:00",
+            "latest_version": "eR7iM6yI",
+            "license": "LGPL-3.0-or-later",
+            "client_side": "optional",
+            "server_side": "required",
+            "environment": [],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 8158332
+          },
+          {
+            "project_id": "HMA5ao8U",
+            "project_type": "mod",
+            "all_project_types": [
+              "datapack"
+            ],
+            "slug": "simply-swords-all-the-smites",
+            "author": "almdudlerking",
+            "author_id": "BWGWszYU",
+            "organization": null,
+            "organization_id": null,
+            "title": "Simply Swords - All the Smites",
+            "description": "This Datapack adds Smite to all Greathammers and Greatswords that exist in the mod Simplyswords.",
+            "categories": [
+              "datapack",
+              "magic",
+              "utility"
+            ],
+            "display_categories": [
+              "datapack",
+              "magic",
+              "utility"
+            ],
+            "versions": [
+              "1.20",
+              "1.20.1"
+            ],
+            "downloads": 821939,
+            "follows": 0,
+            "icon_url": "https://cdn.modrinth.com/data/HMA5ao8U/fb6a3358478c4bb50cc1c79e490609031e09450f_96.webp",
+            "date_created": "2025-10-27T05:37:15.733139+00:00",
+            "date_modified": "2026-09-19T00:10:31.096488+00:00",
+            "latest_version": "zOL8fEJx",
+            "license": "MIT",
+            "client_side": "optional",
+            "server_side": "required",
+            "environment": [],
+            "disclosure_types": [],
+            "gallery": [],
+            "featured_gallery": null,
+            "color": 8158332
+          }
+        ],
+        "offset": 0,
+        "limit": 5,
+        "total_hits": 43
+      }
+    },
+    "projects": [
+      {
+        "hit": {
+          "project_id": "bK3Ubu9p",
+          "project_type": "mod",
+          "all_project_types": [
+            "mod"
+          ],
+          "slug": "simply-swords",
+          "author": "Chronos_Sacaria",
+          "author_id": "RKeVc148",
+          "organization": "Timefall Development",
+          "organization_id": "KpEDz87R",
+          "title": "Simply Swords",
+          "description": "Adds Spears, Glaives, Chakrams, Katanas, Greathammer/axes, Rapiers, and many more weapons!",
+          "categories": [
+            "equipment",
+            "fabric",
+            "forge",
+            "magic",
+            "neoforge"
+          ],
+          "display_categories": [
+            "equipment",
+            "fabric",
+            "forge",
+            "magic",
+            "neoforge"
+          ],
+          "versions": [
+            "1.18",
+            "1.18.1",
+            "1.18.2",
+            "1.19",
+            "1.19.1",
+            "1.19.2",
+            "1.19.3",
+            "1.20",
+            "1.20.1",
+            "1.21.1"
+          ],
+          "downloads": 10676623,
+          "follows": 1996,
+          "icon_url": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
+          "date_created": "2023-04-13T22:37:52.700211+00:00",
+          "date_modified": "2026-08-27T11:58:57.432186+00:00",
+          "latest_version": "nS0Yahr5",
+          "license": "LicenseRef-Custom",
+          "client_side": "required",
+          "server_side": "required",
+          "environment": [
+            "client_and_server"
+          ],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/81a6fb78cbddd92d45c67885ea258e907f369b4a_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/161381ffe5ad814adebcbc14e5d8b75be334d825_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/ae58d2884ef6c870854121e14d959f74647372a0_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/86bf05f72e1413bbafeceea80adf1d84d08b09f5_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/48110a104db3bd58f72e6fb7bb5112fd94de99cd_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/0a2baa5a28d35a9e18deda8cc1a04420ff08d509.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/a8c87d1ed72fa4f7e802f7a393be2a77ddb891a5.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/951bb95b13a991bc45cc3fe39ec814d107cbc27c.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/4bb94554715980e0facbff1bc12be4b3ceef8129.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/3ed8044bfa0a13391dc61fe38ec5fee86e10d666.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/0cd2879cd81ba30ae95076b243a75d973c7e36d8_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/15fd24f913da9bac5e408a3b1c8e56456f0864e6.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/4c6012de8437af9056e7b9921cb6452ce045de82.gif",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/a2dbd508740f6daa87093769ae02701297b4da7d_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/7ef47b21307682bbc71cf7642995694b3f59e0fa_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/cf2c26eac8be8877be0d5944d4b1c5ee8e2c2ef9_350.webp",
+            "https://cdn.modrinth.com/data/bK3Ubu9p/images/7f8412146b3b5792c9c9aaecb0d43849a04ef977_350.webp"
+          ],
+          "featured_gallery": null,
+          "color": 394245
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/bK3Ubu9p",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "required",
+            "game_versions": [
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.20",
+              "1.20.1",
+              "1.21.1"
+            ],
+            "environment": [
+              "client_and_server"
+            ],
+            "id": "bK3Ubu9p",
+            "slug": "simply-swords",
+            "project_type": "mod",
+            "team": "G0gE0pDJ",
+            "organization": "KpEDz87R",
+            "title": "Simply Swords",
+            "description": "Adds Spears, Glaives, Chakrams, Katanas, Greathammer/axes, Rapiers, and many more weapons!",
+            "body": "![Required on Client and Server Badge](https://img.shields.io/badge/ENVIRONMENT-CLIENT%20&%20SERVER-orange?style=for-the-badge&logo=)\n![Architectury Required Badge](https://img.shields.io/badge/ARCHITECTURY-REQUIRED-orange?style=for-the-badge&logo=)\n[![Discord](https://img.shields.io/discord/1020119045925773382?color=5865f2&label=%20&logo=Discord&logoColor=ffffff&style=for-the-badge)](https://discord.gg/tRUdaHx7gG)\n<a title=\"Bisect Hosting\" href=\"https://www.bisecthosting.com/Timefall\" target=\"_blank\" rel=\"noopener noreferrer\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://www.bisecthosting.com/images/logos/dark_text@1538x500.png\" width=\"105\" height=\"34\" /></a></p>\n\n![Simply Swords](https://i.imgur.com/7FSLYtk.gif)\n![Weapon Variants: Simply Swords adds 14 unique weapon variants, each with differing playstyles and attack animations when paired with Better Combat. Throwable chakrams, blazing fast twinblades, cleaving greataxes, and much more!](https://i.imgur.com/eOWyCv6.gif)\n![Unique Weapons: Opening any chest throughout your adventures yields a chance to obtain unique weaponry with powerful abilities. These weapons cannot be crafted.](https://i.imgur.com/iduZbq5.gif)\n![Mod Support: Support for Mythic Metals and Gobber, with more than 200 individual weapons.](https://i.imgur.com/wNQ0qRk.gif)\n![Recommend Better Combat - for unique weapon animations.](https://i.imgur.com/H8BUkyQ.png)\n![Recommend Patchouli - for in-game documentation.](https://i.imgur.com/WfWziAG.png)\n![Additional mod support for LevelZ, Gobber, and Mythic Metals.](https://i.imgur.com/hHoFbQt.png)\n![Requires Architectury - Required dependency.](https://i.imgur.com/I2coWxr.png)\n\n\nPrefer an alternate look? Try the  [Yourscraft resourcepack + Simply Swords addon](https://www.curseforge.com/minecraft/texture-packs/yourscraft/files/all)\n\nWant to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![Sponsor Banner with link](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\n## Other Timefall Projects\n\n[![MC Dungeons: Weapons Icon and Link](https://media.forgecdn.net/avatars/thumbnails/308/444/64/64/637391793275773439.png)](https://www.curseforge.com/minecraft/mc-mods/mcdw)   [![MC Dungeons: Armor Icon and Link](https://media.forgecdn.net/avatars/thumbnails/338/757/64/64/637478036163612181.png)](https://www.curseforge.com/minecraft/mc-mods/mcda)   [![MC Dungeons: Artifacts Icon and Link](https://media.forgecdn.net/avatars/thumbnails/376/214/64/64/637552306860876392.png)](https://www.curseforge.com/minecraft/mc-mods/mcdar)   [![MC Story Mode Armors [Forge/Fabric] Icon and Link](https://media.forgecdn.net/avatars/thumbnails/338/758/64/64/637478036255285039.png)](https://www.curseforge.com/minecraft/mc-mods/mcsa)   [![Golden Steak [Forge/Fabric] Icon and Link](https://media.forgecdn.net/avatars/thumbnails/327/835/64/64/637450546891244840.png)](https://www.curseforge.com/minecraft/mc-mods/golden-steak)   [![Headshot [Forge] Icon and Link](https://media.forgecdn.net/avatars/thumbnails/445/725/64/64/637701988173482863.png)](https://www.curseforge.com/minecraft/mc-mods/headshot-forge)   [![Save Gear on Death Icon and Link](https://media.forgecdn.net/avatars/thumbnails/314/883/64/64/637413896008638214.png)](https://www.curseforge.com/minecraft/mc-mods/save-gear-on-death)   [![Mob Summoning Icon and Link](https://media.forgecdn.net/avatars/thumbnails/403/477/64/64/637612669859111051.png)](https://www.curseforge.com/minecraft/mc-mods/mob-summoning)   [![Diamond Shards (Fabric) Icon and Link](https://media.forgecdn.net/avatars/thumbnails/285/765/64/64/637302148280645235.png)](https://www.curseforge.com/minecraft/mc-mods/diamond-shards-fabric)  \n  \n[![Interchangeable Icon and Link](https://media.forgecdn.net/avatars/thumbnails/610/959/64/64/637994077463228576.png)](https://www.curseforge.com/minecraft/mc-mods/interchangeable) [![Loot Config Icon and Link](https://media.forgecdn.net/avatars/thumbnails/608/296/64/64/637987375628720297.png)](https://www.curseforge.com/minecraft/mc-mods/loot-config)\n\nMod Icon drawn by Dream Studio AI art with prompt: Pixel art Treasure chest.  \nThe icons for MCDW, MCDA, MCDAR, and MCSA were all made by  [SeaOfPixels](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fpowerups4u.wixsite.com%252fseaofpixels), maker of the  [New Default+ Resource Pack](https://www.curseforge.com/minecraft/texture-packs/newdefaultplus).\n\n<details>\n<summary>Transcription</summary>\n\n## Simply Swords\n\n- Weapon Variants: Simply Swords adds 14 unique weapon variants, each with differing playstyles and attack animations when paired with Better Combat. Throwable chakrams, blazing fast twinblades, cleaving greataxes, and much more!\n- Unique Weapons: Opening any chest throughout your adventures yields a chance to obtain unique weaponry with powerful abilities. These weapons cannot be crafted.\n- Mod Support: Support for Mythic Metals and Gobber, with more than 200 individual weapons.\n- Recommend Better Combat - for unique weapon animations.\n- Recommend Patchouli - for in-game documentation.\n- Additional mod support for LevelZ, Gobber, and Mythic Metals.\n- Requires Architectury - Required dependency.\n</details>",
+            "body_url": null,
+            "published": "2022-08-15T11:16:24.811878Z",
+            "updated": "2026-08-27T11:58:58.391405Z",
+            "approved": "2023-04-13T22:37:52.700211Z",
+            "queued": "2023-04-06T10:49:58.384320Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LicenseRef-Custom",
+              "name": "",
+              "url": "https://legacy.curseforge.com/project/659887/license"
+            },
+            "downloads": 10682423,
+            "followers": 1996,
+            "categories": [
+              "equipment",
+              "magic"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "fabric",
+              "forge",
+              "neoforge"
+            ],
+            "versions": [
+              "2sgmQo2H",
+              "GUzv5CZa",
+              "2yn4Hek4",
+              "QrjlVoF9",
+              "4vB1cBxm",
+              "XWc726wT",
+              "DLWQeOnM",
+              "TYObJjpB",
+              "cpCt2If8",
+              "4Hew8TDl",
+              "bTYWivnX",
+              "kCq99dpS",
+              "wE4zlYZ9",
+              "nrM6qbPA",
+              "QHdhXOjc",
+              "oT5Sz7Kh",
+              "TRPVNsot",
+              "D5bJ0TEN",
+              "MYypU4FF",
+              "hPdFeLKk",
+              "7yCUmPOx",
+              "uYi9DbA9",
+              "EacHZNZy",
+              "rps4uVSE",
+              "L6rQaqot",
+              "RY01w43m",
+              "y40azpbG",
+              "G1Qc85sK",
+              "O5z47j3o",
+              "9wGYJxJ6",
+              "DVJDBIZI",
+              "kBPw7G3T",
+              "U5L2dDzf",
+              "gWAEJxe2",
+              "98W9mj8s",
+              "NOcc28w6",
+              "g5d0XoQx",
+              "J2IfRmGU",
+              "rPGfJpTu",
+              "3A9Wtnbk",
+              "PqbnWTpi",
+              "BC6DjWuW",
+              "UL4GAutE",
+              "3iVwwkbX",
+              "jxcDwi6L",
+              "49zrERp3",
+              "PcvdlGE4",
+              "nFgSY6xJ",
+              "FFYZCeYi",
+              "XfM8u6C0",
+              "FkeIJVDU",
+              "1a861q8F",
+              "AgLeIoxa",
+              "NDVND57O",
+              "9VStH3JK",
+              "fLxXk17R",
+              "YFP681PN",
+              "vkH2m9RV",
+              "R7Hoe0ec",
+              "Cafw96kx",
+              "98dA86yB",
+              "r4QspsTf",
+              "AY99tna8",
+              "kPfyoZ6S",
+              "zweFPP5X",
+              "HuTqnrx2",
+              "iBt9TSyg",
+              "uybRSo1W",
+              "p9jedZay",
+              "YIScsMtq",
+              "QPvXn46d",
+              "EvFZh7u0",
+              "bRyxkjAA",
+              "g5xXt2WB",
+              "HGnYA3u2",
+              "tjD92joH",
+              "8S5n6bjW",
+              "18gL8I3z",
+              "8BwbVzq2",
+              "mmKCOuVT",
+              "r5QBtUE9",
+              "XmUCc1mp",
+              "OFYmngee",
+              "xe5E39uw",
+              "WVAvEMTr",
+              "r3WpLc9G",
+              "nEBPW3Nw",
+              "MiNBc1J3",
+              "z0bcewoJ",
+              "OpjTyBBv",
+              "8siBhJS4",
+              "UADOuicw",
+              "znh09FVI",
+              "S1qibb66",
+              "PyEOj3yT",
+              "8SNrchiM",
+              "nRcJEgNo",
+              "s0tLZSSL",
+              "eREhvVpQ",
+              "gcFhYOoT",
+              "tDLzfU7s",
+              "KvmU8PRV",
+              "Ulo6zkAP",
+              "BS1Kw4ob",
+              "HV2FdkSQ",
+              "3P6a1gUR",
+              "fLwpWyyE",
+              "36ve22gq",
+              "Tq7tcDiO",
+              "Na6e94J1",
+              "3uFjo0ii",
+              "nS0Yahr5"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/bK3Ubu9p/02acc4786eb1695f6496aff5403b331a4784bf65.png",
+            "issues_url": "https://github.com/Sweenus/SimplySwords/issues",
+            "source_url": "https://github.com/Sweenus/SimplySwords",
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/161381ffe5ad814adebcbc14e5d8b75be334d825_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/0dd3d1284fa65eace85ee94c69306b6ce2d70437.png",
+                "featured": false,
+                "title": "Banner",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/0cd2879cd81ba30ae95076b243a75d973c7e36d8_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/0cd2879cd81ba30ae95076b243a75d973c7e36d8.png",
+                "featured": false,
+                "title": "Sword Variants",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/a8c87d1ed72fa4f7e802f7a393be2a77ddb891a5.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/a8c87d1ed72fa4f7e802f7a393be2a77ddb891a5.gif",
+                "featured": false,
+                "title": "Runic Variants",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/951bb95b13a991bc45cc3fe39ec814d107cbc27c.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/951bb95b13a991bc45cc3fe39ec814d107cbc27c.gif",
+                "featured": false,
+                "title": "The Watcher",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/4bb94554715980e0facbff1bc12be4b3ceef8129.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/4bb94554715980e0facbff1bc12be4b3ceef8129.gif",
+                "featured": false,
+                "title": "Longsword of the Plague",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/3ed8044bfa0a13391dc61fe38ec5fee86e10d666.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/3ed8044bfa0a13391dc61fe38ec5fee86e10d666.gif",
+                "featured": false,
+                "title": "Brimstone Claymore",
+                "description": null,
+                "created": "2022-08-15T11:16:21.776977Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/81a6fb78cbddd92d45c67885ea258e907f369b4a_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/81a6fb78cbddd92d45c67885ea258e907f369b4a.png",
+                "featured": false,
+                "title": "Unique Weapons Header",
+                "description": null,
+                "created": "2022-08-15T11:19:59.423520Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/7ef47b21307682bbc71cf7642995694b3f59e0fa_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/fe3bcc2e75c3addfb586dda284caf3d761ca5867.png",
+                "featured": false,
+                "title": "Weapon Types",
+                "description": null,
+                "created": "2022-09-19T01:29:20.509417Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/cf2c26eac8be8877be0d5944d4b1c5ee8e2c2ef9_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/5bef27477683de3b0957ebb1b02ca0d12a58973b.png",
+                "featured": false,
+                "title": "Runic Weapons",
+                "description": null,
+                "created": "2022-09-19T01:29:22.221280Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/a2dbd508740f6daa87093769ae02701297b4da7d_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/89c7cd515b834a0dcd6bcfd1d25a02bd7397ea12.png",
+                "featured": false,
+                "title": "Unique Weapons",
+                "description": null,
+                "created": "2022-09-19T01:29:23.974618Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/15fd24f913da9bac5e408a3b1c8e56456f0864e6.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/15fd24f913da9bac5e408a3b1c8e56456f0864e6.gif",
+                "featured": false,
+                "title": "Bramblethorn",
+                "description": null,
+                "created": "2022-09-19T01:29:28.667083Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/86bf05f72e1413bbafeceea80adf1d84d08b09f5_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/085e6143d0749caf803b3cca794aea54f80fea0c.jpeg",
+                "featured": false,
+                "title": "Emberblade",
+                "description": null,
+                "created": "2022-09-19T01:29:29.631928Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/7f8412146b3b5792c9c9aaecb0d43849a04ef977_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/7f8412146b3b5792c9c9aaecb0d43849a04ef977.jpeg",
+                "featured": false,
+                "title": "Mjolnir",
+                "description": null,
+                "created": "2022-09-19T01:29:30.673211Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/48110a104db3bd58f72e6fb7bb5112fd94de99cd_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/01bcec1ea6fc975e6ca31a2e04de3bf5e9ff2339.jpeg",
+                "featured": false,
+                "title": "Soulrender",
+                "description": null,
+                "created": "2022-09-19T01:29:31.969099Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/4c6012de8437af9056e7b9921cb6452ce045de82.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/4c6012de8437af9056e7b9921cb6452ce045de82.gif",
+                "featured": false,
+                "title": "Storm's Edge",
+                "description": null,
+                "created": "2022-09-19T01:29:34.388761Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/ae58d2884ef6c870854121e14d959f74647372a0_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/d9f344204e1decfad13b08a11101636ac55cb3a5.png",
+                "featured": false,
+                "title": "Uniques",
+                "description": null,
+                "created": "2022-09-24T08:11:39.175581Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/0a2baa5a28d35a9e18deda8cc1a04420ff08d509.gif",
+                "raw_url": "https://cdn.modrinth.com/data/bK3Ubu9p/images/0a2baa5a28d35a9e18deda8cc1a04420ff08d509.gif",
+                "featured": false,
+                "title": "Soulstealer",
+                "description": null,
+                "created": "2022-09-24T08:11:44.176681Z",
+                "ordering": 0
+              }
+            ],
+            "color": 394245,
+            "thread_id": "bK3Ubu9p",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/bK3Ubu9p/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": [
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge",
+                "neoforge"
+              ],
+              "environment": "client_and_server",
+              "id": "Na6e94J1",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "Simply Swords 1.70.2-1.20.1",
+              "version_number": "1.70.2-1.20.1",
+              "changelog": "- Fixed a crash with Epic Fight\n- Fixed a bug that prevented simply swords loot inject or pity system from working with Lootr chests\n- Update Simplified Chinese localization (thanks tozyx!)",
+              "changelog_url": null,
+              "date_published": "2026-08-27T11:57:05.309708Z",
+              "downloads": 144799,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "oOnDjknl",
+                  "hashes": {
+                    "sha1": "7e8b9cc255f57df9ed00b507435308d600aebc24",
+                    "sha512": "f4ba377dc5a3cfa99859933c45746f2c730e5fa2b7a0af40fc3b93a396fa3f671799231af0286e9766e5629a334105f1ede63668a3aa9fff72fbf5f97a76ac61"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+                  "filename": "simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+                  "primary": true,
+                  "size": 15765792,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "6avVoBVB",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "hYykXjDp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge",
+                "neoforge"
+              ],
+              "environment": "client_and_server",
+              "id": "36ve22gq",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "Simply Swords 1.70.1-1.20.1",
+              "version_number": "1.70.1-1.20.1",
+              "changelog": "**WARNING:** If you are updating from a version that predates 1.70.0:\n- Do not update this mod in existing saves.\n- If you are using a modpack that contains this mod, do not manually update this mod - wait for the modpack to update.\n- If you have made any custom changes in the config, these will now be invalidated by the new config system.\n- Any addon mods for Simply Swords are almost certainly incompatible until they are updated.\n\n**Changes:**\n- Fixed a bug that caused startup crashes with some mods, such as Galosphere ,Darker Depths, and River Redux",
+              "changelog_url": null,
+              "date_published": "2026-08-24T11:27:37.326369Z",
+              "downloads": 5711,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "w7lWfpOj",
+                  "hashes": {
+                    "sha512": "c67fbb45b6a769c2830f1f2be2b17af3a43aa0cffcfc5456e67d5e153f2fb7a6c7d46b026d4157853896d1fafb82377853592ec2b279ea2b7cb9703e15dd7ced",
+                    "sha1": "9f2f5ef5cf4a3169cfb0d75edab53400bf05f3b5"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/36ve22gq/simplyswords-forge-neoforge-1.70.1-1.20.1.jar",
+                  "filename": "simplyswords-forge-neoforge-1.70.1-1.20.1.jar",
+                  "primary": true,
+                  "size": 15761864,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "6avVoBVB",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "hYykXjDp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge",
+                "neoforge"
+              ],
+              "environment": "client_and_server",
+              "id": "KvmU8PRV",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "Simply Swords 1.70.0-1.20.1",
+              "version_number": "1.70.0-1.20.1",
+              "changelog": "**WARNING:** This is a config breaking and save breaking update.\n- Do not update this mod in existing saves.\n- If you are using a modpack that contains this mod, do not manually update this mod - wait for the modpack to update.\n- If you have made any custom changes in the config, these will now be invalidated by the new config system.\n- Any addon mods for Simply Swords are almost certainly incompatible until they are updated.\n\nThis update is a backport that includes all changes between versions 1.56 through to 1.63 PLUS the changes in the changelog below.\n\n\n## Simply Swords changelog:\n\nAdditions & Reworks:\n- Added per-player regional loot pity system\n- Added weapon awakening system\n- Added Runic Forge block\n- Added weapon implicits\n- Reworked Hiveheart ability\n- Reworked Soulkeeper ability\n- Reworked Icewhisper ability\n- Reworked Arcanethyst ability\n- Reworked Brimstone Claymore ability\n- Reworked Stormbringer ability\n- Reworked Livyatan ability\n- Reworked Thunderbrand ability\n- Reworked Molten Edge ability\n- Reworked Storm's Edge ability\n- Reworked The Watcher ability\n- Reworked Twisted Blade ability\n- Reworked Mjolnir ability\n- Reworked Caelestis ability\n- Reworked SoulPyre ability\n- Reworked Hearthflame ability\n- Reworked Longsword of the Plague ability\n- Reworked Magiblade ability\n- Reworked Star's Edge ability\n- Reworked Waxweaver ability\n- Reworked Bramblethorn ability\n- Reworked Shadowsting ability\n- Reworked Enigma ability\n- Reworked Soulstealer ability\n- Reworked Immolation visuals\n- Reworked Emberlash ability visuals\n- Reworked Whisperwind ability visuals\n- Reworked Flamewind ability visuals\n- Reworked Frostfall ability visuals\n- Reworked Harbinger/Sunbringer ability visuals\n- Reworked Soulrender ability visuals\n- Added new Nether power 'Wolf Pack'\n- Added new Nether power 'Verdant Trail'\n- Added new Nether power 'Necromantic Arsenal'\n- Added new Nether power 'Goat Stampede'\n- Added new Nether power 'Wing Buffet'\n- Added new Nether power 'Dragon Maw'\n- Added new Runic power 'Stormlash'\n- Added new Runic power 'Dancing Blades'\n- Added new Runic power 'Faultline'\n- Added new Runic power 'Banehead Swarm'\n- Added new Runic power 'Runic Slash'\n- Added new Runic power 'Evocation'\n- Added new Runic power 'Sniffer Slam'\n- Added new unique glaive 'Stormscale'\n- Added new unique cutlass 'Bloodwake'\n- Added new unique claymore 'The Devourer'\n- Added new unique claymore 'Riftmane'\n- Added new unique claymore 'Dawnquiver'\n- Added new unique variant 'Ionbound Stormscale'\n- Added new unique variant 'Wraithmaw'\n- Added new unique variant 'Gloampiercer'\n- Added new unique variant 'Shadowstalker'\n- Added new unique variant 'Dreadwhisper'\n\nCompatibility:\n- Added Apotheosis compatibility (via Simply Tooltips)\n- Improved Spell Engine compatibility (better spell hotbar integration)\n- Improved Spell Power API support (unique weapons now have spell power attributes)\n- Added Iron's Spells 'n Spellbooks compatibility\n-- Support for true magic damage/resistances\n-- Support for cooldown reduction\n-- Support for mana costs\n-- Support for magic school spell scaling\n\n\nMisc:\n- Added consistent cooldown tooltip information for all unique weapons\n- Added developer documentation\n- Added OP command to grant runefused gems, netherfused gems, and runic weapons with the chosen power\n- Added OP command to summon mobs with unique weapons and gems\n- Added OP command for loot droprate testing\n- Added OP command for loot pity testing\n- Removed Patchouli support\n- The Wither no longer drops uniques by default\n- Reduced unique droprates for the End Dragon\n- Updated some weapon tooltip themes\n- All unique abilities and gem powers now scale with attack attribute (rather than configurable flat value). Scaling multipliers are configurable\n- Removed Lichblade and Dormant Relic crafting recipes in favour of Runic Forge based upgrade paths\n- Decoupled ability and gem logic from the player, allowing any living entity to use weapon abilities and gem powers (see the new mod 'Simply Entity Equipment')\n- Unique weapon abilities can now be assigned a keybinding\n- Reduce damage scaling across the board by about 20%\n- Unique weapons are now guaranteed Netherfused and Runefused sockets\n- Gems in sockets can now be freely swapped. Placing a gem into a socket that already contains a gem, replaces the gem in that socket and refunds the old one to the player's inventory.\n\nBugfixes:\n- Fixed an issue that resulted in thrown weapons having a red tint when shaders were enabled\n- Fixed an issue that resulted in Wickpiercer's Frenzy stacks being consumed on thrown weapon hits\n- Fixed a bug that allowed some weapon/gem effects to target and affect players in creative mode\n- Fixed #285 Star's edge's model now references the correct texture\n- Fixed #300 Revival uniques no longer block invulnerable-bypassing damage, such as /kill Revival\n- Fixed #299 Throwable uniques no longer duplicate when thrown in creative\n- Fixed #303 Throwable uniques now return false early to enforce ownership when picking up\n- Fixed #281 and #261 Unique weapons can now be retrieved from storage systems added by other mods\n\nConfig:\n- Added config option to blacklist entities from ability targeting and damage (includes passive creatures by default)\n- Added config option to adjust GUI element position/scale\n- Added config option to adjust unique ability damage dealt to players\n- Added config option to adjust weapon hit damage dealt by non-players\n- Added config option to disable modern visual effects\n- Added config option to add gem sockets to any modded/vanilla weapon",
+              "changelog_url": null,
+              "date_published": "2026-08-23T15:05:52.872620Z",
+              "downloads": 2057,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "xOwogSj8",
+                  "hashes": {
+                    "sha512": "e34de9f52fc80c83a793a891f67e409b96cdf332cd0e9eac23f1af67d83a29ec539f57ef3093bb582d718e1bbf72d84284ecc13939c0915283052d3d4b629185",
+                    "sha1": "6a8688637350cc2e1406ad2f6f42c41763c03cc4"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/KvmU8PRV/simplyswords-forge-neoforge-1.70.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-neoforge-1.70.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 15761889,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "6avVoBVB",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "hYykXjDp",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "OFYmngee",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.56.0-1.20.1",
+              "version_number": "1.56.0-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Added new unque weapon Caelestis\n- Reduced Ribboncleaver's Resilience from 60 ticks to 15 ticks\n- Corrected Ribboncleaver's tooltip values\n- Increased Contained/Tampered Remnant transform chance from 5% to 20%\n- Added extra information to Contained Remnant & Decaying Relic tooltips\n- Added missing lang entry for Fatal Flicker effect\n- Added missing 'Right Click' tooltip text for Hiveheart weapon\n- Updated ru_ru lang (thanks Kisuny!)\n- Updated zh_cn lang (thanks avirtual777!)",
+              "changelog_url": null,
+              "date_published": "2024-08-18T05:36:11.979668Z",
+              "downloads": 4442688,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "rSxAwy6I",
+                  "hashes": {
+                    "sha1": "ff801e939da0f9afc2d96cce4375d8c4bb368533",
+                    "sha512": "c7ddb7612aa34a5b057d4108bcc9606c39b8b5554f56e26fefe098c6145b74006f9766df12b0eca4d7b7c1b0dad7ecad4ec86d218b31199d264d46f8069beb0b"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/OFYmngee/simplyswords-forge-1.56.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.56.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 15202091,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "XmUCc1mp",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.55.0-1.20.1",
+              "version_number": "1.55.0-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Reworked Emberblade ability\n- Reworked Brimstone Claymore ability\n- Reworked Bramblethorn ability\n- Reworked Immolation effect\n- Added new unique weapon Enigma\n- Added new unique weapon Decaying Relic\n- Added new unique weapon Magiscythe\n- Added new unique weapon Magiblade\n- Added new unique weapon Magispear\n- Added new item Contained Remnant\n- Added additional config settings for Mjolnir\n- Tempest & Flamewind now correctly display spell scaling in the item tooltip when spell power exceeds a certain amount\n- Reduced Ribboncleave damage bonus from 200% to 95% (now configurable)\n- Flamewind damage ticks now deal generic damage instead of magic damage when used on a player, with the exception of the final explosion\n- Tempest damage ticks now deal generic damage instead of magic damage when used on a player\n- Wickpiercer & Ribboncleaver effects are now lost when swapping weapons, and can no longer be used for hot-swapping\n- Updated to work with latest version of Spell Power Attributes",
+              "changelog_url": null,
+              "date_published": "2024-04-12T11:01:13.879326Z",
+              "downloads": 280604,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "ynn2asMj",
+                  "hashes": {
+                    "sha1": "6d60ed3f224a1debefb0c95b1e922db7f46ba5fa",
+                    "sha512": "0acedd2f9383c657589e5f6dc1dae33e5246e9987e8481dbefeed3f8077111636fba87996e7fe9691d5c9477793f711fb2e61680a7c459ccabfdac9d189ad619"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/XmUCc1mp/simplyswords-forge-1.55.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.55.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 14788376,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "mmKCOuVT",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.54.0-1.20.1",
+              "version_number": "1.54.0-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Added new unique glaive 'Flamewind'\n- Added new unique claymore 'Ribboncleaver'\n- Fixed emissive textures not working in some conditions\n- Updated zh_cn lang (thanks Rad586)",
+              "changelog_url": null,
+              "date_published": "2024-02-18T09:24:03.535302Z",
+              "downloads": 43126,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "SR70pCWz",
+                  "hashes": {
+                    "sha1": "ede820231fd0e822ba7ff6ebafa320ed833858e4",
+                    "sha512": "ce09c40d5f9abf8d69c22451e915d7ab1b5353232217e4b5dad5694484cbe4c68fc269a4e366717e26388700917f1a6791db4f879f7b0afaa52d14ed832a6e42"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/mmKCOuVT/simplyswords-forge-1.54.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.54.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 14565330,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "18gL8I3z",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "Forge v1.53.0-1.20.1",
+              "version_number": "1.53.0-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Added new unique 'Tempest'\n- Added compatibility for a future Eldritch End patch\n- Damage from Hivemind Bee summon reduced\n- Reduced Wickpiercer's base attack speed\n- Reduced Wickpiercer's Flicker Frenzy attack speed bonus\n- Reduced Emberlash's Smoulder damage modifier\n- Default chest droprates for all weapons reduced\n- Updated zh_cn lang (thanks Rad233)\n- Updated ja_jp lang (thanks SAGA23456)\n- Updated License",
+              "changelog_url": null,
+              "date_published": "2024-02-07T23:59:23.352154Z",
+              "downloads": 4965,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "Rvj4hcio",
+                  "hashes": {
+                    "sha1": "08a66317a90fa63381e171beea8cab968ffb35a7",
+                    "sha512": "a151568ccf7a2de1cd348efe8b2dd8d1eee7ac6551c5eb645d8725d69778e181e81abe7ad3b5653190aa01defaf796cacc538832b0b49e25f2acffeac82543f2"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/18gL8I3z/simplyswords-forge-1.53.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.53.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 14441012,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "5sy6g3kz",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "tjD92joH",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.52.0-1.20.1",
+              "version_number": "1.52.0-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Added new unique Emberlash\n- Added new unique Star's Edge\n- Added new unique Wickpiercer\n- Added new unique Waxweaver\n- Added new unique Hiveheart\n- Soul Pyre texture reworked\n- Fixed an issue that prevented the repair of the following items: Diamond Chakram, Diamond Scythe, Diamond Halberd\n- Friendly fire logic should now respect allied tameables\n- Updated License",
+              "changelog_url": null,
+              "date_published": "2024-01-28T04:12:22.776209Z",
+              "downloads": 4451,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "g4z3t25W",
+                  "hashes": {
+                    "sha1": "1383646db86b277785733d35faef820c932ff18e",
+                    "sha512": "d98442d65145fbf1f4cb0949d117d22b57ebd0f3c9dc1ae12cb04f0a15881a672e7036e3d844bc7ad36833ecf5305ec5566318b910720ba5db5077c0bfdf5632"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/tjD92joH/simplyswords-forge-1.52.0-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.52.0-1.20.1.jar",
+                  "primary": true,
+                  "size": 12802722,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "g5xXt2WB",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.51.5-1.20.1",
+              "version_number": "1.51.5-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Friendly fire logic now respects teams\n- Fixed a bug that allowed The Watcher & Watching Warglaives to kill beyond the specified health percent\n- Many forms of magic damage now have a source entity\n- Adding missing advancement for Runic Halberd\n- Updated zh_cn lang (thanks Rad233)\n- Added ja_jp lang (thanks SAGA23456)\n- Updated License",
+              "changelog_url": null,
+              "date_published": "2023-10-24T06:43:15.366547Z",
+              "downloads": 142730,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "Wr77Aj19",
+                  "hashes": {
+                    "sha1": "cdb7aadfe061d5900f8676dbbc2daf53046595c8",
+                    "sha512": "8a845a26cfde86b33b8034a6814b8e1aaed8558832f9f5a1dab8129f8873946ff1fa0f49d8d29c38673928dcef69bf8fbd9ff5eeb414e361c5384ffc40c02acd"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/g5xXt2WB/simplyswords-forge-1.51.5-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.51.5-1.20.1.jar",
+                  "primary": true,
+                  "size": 12117976,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lyvwxqAy",
+                  "file_name": null,
+                  "dependency_type": "optional"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "QPvXn46d",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.51.4-1.20.1",
+              "version_number": "1.51.4-1.20.1",
+              "changelog": "Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\nChanges\n- Backend changes to config loading to allow for easier creation of compat mods\n- Socketing system moved to API to allow for easier creation of compat mods\n- Possible fix for crashes when using Simply Swords alongside Sinytra Connector & Spell Engine\n- Added additional Simply Skills compatible gems\n- Disable spell casting for Simply Swords weapons out of the box when used with Spell Engine",
+              "changelog_url": null,
+              "date_published": "2023-10-07T10:54:12.196663Z",
+              "downloads": 7096,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "5bVOeytG",
+                  "hashes": {
+                    "sha512": "dd4dcf6a26772ab9b33f47f807e00a404084ce98271c72f278ff6eaf1101f47a175c23761e2c03a47b8a0adb34ddf24669ca55da469719bbe9f3764d7011391d",
+                    "sha1": "e8e14f8c0b05a5e3ef6ff9f4654c3483e144af9a"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/QPvXn46d/simplyswords-forge-1.51.4-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.51.4-1.20.1.jar",
+                  "primary": true,
+                  "size": 12098173,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "YIScsMtq",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.50.1-1.20.1",
+              "version_number": "1.50.1-1.20.1",
+              "changelog": "**WARNING This is a config breaking update  \n**Please read the changelog below.  \n  \nWant to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!\n\n[![](https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png)](https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall)\n\n**Major Release**\n\nThis release sees the complete replacement of the previous config system in favor of a new Cloth Config based version with Modmenu integration.  \nThis was needed to lay the foundation for future releases, as the old config system was becoming increasingly unwieldy to manage internally.  \n**What does this mean for you?** Any changes made to your existing config will be completely ignored. You will need to manually port your changes to the new config if you wish to continue using them. With the exception of the loot whitelisting/blacklisting functions in the loot_config.json (now moved to simplyswords_extra).  \n  \nIn addition to the config overhaul, this version also sees the introduction of compatibility with [Spell Power Attributes](https://www.curseforge.com/minecraft/mc-mods/spell-power) (Fabric only).  \nWhen installed, many Unique weapon effects will begin to scale with magic attributes from Spell Power Attributes. The damage scaling can be tweaked in the Effects config, or it can be disabled via the General config.  \nWhen you have at least 1 spell power in the relevant school of magic, your unique weapon tooltips will update to reflect that they are scaling with this attribute.  \n  \nAdditionally, the bundled legacy 3D resourcepack has been removed from the mod and will be made available for download separately. This was done to reduce filesize and prevent accidental enabling of legacy models.\n\n-   Config system replaced with new Cloth Config based system\n-   Spell Power Attributes compatibility\n-   Fixed issue where held RMB abilities on weapons would not function when Spell Engine was installed\n-   Added 'Hold Right Click' tooltip to relevant Unique weapons\n-   Fixed possible issue with Runic Grimoires creative menu entry\n-   Updated Mythic Metals compatibility to respect the new Celestium & Metallurgium upgrade paths\n-   Updated friendly fire logic to include player owned pets\n\nAdditional changes courtesy of [KreloX](https://github.com/Sweenus/SimplySwords/pull/96)\n\n-   Many code optimisations, including but not limited to Unique weapon logic, Runic weapon logic, and gem socket logic.\n-   Added tooltip text for unidentified Netherfused gems\n-   Fixed a bug where the Imbued runic power was not possible to roll on runic weapons and gems\n-   Fixed a bug that allowed users to socket Netherfused gems without an appropriate socket",
+              "changelog_url": null,
+              "date_published": "2023-07-27T23:17:12.015296Z",
+              "downloads": 10877,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "B1VnuoOX",
+                  "hashes": {
+                    "sha1": "40316b541f784b55c8a645f91c3957ae4238e29a",
+                    "sha512": "3c512acb608cb972b7569052349ee56bcbd197e04a5a9e8a4be2e20c7f5d40bda0ce3d17aeb2dae3a15acecac909a1372b171ed9de363483d88bfab007108220"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/YIScsMtq/simplyswords-forge-1.50.1-1.20.1.jar",
+                  "filename": "simplyswords-forge-1.50.1-1.20.1.jar",
+                  "primary": true,
+                  "size": 12067785,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": null,
+                  "project_id": "9s6osm5g",
+                  "file_name": null,
+                  "dependency_type": "required"
+                },
+                {
+                  "version_id": null,
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "uybRSo1W",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.48.1-1.20.1",
+              "version_number": "1.48.1-1.21",
+              "changelog": "<p>Want to play with Simply Swords on a server with friends? How about considering a server from BisectHosting? They're already set up and ready to go!</p>\n<p><a href=\"https://www.curseforge.com/linkout?remoteUrl=https://www.bisecthosting.com/Timefall\" rel=\"nofollow\"><img src=\"https://www.bisecthosting.com/partners/custom-banners/9deaa8f0-11c2-41f1-8f4f-32d2493b0912.png\" /></a></p>\n<p>&nbsp;</p>\n<ul>\n<li>Patchouli compatibility updated</li>\n<li>Fixed broken Runic Sai recipe</li>\n<li>Gem Socket conditional tooltips will now only show if a weapon has gem sockets</li>\n</ul>",
+              "changelog_url": null,
+              "date_published": "2023-07-16T08:08:04.895762Z",
+              "downloads": 1554,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "39MpoUOf",
+                  "hashes": {
+                    "sha512": "18fa729cfa2044b7f9c8f3c6b49d30e21206b78b76479904aea9d4b1af0edb3b8d333f1d445df9aff90d77b68959499325e9f5cb693697aa3711d43e138bc32b",
+                    "sha1": "e7d890a089783bd1f20217e964ca21b6520463ca"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/uybRSo1W/simplyswords-forge-1.48.1-1.21.jar",
+                  "filename": "simplyswords-forge-1.48.1-1.21.jar",
+                  "primary": true,
+                  "size": 32292133,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": "gyJ7kDpb",
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            },
+            {
+              "game_versions": [
+                "1.20",
+                "1.20.1"
+              ],
+              "loaders": [
+                "forge"
+              ],
+              "environment": "client_and_server",
+              "id": "HuTqnrx2",
+              "project_id": "bK3Ubu9p",
+              "author_id": "898EzW8v",
+              "featured": false,
+              "name": "FORGE v1.48.0-1.20.1",
+              "version_number": "1.48.0-1.21",
+              "changelog": "Brought up to speed with versions available on CurseForge.\nFor full list of changes please see the changelogs on the Simply Swords CurseForge page.",
+              "changelog_url": null,
+              "date_published": "2023-07-16T02:55:44.721565Z",
+              "downloads": 1194,
+              "version_type": "release",
+              "status": "listed",
+              "requested_status": null,
+              "files": [
+                {
+                  "id": "qnpmg7md",
+                  "hashes": {
+                    "sha1": "8b4775f2e15423435336446b6c9e181825cd6437",
+                    "sha512": "4430dc9da88d2dad752a7185fa6f690b9d11fb5d5c83568d8d75683804cbfc6620a69761db770f5f886dcb171e6b666b68c1eb433b8b66fb98a8451e877a0170"
+                  },
+                  "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/HuTqnrx2/simplyswords-forge-1.48.0-1.21.jar",
+                  "filename": "simplyswords-forge-1.48.0-1.21.jar",
+                  "primary": true,
+                  "size": 32291330,
+                  "file_type": null
+                }
+              ],
+              "dependencies": [
+                {
+                  "version_id": "gyJ7kDpb",
+                  "project_id": "lhGA9TYQ",
+                  "file_name": null,
+                  "dependency_type": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "candidate": {
+          "game_versions": [
+            "1.20.1"
+          ],
+          "loaders": [
+            "forge",
+            "neoforge"
+          ],
+          "environment": "client_and_server",
+          "id": "Na6e94J1",
+          "project_id": "bK3Ubu9p",
+          "author_id": "898EzW8v",
+          "featured": false,
+          "name": "Simply Swords 1.70.2-1.20.1",
+          "version_number": "1.70.2-1.20.1",
+          "changelog": "- Fixed a crash with Epic Fight\n- Fixed a bug that prevented simply swords loot inject or pity system from working with Lootr chests\n- Update Simplified Chinese localization (thanks tozyx!)",
+          "changelog_url": null,
+          "date_published": "2026-08-27T11:57:05.309708Z",
+          "downloads": 144799,
+          "version_type": "release",
+          "status": "listed",
+          "requested_status": null,
+          "files": [
+            {
+              "id": "oOnDjknl",
+              "hashes": {
+                "sha1": "7e8b9cc255f57df9ed00b507435308d600aebc24",
+                "sha512": "f4ba377dc5a3cfa99859933c45746f2c730e5fa2b7a0af40fc3b93a396fa3f671799231af0286e9766e5629a334105f1ede63668a3aa9fff72fbf5f97a76ac61"
+              },
+              "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+              "filename": "simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+              "primary": true,
+              "size": 15765792,
+              "file_type": null
+            }
+          ],
+          "dependencies": [
+            {
+              "version_id": null,
+              "project_id": "5sy6g3kz",
+              "file_name": null,
+              "dependency_type": "optional"
+            },
+            {
+              "version_id": null,
+              "project_id": "6avVoBVB",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "lhGA9TYQ",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "hYykXjDp",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ]
+        }
+      },
+      {
+        "hit": {
+          "project_id": "abPebRRB",
+          "project_type": "resourcepack",
+          "all_project_types": [
+            "resourcepack"
+          ],
+          "slug": "simply-swords-reforged",
+          "author": "Eftann",
+          "author_id": "8qpuJYgJ",
+          "organization": null,
+          "organization_id": null,
+          "title": "Simply Swords Reforged",
+          "description": "Its a resource pack that will change models of all unique weapons from Simply Swords mod to make them Epic and 3D!",
+          "categories": [
+            "16x",
+            "combat",
+            "equipment",
+            "minecraft",
+            "modded",
+            "models",
+            "themed",
+            "vanilla-like"
+          ],
+          "display_categories": [
+            "combat",
+            "minecraft",
+            "modded",
+            "models"
+          ],
+          "versions": [
+            "1.19",
+            "1.19.1",
+            "1.19.2",
+            "1.19.3",
+            "1.19.4",
+            "1.20",
+            "1.20.1",
+            "1.20.2",
+            "1.20.3",
+            "1.20.4",
+            "1.20.5",
+            "1.20.6",
+            "1.21.1"
+          ],
+          "downloads": 1052970,
+          "follows": 170,
+          "icon_url": "https://cdn.modrinth.com/data/abPebRRB/dcc93be5a456d50e4907c8f3fe6d24d4f0f0f44c.png",
+          "date_created": "2024-09-03T23:49:37.487728+00:00",
+          "date_modified": "2026-09-10T18:37:18.277542+00:00",
+          "latest_version": "SOVHzAjk",
+          "license": "LicenseRef-All-Rights-Reserved",
+          "client_side": "required",
+          "server_side": "unsupported",
+          "environment": [],
+          "disclosure_types": [],
+          "gallery": [
+            "https://cdn.modrinth.com/data/abPebRRB/images/52485526cb98c52bd90df1f6cce3bb5049b2cf88_350.webp",
+            "https://cdn.modrinth.com/data/abPebRRB/images/548264a99933d9d2b9c1f9e041ed43decfe61f26_350.webp",
+            "https://cdn.modrinth.com/data/abPebRRB/images/68ad958fb21d76fda55479bb128e116cf36f82de_350.webp",
+            "https://cdn.modrinth.com/data/abPebRRB/images/031cec9815404fdb289c82de5d4fb00eacdc7cc8_350.webp",
+            "https://cdn.modrinth.com/data/abPebRRB/images/175ef838104249377a03c0b1cf9cbd2923642e45_350.webp",
+            "https://cdn.modrinth.com/data/abPebRRB/images/dc20aeac274b6838c082db1774aa0886340e69a1_350.webp"
+          ],
+          "featured_gallery": "https://cdn.modrinth.com/data/abPebRRB/images/20d9f39053e9dd5a3b0e53aa605b4d9170f15e24_350.webp",
+          "color": 11546628
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/abPebRRB",
+          "status": 200,
+          "data": {
+            "client_side": "required",
+            "server_side": "unsupported",
+            "game_versions": [
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21.1"
+            ],
+            "environment": [],
+            "id": "abPebRRB",
+            "slug": "simply-swords-reforged",
+            "project_type": "resourcepack",
+            "team": "OH7Rl9HY",
+            "organization": null,
+            "title": "Simply Swords Reforged",
+            "description": "Its a resource pack that will change models of all unique weapons from Simply Swords mod to make them Epic and 3D!",
+            "body": "# Simply Swords Reforged\nChanges Weapons from Simply Swords mod into epic fantasy 3D modelled counterparts!\n\n---\nTake Note that this pack if fully dependend on [Simply Swords](https://modrinth.com/mod/simply-swords) mod\nmeaning you need it installed for the pack to work!\nIt also means pack only works on any minecraft version Mod itself is updated to.\n\n---\n![picture showing examplonary weapons and what it does](https://i.ibb.co/mGsDWSB/Mainpage.png)\n\nPack is still work in progress and will be updated along with updates of the mod itself!\n\n[![discord](https://i.ibb.co/W0NNg6K/discord.png)](https://discord.gg/GmKrkXAY83)",
+            "body_url": null,
+            "published": "2024-09-03T02:01:01.836456Z",
+            "updated": "2026-09-10T18:37:18.836908Z",
+            "approved": "2024-09-03T23:49:37.487728Z",
+            "queued": "2024-09-03T16:05:00.197987Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LicenseRef-All-Rights-Reserved",
+              "name": "",
+              "url": null
+            },
+            "downloads": 1053352,
+            "followers": 170,
+            "categories": [
+              "combat",
+              "modded",
+              "models"
+            ],
+            "additional_categories": [
+              "16x",
+              "equipment",
+              "themed",
+              "vanilla-like"
+            ],
+            "loaders": [
+              "minecraft"
+            ],
+            "versions": [
+              "Ykvp4dCv",
+              "SOVHzAjk"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/abPebRRB/dcc93be5a456d50e4907c8f3fe6d24d4f0f0f44c.png",
+            "raw_icon_url": "https://cdn.modrinth.com/data/abPebRRB/dcc93be5a456d50e4907c8f3fe6d24d4f0f0f44c.png",
+            "issues_url": null,
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": "https://discord.gg/GmKrkXAY83",
+            "donation_urls": [],
+            "gallery": [
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/548264a99933d9d2b9c1f9e041ed43decfe61f26_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/548264a99933d9d2b9c1f9e041ed43decfe61f26.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:05.329245Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/dc20aeac274b6838c082db1774aa0886340e69a1_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/dc20aeac274b6838c082db1774aa0886340e69a1.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:15.359423Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/175ef838104249377a03c0b1cf9cbd2923642e45_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/175ef838104249377a03c0b1cf9cbd2923642e45.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:24.386941Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/68ad958fb21d76fda55479bb128e116cf36f82de_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/68ad958fb21d76fda55479bb128e116cf36f82de.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:30.896503Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/52485526cb98c52bd90df1f6cce3bb5049b2cf88_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/52485526cb98c52bd90df1f6cce3bb5049b2cf88.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:41.713782Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/031cec9815404fdb289c82de5d4fb00eacdc7cc8_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/031cec9815404fdb289c82de5d4fb00eacdc7cc8.png",
+                "featured": false,
+                "title": "preview",
+                "description": null,
+                "created": "2024-09-03T14:35:48.416940Z",
+                "ordering": 0
+              },
+              {
+                "url": "https://cdn.modrinth.com/data/abPebRRB/images/20d9f39053e9dd5a3b0e53aa605b4d9170f15e24_350.webp",
+                "raw_url": "https://cdn.modrinth.com/data/abPebRRB/images/c1a59c39fe840f03e2324812e209bd6f808d5bc4.png",
+                "featured": true,
+                "title": null,
+                "description": null,
+                "created": "2024-09-03T15:00:00.648026Z",
+                "ordering": 0
+              }
+            ],
+            "color": 11546628,
+            "thread_id": "SkpJUbWl",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/abPebRRB/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      },
+      {
+        "hit": {
+          "project_id": "7geFttOM",
+          "project_type": "mod",
+          "all_project_types": [
+            "datapack"
+          ],
+          "slug": "simply-swords-all-the-festering-strike",
+          "author": "almdudlerking",
+          "author_id": "BWGWszYU",
+          "organization": null,
+          "organization_id": null,
+          "title": "Simply Swords - All the Festering Strike",
+          "description": "This Datapack adds festering strike to all scythes, the toxic longsword and the tainted relic from Simply Swords",
+          "categories": [
+            "datapack",
+            "game-mechanics",
+            "magic",
+            "utility"
+          ],
+          "display_categories": [
+            "datapack",
+            "game-mechanics",
+            "magic",
+            "utility"
+          ],
+          "versions": [
+            "1.20",
+            "1.20.1"
+          ],
+          "downloads": 939604,
+          "follows": 0,
+          "icon_url": "https://cdn.modrinth.com/data/7geFttOM/7056347b7e659f8e75c1a03b5c38d743eefa330e_96.webp",
+          "date_created": "2025-12-23T02:01:25.981167+00:00",
+          "date_modified": "2026-09-19T00:10:14.423954+00:00",
+          "latest_version": "qaIXgjsV",
+          "license": "LGPL-3.0-only",
+          "client_side": "optional",
+          "server_side": "required",
+          "environment": [],
+          "disclosure_types": [],
+          "gallery": [],
+          "featured_gallery": null,
+          "color": 8158332
+        },
+        "project": {
+          "url": "https://api.modrinth.com/v2/project/7geFttOM",
+          "status": 200,
+          "data": {
+            "client_side": "optional",
+            "server_side": "required",
+            "game_versions": [
+              "1.20",
+              "1.20.1"
+            ],
+            "environment": [],
+            "id": "7geFttOM",
+            "slug": "simply-swords-all-the-festering-strike",
+            "project_type": "mod",
+            "team": "XXsaJUPg",
+            "organization": null,
+            "title": "Simply Swords - All the Festering Strike",
+            "description": "This Datapack adds festering strike to all scythes, the toxic longsword and the tainted relic from Simply Swords",
+            "body": "This Datapack adds the Spell \"Festering Strike\" from Elocins Death Knights to the following Weapons:\n\n*   Toxic longsword\n*   tainted relic\n*   iron, gold, diamond, netherite and runic scythe\n\nWhile this datapack does nothing on its own, when used with Death knights and Simply swords it can make those weapons into unholy tools of destruction. Great to use with my Death knight Tweaks.  \n  \nInitially made for prominence II, feel free to use this datapack in your own packs",
+            "body_url": null,
+            "published": "2025-12-22T23:08:52.749159Z",
+            "updated": "2026-09-19T00:10:14.901283Z",
+            "approved": "2025-12-23T02:01:25.981167Z",
+            "queued": "2025-12-22T23:09:59.511412Z",
+            "status": "approved",
+            "requested_status": "approved",
+            "moderator_message": null,
+            "license": {
+              "id": "LGPL-3.0-only",
+              "name": "GNU Lesser General Public License v3.0 only",
+              "url": null
+            },
+            "downloads": 940780,
+            "followers": 0,
+            "categories": [
+              "game-mechanics",
+              "magic",
+              "utility"
+            ],
+            "additional_categories": [],
+            "loaders": [
+              "datapack"
+            ],
+            "versions": [
+              "qCHJ5yBf",
+              "qaIXgjsV"
+            ],
+            "icon_url": "https://cdn.modrinth.com/data/7geFttOM/7056347b7e659f8e75c1a03b5c38d743eefa330e_96.webp",
+            "raw_icon_url": "https://cdn.modrinth.com/data/7geFttOM/7056347b7e659f8e75c1a03b5c38d743eefa330e.png",
+            "issues_url": null,
+            "source_url": null,
+            "wiki_url": null,
+            "discord_url": null,
+            "donation_urls": [],
+            "gallery": [],
+            "color": 8158332,
+            "thread_id": "Oz5kXXI6",
+            "monetization_status": "monetized"
+          }
+        },
+        "forge1201": {
+          "url": "https://api.modrinth.com/v2/project/7geFttOM/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+          "status": 200,
+          "data": []
+        },
+        "candidate": null
+      }
+    ]
+  }
+}

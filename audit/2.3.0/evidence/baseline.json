@@ -1,0 +1,166 @@
+{
+  "zipSha256": "5B18474AEF5D7D113E88C96C3B4BFACA337C7AAC1D159B25CF9CDE1CAD016DE0",
+  "version": {
+    "version": "2.2.1",
+    "engine": "1.8",
+    "channel": "stable"
+  },
+  "worldFiles": 479,
+  "offlineCacheRollback": "passed",
+  "installerRestoredIdentical": true,
+  "note": "No game launched. No update, game-mod rollback or online bootstrap tested.",
+  "worldManifestSha256": "01f8a6690ee6d8e9785624754bec7359e1540eee199686aacc0c4212eff454ce",
+  "originalAndCopyWorldHashesEqual": true,
+  "logs": {
+    "latest.log": {
+      "hashes": {
+        "sha1": "feb7686c514f5df31f78dcb44c6f9c608b45e182",
+        "sha256": "068d433aa58ec12c58ecbf4c1c981b1bf2362e1872b93c26deebf966cd1f412b",
+        "sha512": "39a42799eb0c0397384d8abaed7f4c5141a2e9e03fddbf4287cd8ad5d5c612cd25505f93ce5323b044e233222bfd4333121e09c843923e0f4569f7a6f54b1a38"
+      },
+      "bytes": 1074695,
+      "lineCount": 6461,
+      "errorCount": 405,
+      "mixinWarnings": 160,
+      "errorCategories": {
+        "Amendments/": 1,
+        "Moonlight/": 2,
+        "Continuity/": 1,
+        "patchouli/": 2,
+        "AllTheLeaks/": 2,
+        "Particle Effects/": 1,
+        "Every Compat/": 2,
+        "de.keksuccino.fancymenu.util.resource.ClientResourceIndexBuilder/": 5,
+        "ModernFix/": 4,
+        "aq-zeta/": 2,
+        "de.keksuccino.fancymenu.util.resource.resources.texture.PngTexture/": 1,
+        "Pack Analytics/": 3,
+        "org.betterx.worlds.together.util.Logger/": 363,
+        "net.minecraft.tags.TagLoader/": 2,
+        "net.minecraftforge.common.ForgeHooks/": 9,
+        "net.minecraft.world.item.crafting.RecipeManager/": 1,
+        "mezz.jei.library.load.PluginCallerTimerRunnable/": 1,
+        "EMF/": 3
+      },
+      "selectedEvidence": [
+        {
+          "line": 91,
+          "text": "\t- aether 1.20.1-1.5.2-neoforge"
+        },
+        {
+          "line": 212,
+          "text": "\t- deep_aether 1.20.1-1.1.7"
+        },
+        {
+          "line": 418,
+          "text": "\t- mr_farmers_cuttingtheaether 1.20.1-1.0"
+        },
+        {
+          "line": 534,
+          "text": "\t\t\\-- flywheel 1.0.4"
+        },
+        {
+          "line": 555,
+          "text": "\t\t|-- embeddium 0.3.31"
+        },
+        {
+          "line": 6059,
+          "text": "[15Dec2026 13:43:57.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[fixes world]'/aether:the_aether"
+        },
+        {
+          "line": 6396,
+          "text": "[15Dec2026 14:39:47.715] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server"
+        },
+        {
+          "line": 6402,
+          "text": "[15Dec2026 14:39:48.080] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[fixes world]'/aether:the_aether"
+        },
+        {
+          "line": 6419,
+          "text": "[15Dec2026 14:39:48.158] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+        }
+      ],
+      "capturedExistingLog": true,
+      "newGameTest": false
+    },
+    "debug.log": {
+      "hashes": {
+        "sha1": "93c2ecc5c589678ee31aea0ddc75ee9b2f32bd63",
+        "sha256": "d0b50375d053212d8beac4edf1ea615ebd2af9fe6d0f46bdcbcc32936c9cbe3c",
+        "sha512": "8a68ea04256e7cd7d0e1df2c647b3ebe93437cedf291df2e64247c1dbf8d613250b8d552b29c73ec27776bd8a673f3d79b8004b2035d4dcd456f7faf90de5dc4"
+      },
+      "bytes": 11395018,
+      "lineCount": 55832,
+      "errorCount": 405,
+      "mixinWarnings": 160,
+      "errorCategories": {
+        "Amendments/": 1,
+        "Moonlight/": 2,
+        "Continuity/": 1,
+        "patchouli/": 2,
+        "AllTheLeaks/": 2,
+        "Particle Effects/": 1,
+        "Every Compat/": 2,
+        "de.keksuccino.fancymenu.util.resource.ClientResourceIndexBuilder/": 5,
+        "ModernFix/": 4,
+        "aq-zeta/": 2,
+        "de.keksuccino.fancymenu.util.resource.resources.texture.PngTexture/": 1,
+        "Pack Analytics/": 3,
+        "org.betterx.worlds.together.util.Logger/": 363,
+        "net.minecraft.tags.TagLoader/": 2,
+        "net.minecraftforge.common.ForgeHooks/": 9,
+        "net.minecraft.world.item.crafting.RecipeManager/": 1,
+        "mezz.jei.library.load.PluginCallerTimerRunnable/": 1,
+        "EMF/": 3
+      },
+      "selectedEvidence": [
+        {
+          "line": 8539,
+          "text": "\t- aether 1.20.1-1.5.2-neoforge"
+        },
+        {
+          "line": 8660,
+          "text": "\t- deep_aether 1.20.1-1.1.7"
+        },
+        {
+          "line": 8866,
+          "text": "\t- mr_farmers_cuttingtheaether 1.20.1-1.0"
+        },
+        {
+          "line": 8982,
+          "text": "\t\t\\-- flywheel 1.0.4"
+        },
+        {
+          "line": 9003,
+          "text": "\t\t|-- embeddium 0.3.31"
+        },
+        {
+          "line": 50018,
+          "text": "[15Dec2026 13:43:57.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[fixes world]'/aether:the_aether"
+        },
+        {
+          "line": 55621,
+          "text": "[15Dec2026 14:39:47.715] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server"
+        },
+        {
+          "line": 55629,
+          "text": "[15Dec2026 14:39:48.080] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[fixes world]'/aether:the_aether"
+        },
+        {
+          "line": 55742,
+          "text": "[15Dec2026 14:39:48.158] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+        }
+      ],
+      "capturedExistingLog": true,
+      "newGameTest": false
+    }
+  },
+  "performance": {
+    "ramMiB": null,
+    "fps": null,
+    "mspt": null,
+    "status": "manual pending; fixed scenarios have not been run"
+  },
+  "crashReportsPresentAtSnapshot": [],
+  "bootstrapSignature": "unsigned; online latest; GitHub digest SHA256, immutable same-tag cache validation, local fallback"
+}

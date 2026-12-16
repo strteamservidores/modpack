@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "creativecore",
+    "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "curios",
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "geckolib",
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+    "modrinthSha512Verified": false,
+    "curseforgeApiVerified": false,
+    "localOnly": true,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "playeranimator",
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "irons-lib",
+    "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "simple-voice-chat",
+    "sha256": "27836959ce2d5b6879cb9dc2b9a698fa7434c8641e46290e98fd8641b732dc4a",
+    "modrinthSha512Verified": false,
+    "curseforgeApiVerified": false,
+    "localOnly": true,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "playerrevive",
+    "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "lootr",
+    "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "create",
+    "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "irons-spells-n-spellbooks",
+    "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "arachnid",
+    "sha256": "45b2e0afe17cb31b21f9788383a76f8a687a313107ab811b03e58f784d59b2a2",
+    "modrinthSha512Verified": false,
+    "curseforgeApiVerified": false,
+    "localOnly": true,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "create-repair",
+    "sha256": "f5f3533b67f4b2f345abfccdbaadb82ca82e26c24e6016a1a792f5f4daf33c34",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "world-host",
+    "sha256": "c8d64ebf2656e351ff1d76d90e4559d4195696d04db406fa8fb7776c51ddb4a2",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": false,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "chunky",
+    "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": null,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  },
+  {
+    "slug": "dynamic-fps",
+    "sha256": "181cb447aeceeab8908a31bb3b43d880134c94a8ca6d2723090bd4f5bd4f01a3",
+    "modrinthSha512Verified": true,
+    "curseforgeApiVerified": null,
+    "localOnly": false,
+    "note": "Local inventory is not proof of CurseForge project/file identity; no gameplay validation implied."
+  }
+]
