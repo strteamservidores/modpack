@@ -1,0 +1,9 @@
+{
+  "result": "Gate 0 remains blocked; no API request attempted in this checklist update",
+  "userAvailable": false,
+  "machineAvailable": false,
+  "variable": "CF_API_KEY",
+  "valueRecorded": false,
+  "processAvailable": false,
+  "checkedAtUtc": "2026-12-16T17:49:18.9685135Z"
+}

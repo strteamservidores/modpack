@@ -3,6 +3,10 @@
 Status atual: **manual pendente**. Responsável: Breno, com segundo jogador a designar
 para multiplayer. Executar apenas nas cópias. Este documento não é evidência de execução.
 
+A sequência obrigatória e os portões estão em [CHECKLIST.md](CHECKLIST.md).
+Não avançar fases com portão anterior pendente. Os detalhes abaixo não autorizam execução
+antecipada, integração, mudança de versão ou publicação.
+
 ## Porta de entrada
 
 Confirmar Aether oficial/local e funcionamento, solucionar Fabric/Flywheel/EMI, concluir
@@ -59,8 +63,9 @@ deduplicar, pois isso altera hashes/assinaturas/licenças. Usar builds oficiais 
 - Registrar backup e testar restauração antes de apagar qualquer cópia de homologação.
 
 Depois dos bloqueios resolvidos: atualizar engine validations/counts, autotestes, install/
-update/repair/backup, CHANGELOG e documentação dos jogadores. Só então definir version.json
-2.3.0 com canal coerente com distribuição experimental. Não rotular uma prévia como stable.
+update/repair/backup, CHANGELOG e documentação dos jogadores. Definir version.json
+2.3.0 **somente após aprovação final explícita de Breno**, com canal coerente com a
+distribuição autorizada. Não rotular uma prévia como stable.
 O asset final continua `AdventurePlus.zip`; o bootstrap atual aceita só tags estáveis, portanto
 uma pré-release exige fluxo de teste explícito separado. Nenhuma publicação está autorizada.
 
@@ -87,6 +92,6 @@ o baseline antes de atribuir erro compartilhado ao próximo candidato.
 ## Aprovação final
 
 Preencher a matriz com evidência e resultado por teste, registrar pendências/quem executa,
-testar rollback completo e solicitar aprovação final de Breno. Não publicar estável,
-reutilizar tag nem enviar atualização aos amigos. Eventual teste publicado só com
-pré-release nova e autorização específica; nunca como latest.
+testar rollback completo e solicitar aprovação final de Breno. Nenhuma tag, release ou
+mensagem aos jogadores antes dessa aprovação. Não reutilizar tags. Eventual publicação
+de teste exige autorização específica, pré-release nova e nunca latest.

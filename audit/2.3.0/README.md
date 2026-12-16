@@ -6,6 +6,8 @@ aponta para `08fa0f66c53b435e413905b91fa62c3c56e9ff2f`; as árvores são idênti
 (`git diff v2.2.1 main --exit-code`, código 0).
 
 **Bloqueado na Etapa 0. Nenhum candidato foi integrado, instalado ou publicado.**
+O [checklist de Breno](CHECKLIST.md) define a ordem obrigatória das Fases 0–6 e seus
+portões; todos seguem pendentes. version.json só muda após aprovação final explícita.
 Os downloads de auditoria ficam somente em `dist/candidate-audit-only`, ignorado pelo Git.
 `installer/version.json` continua `2.2.1 / 1.8 / stable`: não existe uma 2.3.0 homologada.
 Nenhuma tag, release, push, alteração da main ou mensagem aos jogadores foi feita.

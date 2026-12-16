@@ -1,10 +1,26 @@
 {
   "targetVersion": "2.3.0",
   "stage": "baseline-blocked",
+  "currentPhase": 0,
+  "checklist": "CHECKLIST.md",
+  "gates": {
+    "0": "blocked",
+    "1": "blocked-by-previous",
+    "2": "blocked-by-previous",
+    "3": "blocked-by-previous",
+    "4": "blocked-by-previous",
+    "5": "blocked-by-previous",
+    "6": "blocked-by-previous"
+  },
+  "regressionProtocolApprovedByBreno": false,
+  "finalApprovalByBreno": false,
+  "versionChangeApproved": false,
   "approvedForIntegration": [],
   "integratedCandidates": [],
   "publishApproved": false,
   "blockers": [
+    "CF_API_KEY unavailable in checked local environment",
+    "Breno has not explicitly approved the proposed 10 percent regression threshold and protocol",
     "Aether local differs from Modrinth; CurseForge API validation and functional test pending",
     "CurseForge API returns 403; official file identities and SHA1 not completed",
     "Fabric and Flywheel runtime selection unresolved",
