@@ -12,7 +12,15 @@
     "5": "blocked-by-previous",
     "6": "blocked-by-previous"
   },
-  "regressionProtocolApprovedByBreno": false,
+  "regressionProtocolApprovedByBreno": true,
+  "regressionApproval": {
+    "approvedBy": "Breno",
+    "date": "2026-12-16",
+    "source": "Explicit approval in this chat",
+    "thresholdPercent": 10,
+    "protocol": "HOMOLOGACAO.md",
+    "scope": "Regression threshold and measurement protocol only; no final or publication approval"
+  },
   "finalApprovalByBreno": false,
   "versionChangeApproved": false,
   "approvedForIntegration": [],
@@ -20,7 +28,6 @@
   "publishApproved": false,
   "blockers": [
     "CF_API_KEY unavailable in checked local environment",
-    "Breno has not explicitly approved the proposed 10 percent regression threshold and protocol",
     "Aether local differs from Modrinth; CurseForge API validation and functional test pending",
     "CurseForge API returns 403; official file identities and SHA1 not completed",
     "Fabric and Flywheel runtime selection unresolved",

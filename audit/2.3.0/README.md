@@ -101,9 +101,11 @@ redistributionAllowed etc.) não foram preenchidos com suposições para os mods
    ou obter evidências oficiais equivalentes. O coletor aceita essa variável, sem registrá-la.
    A [documentação oficial](https://docs.curseforge.com/rest-api/#authentication) exige chave;
    não foram usados proxies ou APIs alternativas para contornar o 403.
+   [Instruções para solicitar e configurar a chave](CF_API_KEY.md).
 2. Breno: confirmar Aether na cópia após validar o artefato CurseForge, incluindo portal,
    dimensão, retorno e salvamento; resolver os bloqueios de Fabric/Flywheel/EMI.
-3. Breno: aprovar o limite proposto de 10% sustentado de regressão e o protocolo de medição.
+3. Concluído em 16/12/2026: Breno aprovou explicitamente neste chat o limite de 10%
+   sustentado de regressão e o protocolo de medição. Não equivale à aprovação final.
 4. Breno: decidir se aceita skins externas (Mojang/Ely.by/URL), testar World Host integrado
    e revisar Custom LAN/gcpath. Acordar com os amigos antes de liberar esses recursos.
 5. Breno: obter licença exata aplicável ao Naturalist 4.0.3; confirmar termos da build

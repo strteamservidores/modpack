@@ -1,5 +1,6 @@
 ## v2.3.0 - Expansão em auditoria (não lançada)
 
+- Breno aprovou explicitamente o limite de 10% sustentado e o protocolo de medição; os demais requisitos do Portão 0 seguem bloqueados. Guia local de configuração de CF_API_KEY documentado, sem credenciais.
 - Checklist de Breno registrado com Fases 0–6 sequenciais, candidatos avaliados um por vez e mudança de version.json somente após aprovação final explícita. Portão 0 permanece bloqueado.
 - Branch experimental com inventário recursivo Adventure+/BMC4, sete pareceres e matriz de homologação em `audit/2.3.0`.
 - SHA256 local dos 15 itens existentes no lock; SHA512 oficial Modrinth confirmado para 12. Validação CurseForge pendente (API 403); hashes locais não equivalem a homologação.

@@ -5,7 +5,8 @@ portão bloqueia as seguintes. Tudo ocorre em cópias. Nenhum mundo original é 
 Este checklist registra requisitos, não comprova execução nem concede aprovação.
 
 **Estado atual: Portão 0 bloqueado.** `CF_API_KEY` não está disponível no ambiente
-verificado. O limite de regressão ainda depende de confirmação explícita de Breno.
+verificado. Breno aprovou explicitamente o limite de 10% sustentado e o protocolo de
+medição em 16/12/2026; isso não desbloqueia os outros requisitos do Portão 0.
 As evidências históricas da auditoria continuam válidas, mas não concluem fases futuras.
 O [HOMOLOGACAO.md](HOMOLOGACAO.md) detalha os procedimentos; em caso de divergência
 de ordem/aprovação, prevalece este checklist.
@@ -19,8 +20,8 @@ de ordem/aprovação, prevalece este checklist.
 - [ ] Validar Aether oficial: projeto 255308, arquivo 6134920, SHA1 igual ao local
   `fb6af601028e399016271bc166fd1de888680de7`. Se divergir, o JAR local não corresponde
   ao arquivo oficial consultado; bloquear e investigar sem substituição automática.
-- [ ] Breno aprova explicitamente o limite proposto de 10% sustentado de regressão
-  em MSPT/FPS e o protocolo de medição do HOMOLOGACAO.md.
+- [x] Breno aprovou explicitamente, em 16/12/2026 neste chat, o limite de 10% sustentado
+  de regressão em MSPT/FPS e o protocolo de medição do HOMOLOGACAO.md.
 
 **Portão 0:** chave válida, lock completo, licenças confirmadas, Aether validado e
 protocolo/limite aprovados. Sem isso, nenhuma integração nem avanço à Fase 1.

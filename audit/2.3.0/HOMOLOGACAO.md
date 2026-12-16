@@ -14,8 +14,9 @@ hashes e licenças, reproduzir instalação limpa 2.2.1 e medir baseline antes d
 Não elevar “elegível estaticamente” a “aprovado na Etapa 1”. Registrar a decisão por candidato.
 Não abrir mundo original nem executar o bootstrap online para a branch experimental.
 
-Limite proposto para aprovação de Breno: piora sustentada **maior que 10%** de FPS ou MSPT
-em qualquer cenário bloqueia o candidato. Definição proposta: três janelas consecutivas de
+Limite e protocolo **aprovados explicitamente por Breno em 16/12/2026 neste chat**:
+piora sustentada **maior que 10%** de FPS ou MSPT em qualquer cenário bloqueia o candidato.
+Definição aprovada: três janelas consecutivas de
 60s, confirmadas em pelo menos duas das três repetições. Comparar FPS mediano e 1% low,
 MSPT p50/p95; congelar o método antes de medir, não ajustar o limite depois de ver resultados.
 RAM não tem limiar numérico definido: registrar heap e RSS e bloquear OOM/crash; discutir
