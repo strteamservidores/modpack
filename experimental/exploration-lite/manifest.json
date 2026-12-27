@@ -1,0 +1,3709 @@
+{
+  "version": "2.3.0-rc.1",
+  "prerelease": true,
+  "base": [
+    {
+      "filename": "abridged-2.0.0-forge-1.20.1.jar",
+      "sha256": "d64f9c5d70aa808771770cc7b7f4490f225e646db3c81ae0080cbc6b4a5429af",
+      "optional": false
+    },
+    {
+      "filename": "adorabuild-structures-2.8.0-forge-1.20.1.jar",
+      "sha256": "4ebc4106aded863ea783d181731743ee99b7fce046deb6da8338731bc7337500",
+      "optional": false
+    },
+    {
+      "filename": "advancednetherite-forge-2.1.3-1.20.1.jar",
+      "sha256": "ed5098d62b7af9205b2b326a96fd8c02c99a77c6a35dad641a7ecfaaccaa66ff",
+      "optional": false
+    },
+    {
+      "filename": "AdventurePlus-Arachnid-Fix-0.1.2-experimental.jar",
+      "sha256": "050f7f3ec1007f29324ade02f42f2c9b8d52f01185c58e362b5e433cd8ce5be9",
+      "optional": true
+    },
+    {
+      "filename": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+      "sha256": "a47f09316c4eedd90776d8fbe59a2fbcf9c9995c9408975590a4996769b704d5",
+      "optional": false
+    },
+    {
+      "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+      "sha256": "5cb64ab1f27e78e8338fe67f9c766578904aad9bc1f8bcc90f306ea52aea3fc5",
+      "optional": false
+    },
+    {
+      "filename": "aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "sha256": "cd5103e67618d3876be3afe08e6ef101ddbffe9d4ec6e4df5f6c5987fd48d59e",
+      "optional": false
+    },
+    {
+      "filename": "aether-ruined-portal-3.0.jar",
+      "sha256": "4d4d72681558a4a0bc68eae68b281c53b6515c1551c32e37846de66964c2aa33",
+      "optional": false
+    },
+    {
+      "filename": "aether_delight_1.0.0_forge_1.20.1.jar",
+      "sha256": "831d16ff6026f331d49b816d4f4f8e63e4c8e93040985791df30c5f6376b3c04",
+      "optional": false
+    },
+    {
+      "filename": "aether_emissivity-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "9621c9156f91c77a94dbefa45cc77c89c9ce7983489a3abf5953bbd09db03fc8",
+      "optional": false
+    },
+    {
+      "filename": "aether_enhanced_extinguishing-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "b25e34e47ae339fb02b286b639828ff475fc6481e0da44771a9a3ce123fc633a",
+      "optional": false
+    },
+    {
+      "filename": "aether_overworld_ores-1.20.1-1.0.2-neoforge.jar",
+      "sha256": "93dd8f7d27d66560a3aa26f00afeaef87b23bad3665c1b8ad5b0b854406aa555",
+      "optional": false
+    },
+    {
+      "filename": "aether_protect_your_moa-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "b54c130840f7d7c80bfc159b577baec1f181a392bee4d34f663dc926c757d830",
+      "optional": false
+    },
+    {
+      "filename": "aether_treasure_reforging-1.20.1-1.0.1-neoforge.jar",
+      "sha256": "26221d087c0b1db24b56a3f7f556ff2aad86a5e6b56380a313fa42ef4e816344",
+      "optional": false
+    },
+    {
+      "filename": "AetherVillages-1.20.1-1.0.7-forge.jar",
+      "sha256": "9fb12bd7cc5326ac9381ca96fe4efa5afddf4d15e4f37538ebe6f689639ee59b",
+      "optional": false
+    },
+    {
+      "filename": "alexsmobs-1.22.9.jar",
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "optional": false
+    },
+    {
+      "filename": "alltheleaks-1.1.4+1.20.1-forge.jar",
+      "sha256": "fb72063a7d17df97740d24355444ef2f95eab97728e1256c639bb432c61b7716",
+      "optional": false
+    },
+    {
+      "filename": "alternate_current-mc1.20-1.7.0.jar",
+      "sha256": "9dfa5365ef170323612d6ada820b7cac12e05135f00f16d0f627488426f59565",
+      "optional": false
+    },
+    {
+      "filename": "amendments-1.20-2.2.6.jar",
+      "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917",
+      "optional": false
+    },
+    {
+      "filename": "another_furniture-forge-1.20.1-3.0.4.jar",
+      "sha256": "421074f4dbb3fd8a5446c03378be70f14bd95feb56b8de7f992b89a5851a8c6d",
+      "optional": false
+    },
+    {
+      "filename": "ARACHNID-2.0.0.jar",
+      "sha256": "45b2e0afe17cb31b21f9788383a76f8a687a313107ab811b03e58f784d59b2a2",
+      "optional": false
+    },
+    {
+      "filename": "architectury-9.2.14-forge.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "optional": false
+    },
+    {
+      "filename": "ascended_quark-1.20.1-1.1.6.jar",
+      "sha256": "f161a46c10f3fb2bb5fd39034763f0d59525de4641f57bac4718026057218f99",
+      "optional": false
+    },
+    {
+      "filename": "ash_api-forge-3.0.2+1.20.1.jar",
+      "sha256": "870944c83bf567f2b838c159632e825c44b9a30efe82934b349d165adc73d935",
+      "optional": false
+    },
+    {
+      "filename": "athena-forge-1.20.1-3.1.2.jar",
+      "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+      "optional": false
+    },
+    {
+      "filename": "Audio Improvements v2.0.1 (Forge 1.20.1).jar",
+      "sha256": "20d0a16c7fdb3c837081c4003f9de9879fc17dd7cc6768ab3892ca0c7f8c4fd8",
+      "optional": false
+    },
+    {
+      "filename": "AutochefsDelight-1.20.1-Forge-1.0.7.jar",
+      "sha256": "bbdafbe6533a84bc690ad7ad1be8d9584861b9c00c9f8579de782f4e61d51cbe",
+      "optional": false
+    },
+    {
+      "filename": "azurelib-neo-1.20.1-3.2.7.jar",
+      "sha256": "5853ba747daded84f48aff52ca8d5f85011fce3d10943c81fd4d146ca2a6a704",
+      "optional": false
+    },
+    {
+      "filename": "BadOptimizations-2.4.1-1.20.1.jar",
+      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8",
+      "optional": false
+    },
+    {
+      "filename": "baguettelib-1.20.1-Forge-2.0.7.jar",
+      "sha256": "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b",
+      "optional": false
+    },
+    {
+      "filename": "balm-forge-1.20.1-7.3.44.jar",
+      "sha256": "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3",
+      "optional": false
+    },
+    {
+      "filename": "BarteringStation-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "b9b3606522e1242364773bcb5a68fa241699cfbebda23d9d976ac671b91e8e59",
+      "optional": false
+    },
+    {
+      "filename": "bclib-3.0.14.jar",
+      "sha256": "391fa2a8d7e369b088c66d1f230c3951e1d83f19d60555b2efea5394d8bcfc51",
+      "optional": false
+    },
+    {
+      "filename": "BeeFix-1.20-1.0.7.jar",
+      "sha256": "5fa50cfbd0ee3d0472ba8e9162d40e9556ea930a6bbcf93de2ab751365b58566",
+      "optional": false
+    },
+    {
+      "filename": "better-end-4.0.11.jar",
+      "sha256": "285feee4a2602ac66f7b4d92f0d972ac872aec513c2b61a8f6f447ca3dc08420",
+      "optional": false
+    },
+    {
+      "filename": "better-nether-9.0.10.jar",
+      "sha256": "a516b6be2576292639ee21c495be6cae3a9e3c5e9c84c6fbab092895c314fe64",
+      "optional": false
+    },
+    {
+      "filename": "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+      "sha256": "21bb5d5541f740851d0f7cc5116708a58335acf5e76eb41209568523ff152a56",
+      "optional": false
+    },
+    {
+      "filename": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+      "sha256": "71ecffc7c33ae896d9299f392db11bd50027c2dcbd8b16593fa6b6a6a4018502",
+      "optional": false
+    },
+    {
+      "filename": "betterend-crashed-ships-1.0.0.jar",
+      "sha256": "de226bf3ca48f9907fac842c6c4805ece44f92951761b6c3c13b20fa786b7ac3",
+      "optional": false
+    },
+    {
+      "filename": "BetterModsButton-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "e1e9beeaf1385a42df43b4dca28af8e722ba4c83c8d9ff40823d1374a347fe77",
+      "optional": false
+    },
+    {
+      "filename": "betterworldloading20-1.0.jar",
+      "sha256": "47602c3616381d6d931dc89063cdd2232bea74b9391f128dcce061708a4c2eab",
+      "optional": false
+    },
+    {
+      "filename": "BHMenu-Forge-1.20.1-2.4.4.jar",
+      "sha256": "269ef39031ab6d634fbcb21d5b909fa3a0c7cab4aca410fd073f4f73fa0560b6",
+      "optional": false
+    },
+    {
+      "filename": "biomemusic-1.20.1-4.1.jar",
+      "sha256": "1d50f24a5a8bed06434d42e2920c648b6a7915321512bc1ae0d526edef7749f8",
+      "optional": false
+    },
+    {
+      "filename": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+      "sha256": "330f482487ac3135557b6e898d7e1ae5330321e9cfd5ba63e13a16cf2e8d8b98",
+      "optional": false
+    },
+    {
+      "filename": "blended-compat-1.1.2.jar",
+      "sha256": "33d71a2b1ddfa7cffc7c1d5a683b8f73d5e7ef6f665c0937dc1ee97992e81ab9",
+      "optional": false
+    },
+    {
+      "filename": "blossom.jar",
+      "sha256": "3efdc9164f3bed6756bcc40fd14f087784ce4ad600445116f1f286008765425a",
+      "optional": false
+    },
+    {
+      "filename": "blue_skies-1.20.1-1.3.31.jar",
+      "sha256": "dda5351a7d75f8074e9878912140fd5ab2fe4e74d7678d4f9c52c0b86bce9748",
+      "optional": false
+    },
+    {
+      "filename": "blueprint-1.20.1-7.1.5.jar",
+      "sha256": "ab6782901ffb7b08b86325897fb3a2194e0fb1a346af316d74707101c36afb9f",
+      "optional": false
+    },
+    {
+      "filename": "blueprintfix-forge-1.0.0-1.20.1.jar",
+      "sha256": "0da61bb0a3a2c20828a80b8a7fe28f705c444d0fefcfec4f9527d4dd0f13f4c2",
+      "optional": false
+    },
+    {
+      "filename": "bmcpalegardenpatcher-0.2.0.jar",
+      "sha256": "91f9d1381e94758582172125e68bc6ad71c6b729ec0fe74ffd6478b96bb925f6",
+      "optional": false
+    },
+    {
+      "filename": "boatload-1.20.1-5.0.1.jar",
+      "sha256": "54bfd2f1d3bd447f100ab1676f4489e7996c7c2ba1613a91967955160cc75beb",
+      "optional": false
+    },
+    {
+      "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67",
+      "optional": false
+    },
+    {
+      "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+      "sha256": "ba171d8cf146faa138563b4b7114742e1589fc444fce7503a1779eb80a8a4765",
+      "optional": false
+    },
+    {
+      "filename": "bygonenether-1.3.2-1.20.x.jar",
+      "sha256": "6518399a2bf81f85488571203a2f3589a0aac976fd0c34364489b7c356000bad",
+      "optional": false
+    },
+    {
+      "filename": "caelus-forge-3.2.0+1.20.1.jar",
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "optional": false
+    },
+    {
+      "filename": "carryon-forge-1.20.1-2.1.2.7.jar",
+      "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613",
+      "optional": false
+    },
+    {
+      "filename": "cataclysmfortresses-1.20.1-Forge.jar",
+      "sha256": "92d6cc2811d51f375e4f751928145edc35222ad6833a3c49e5a9923a4e5cf79a",
+      "optional": false
+    },
+    {
+      "filename": "certain_questing_additions-forge-1.2.0.3+mc1.20.1.jar",
+      "sha256": "4697ebdb4153447e5b98b7adbc4d1c5cdd7c5ff2030196b3b02b06c281f4dae8",
+      "optional": false
+    },
+    {
+      "filename": "cerulean-forge-1.0.0-1.20.1.jar",
+      "sha256": "bb32352699823db6e37a3cc2fddbfecc1ae64bbbf2a0d0b422d9497f8760a0e9",
+      "optional": false
+    },
+    {
+      "filename": "charmofundying-forge-6.5.0+1.20.1.jar",
+      "sha256": "9e0dc303fe2b96db0707487bff0e1cb1173d4e54367364130655c25f2c219f2f",
+      "optional": false
+    },
+    {
+      "filename": "chat_heads-0.15.7-forge-1.20.jar",
+      "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
+      "optional": false
+    },
+    {
+      "filename": "chefs-delight-1.0.5-forge-1.20.1.jar",
+      "sha256": "18742969bb3efdc2ed67bb8b5915453a38c9b7a477abce38afa915729a76723f",
+      "optional": false
+    },
+    {
+      "filename": "cherishedworlds-forge-6.1.7+1.20.1.jar",
+      "sha256": "d9717f9a57562784b704764c2b040f14db68f12ef3fa17f66e4a02346f37dddd",
+      "optional": false
+    },
+    {
+      "filename": "chipped-forge-1.20.1-3.0.7.jar",
+      "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63",
+      "optional": false
+    },
+    {
+      "filename": "chunkactivitytracker-forge-1.0.1-1.20.1.jar",
+      "sha256": "e681353e3eb7614bfeea83a0ac474bdd80cb0be39394719fa43c668f7c81ef35",
+      "optional": false
+    },
+    {
+      "filename": "chunksending-1.20.1-4.1.jar",
+      "sha256": "20d958f89aa000bf5b931ad6e61953e675184ede3820f3a3ec28082e8c479636",
+      "optional": false
+    },
+    {
+      "filename": "Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "optional": false
+    },
+    {
+      "filename": "citadel-2.6.3-1.20.1.jar",
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "optional": false
+    },
+    {
+      "filename": "citresewn-1.20.1-5.jar",
+      "sha256": "b7fdf42262e9be2dd599386128ed0383d339dd4b585eea0f73f5bde5f0de5832",
+      "optional": false
+    },
+    {
+      "filename": "clientcrafting-1.20.1-2.1.jar",
+      "sha256": "2d2c37816343d390f02235086095a10a9a56949fd4346da39c1fca301d32a51f",
+      "optional": false
+    },
+    {
+      "filename": "clientsort-forge-3.82.2+1.20.1.jar",
+      "sha256": "13c4b669049ac929ea597813d6920845da9d00f4f22c8a0d4027b314d3401b8d",
+      "optional": false
+    },
+    {
+      "filename": "ClimateRivers-v20.1.0-1.20.1-Forge.jar",
+      "sha256": "4b3278657aa3f4a26def9b091807945a6c0744d2d7a07db0d788a5fb638dacb0",
+      "optional": false
+    },
+    {
+      "filename": "cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "optional": false
+    },
+    {
+      "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+      "optional": false
+    },
+    {
+      "filename": "collective-1.20.1-8.82.jar",
+      "sha256": "3b1b77711ca05d36d8e08c0af7ca844443af1729c4f0ab78d4cb4351d85d9b9e",
+      "optional": false
+    },
+    {
+      "filename": "colorwheel-forge-1.3.2-mc1.20.1.jar",
+      "sha256": "a6c949775f1d51414bbeaee6330a1a4a783829c4fc628a08f417f064b77492d4",
+      "optional": false
+    },
+    {
+      "filename": "comforts-forge-6.4.0+1.20.1.jar",
+      "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c",
+      "optional": false
+    },
+    {
+      "filename": "ConfiguredDefaults-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "941bad1016997891fd23634397fa720a63d520c4dedbeea410270c2c039a883b",
+      "optional": false
+    },
+    {
+      "filename": "connectivity-1.20.1-7.7.jar",
+      "sha256": "c77023b250e6d7227b8c1ca92c8dd071a0d98ceadf62cfd9736cdc0eb153b4f8",
+      "optional": false
+    },
+    {
+      "filename": "Connector-1.0.0-beta.49+1.20.1.jar",
+      "sha256": "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f",
+      "optional": false
+    },
+    {
+      "filename": "ConnectorExtras-1.11.2+1.20.1.jar",
+      "sha256": "10d149fc9348b57120f50e3f82ac6f7e544ae18f0b5b7342c0cab3af38f5acd8",
+      "optional": false
+    },
+    {
+      "filename": "continuity-3.0.0+1.20.1.forge.jar",
+      "sha256": "855ee87de79b0e161713a2689f3f2d07259e9490af194b8cfb6a4400c6ea1c76",
+      "optional": false
+    },
+    {
+      "filename": "Controlling-forge-1.20.1-12.0.2.jar",
+      "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944",
+      "optional": false
+    },
+    {
+      "filename": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "optional": false
+    },
+    {
+      "filename": "crabbersdelight-1.20.1-1.2.3.jar",
+      "sha256": "5b57ea850233424b7b60076d76935c18aaa3e3dbf0f84cdefb7dd87f56ac3049",
+      "optional": false
+    },
+    {
+      "filename": "CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e",
+      "optional": false
+    },
+    {
+      "filename": "crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+      "sha256": "3685a6eddebe66e25cabe0a96bdbe32031b0d3f21702ee9051d350c63833d09d",
+      "optional": false
+    },
+    {
+      "filename": "crawlondemand-1.20-1.20.1-1.3.0+forge.jar",
+      "sha256": "57a0e61f5cfbb8fd193eaf4ae3ac4a9311a154bb660bf944bf75b118fb99d2d9",
+      "optional": false
+    },
+    {
+      "filename": "create-1.20.1-6.0.8.jar",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "optional": false
+    },
+    {
+      "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+      "sha256": "f5f3533b67f4b2f345abfccdbaadb82ca82e26c24e6016a1a792f5f4daf33c34",
+      "optional": false
+    },
+    {
+      "filename": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+      "optional": false
+    },
+    {
+      "filename": "cristellib-1.1.6-forge.jar",
+      "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f",
+      "optional": false
+    },
+    {
+      "filename": "cupboard-1.20.1-4.2.jar",
+      "sha256": "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f",
+      "optional": false
+    },
+    {
+      "filename": "curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "optional": false
+    },
+    {
+      "filename": "custom-lan-1.20-1.20.1-v2.3.1.jar",
+      "sha256": "5917109eb2d6db790c03bf4a2c777e6a3f8301670711d6f6130b751cc90a9696",
+      "optional": false
+    },
+    {
+      "filename": "CutThrough-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "cb0301d2fd82b48eacbd65e841bedd2fd1523997f9e1b2ca7d54bab201634a56",
+      "optional": false
+    },
+    {
+      "filename": "darkwindowbar-forge-1.0.0-1.20.1.jar",
+      "sha256": "ea8d83820dd24a7de435097d47f815c64dbc8791783527d94cd8efdb814fbc98",
+      "optional": false
+    },
+    {
+      "filename": "decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "sha256": "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87",
+      "optional": false
+    },
+    {
+      "filename": "deep_aether-1.20.1-1.1.7.jar",
+      "sha256": "ab6bce474afa41edb53299d6ccbba6af22b881b7a7eab4988124ba6b6eff7feb",
+      "optional": false
+    },
+    {
+      "filename": "deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "sha256": "ded36f8bdee2e3fc195ca459f57abbc7543a0639da4b411305812350370d8cfb",
+      "optional": false
+    },
+    {
+      "filename": "deeperdarker-forge-1.20.1-1.3.3.jar",
+      "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455",
+      "optional": false
+    },
+    {
+      "filename": "DeleteWorldsToTrash-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "e9cdc5225e8f654cc1430c65e62aafddc74564a90c2bdbb83243185a71915d88",
+      "optional": false
+    },
+    {
+      "filename": "Delightful-1.20.1-3.8.1.jar",
+      "sha256": "b4cc8808db58ab96440d79a509d72c52a71cc97450d8437d8072d32a278994f4",
+      "optional": false
+    },
+    {
+      "filename": "despawntweaks-forge-1.0.0-1.20.1.jar",
+      "sha256": "0b9b87b4995e0f6ee027759fa4e7210c52b6c10d88347dda8f59d21eb130017d",
+      "optional": false
+    },
+    {
+      "filename": "deuf-1.20.1-1.3.jar",
+      "sha256": "cc208a8eb0f9d3a4a4774ee190656954d93ae50b8d49886484cd955dbe8ec8b4",
+      "optional": false
+    },
+    {
+      "filename": "DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+      "sha256": "03ae31ac7f33a8c396560bf00188ec3fe78febf77d6930dd814cf18a14a29477",
+      "optional": false
+    },
+    {
+      "filename": "diagonalwallfix-1.0.0-forge-1.20.1.jar",
+      "sha256": "e0d709238fe5e4a0eaf0f819b38386fb5c0612cd0ee96384106e4e3d831b222d",
+      "optional": false
+    },
+    {
+      "filename": "DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "683d681b285167193fc6017a422c3cf08332993dda1a92f64088ca4fa9a8597c",
+      "optional": false
+    },
+    {
+      "filename": "dimensionalsycnfixes-1.20.1-0.0.1.jar",
+      "sha256": "b84db403ae5ecfee0886ed00ecff221bfe01de2f39dad47b8d470516abdaac15",
+      "optional": false
+    },
+    {
+      "filename": "distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+      "sha256": "d781e40238a06c20342e8dca3b067528c8515fa930e9b134e3cc82401afeed04",
+      "optional": false
+    },
+    {
+      "filename": "does_it_tick-forge-1.1.4-1.20.1.jar",
+      "sha256": "15463bc1bbb6b40b4762837f64788a0a7dadad5ebe2f9bd00574b8170537a90e",
+      "optional": false
+    },
+    {
+      "filename": "dolphin_fix-1.0-1.20.1 (FORGE).jar",
+      "sha256": "92beb7b715c5e88fd997de626388cadb46f7c8bf275800a05609364216bd965f",
+      "optional": false
+    },
+    {
+      "filename": "dragon_mounts_patches-1.0.0.jar",
+      "sha256": "d5c5b452dc94af5f9526c846e870066600e5d4d224b116613c9eb34d956753ce",
+      "optional": false
+    },
+    {
+      "filename": "dragonloot-1.1.16-1.20.1-forge.jar",
+      "sha256": "2cc7f3e1abdb57d1a88f0ad36144e123c0342d17c0f81ca27f76a1e62696ddad",
+      "optional": false
+    },
+    {
+      "filename": "dragonmounts-1.20.1-1.2.3-beta.jar",
+      "sha256": "23aa1ba94bcf1e00766c4fab54d2e6491927e9106bfff2c2fd4db048f90ce524",
+      "optional": false
+    },
+    {
+      "filename": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "sha256": "3213b0a5ae3b487360bc2cafd036a11f35c4e1465122e18e218968c0771ddc42",
+      "optional": false
+    },
+    {
+      "filename": "dungeons-and-taverns-ancient-city-overhaul-1 [Forge].jar",
+      "sha256": "74e6e1f495a92ab6c2bb15d3df611cc19ff591fc7bab5a50b5159b9fb1e90fd7",
+      "optional": false
+    },
+    {
+      "filename": "DungeonsArise-1.20.x-2.1.58-release.jar",
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "optional": false
+    },
+    {
+      "filename": "dynamic-fps-3.9.5+minecraft-1.20.0-forge.jar",
+      "sha256": "181cb447aeceeab8908a31bb3b43d880134c94a8ca6d2723090bd4f5bd4f01a3",
+      "optional": false
+    },
+    {
+      "filename": "earlybedtime-forge-1.0.0-1.20.1.jar",
+      "sha256": "d89d9076ae6c1d181b36c81e7b4ec3da6f37989df7edbc318b09b4b2b2b93065",
+      "optional": false
+    },
+    {
+      "filename": "EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "a08b641e6cc1d4867e0878826ac4fb9e55b45907d0fa3429172ecad8cd678ce9",
+      "optional": false
+    },
+    {
+      "filename": "easydisenchanting-forge-1.0.1-1.20.1.jar",
+      "sha256": "f6a736386095dd91cdabf54ec3bf33bdececcf5d34b6daeba517d473b89ba93f",
+      "optional": false
+    },
+    {
+      "filename": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "235a2b0be24bc83a89253e0ee4fc973abfc7cc7caed0fdd698dd139ba91ec367",
+      "optional": false
+    },
+    {
+      "filename": "elevatorid-1.20.1-1.9.1-forge.jar",
+      "sha256": "7487c091bc8e6ae7b83c61471c97258b380fab2a0f421ed84df78f92ba630f75",
+      "optional": false
+    },
+    {
+      "filename": "ElysiumAPI-1.20.1-1.1.3.jar",
+      "sha256": "807095e7df50d25d400d07ed8bccca7ab12ea5a28cb8a99e077750ebbb8df765",
+      "optional": false
+    },
+    {
+      "filename": "elytraslot-forge-6.4.4+1.20.1.jar",
+      "sha256": "f96c26e7ac9e2dade0aa04f71b9f8708a2b7af92b9cc691103ae32c62764e6ab",
+      "optional": false
+    },
+    {
+      "filename": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "sha256": "909d1941d4ef6e4b7336738ee31380d6e1117c3c22feb70b64fed47f1cba2b07",
+      "optional": false
+    },
+    {
+      "filename": "endersdelight-1.1.4.jar",
+      "sha256": "68aefd85c9076c1ffbb404a9151c09ccb73a33d12e55e2585cbf6e5e442fbf81",
+      "optional": false
+    },
+    {
+      "filename": "entity_model_features-3.3.12-1.20.1-forge.jar",
+      "sha256": "d7caedcb7c848d605a9f075c71e0d13ad5194326e55a6f45a50a97a3d8d87920",
+      "optional": false
+    },
+    {
+      "filename": "entity_texture_features-7.2.7-1.20.1-forge.jar",
+      "sha256": "9a1a335b50026c1a2770254cd5f89f2f5c85f35a0a8ffeb1de9663c8b356c588",
+      "optional": false
+    },
+    {
+      "filename": "entityculling-forge-1.11.3-mc1.20.1.jar",
+      "sha256": "86de2a9fc6538bc26e71e5393ae72018eb9bb349a5dbaa0645fd194da5654b66",
+      "optional": false
+    },
+    {
+      "filename": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
+      "sha256": "8924a015f28348c806e6680addc2d5a8bcaf8439dd51ce48ce3b2f2b0e522407",
+      "optional": false
+    },
+    {
+      "filename": "Epic Jungle Temples v1.0.2.jar",
+      "sha256": "2cbec91d588216260b146aaaa4087ed6b157e84949c6455c137e338573300fdb",
+      "optional": false
+    },
+    {
+      "filename": "Epic Witch Huts v1.3.1.jar",
+      "sha256": "10969ae4e5a94c073dc3060e9af676cf194587ac588cbe1d01449f5b3b5cf749",
+      "optional": false
+    },
+    {
+      "filename": "epic-structures-igloo-1.0.5 1.20+.jar",
+      "sha256": "52db6994354b524b461cb0350672ba73d470f327021b6f8847e251552782dd0b",
+      "optional": false
+    },
+    {
+      "filename": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+      "sha256": "65f7437bbfc2474f5c3208e5280cd898f0623c451af541d8a5777cfb21d44c78",
+      "optional": false
+    },
+    {
+      "filename": "everycomp-1.20-2.9.29-forge.jar",
+      "sha256": "914d3b305fd4a7fe31793c3f7b7591eb23577197a95894c1890a1b1009182c8e",
+      "optional": false
+    },
+    {
+      "filename": "explorations-forge-1.20.1-1.6.5.jar",
+      "sha256": "e64294c8154073208761592e7b4f8db06f8bc56867390893f16a3dcd2d19d302",
+      "optional": false
+    },
+    {
+      "filename": "explore_ruins_aether-1.0.0-forge-1.20.1.jar",
+      "sha256": "b5a9152d08e721f27ab9dc4e5677d193854498ebb9f0e7acdc6498a02af2f13c",
+      "optional": false
+    },
+    {
+      "filename": "extra_compat-1.5.25.jar",
+      "sha256": "50fb6382f3fd59d7995d732c5eeedbbf4f9a59813d7d23470ee97532a61ce1b9",
+      "optional": false
+    },
+    {
+      "filename": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+      "sha256": "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194",
+      "optional": false
+    },
+    {
+      "filename": "fakedate-1.1.1+1.20.1-forge.jar",
+      "sha256": "f7019d232fd47043efb1eca03e6952ddc095813afa47168f740146e5ed92d7ec",
+      "optional": false
+    },
+    {
+      "filename": "FallingTree-1.20.1-4.3.6.jar",
+      "sha256": "3ecc00200276cf5f57e991232292c23c242f3bf32186ef7c7aa5df89d81677a7",
+      "optional": false
+    },
+    {
+      "filename": "fancymenu_forge_3.9.14_MC_1.20.1.jar",
+      "sha256": "2d14bc9b0cb32e5e3f2f9661add8a78762f2b29df3fbb6db7412675786e76f16",
+      "optional": false
+    },
+    {
+      "filename": "farmers-cutting-the-aether-1.20.1-1.0.jar",
+      "sha256": "50c83b154af3ce513980589f81f333671828ef99d290ed6ed0522c6e74614752",
+      "optional": false
+    },
+    {
+      "filename": "FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "optional": false
+    },
+    {
+      "filename": "FarmersStructures-1.0.4-1.20.jar",
+      "sha256": "f2b928394535398a609ec91858fbc63d2233fa957db83fda3372eefa645d02df",
+      "optional": false
+    },
+    {
+      "filename": "farsight-1.20.1-5.8.jar",
+      "sha256": "7d1de17e7c144df2a26ea0f6ec7e679ea2d290e8afa843452dac22ee20de1d49",
+      "optional": false
+    },
+    {
+      "filename": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+      "sha256": "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a",
+      "optional": false
+    },
+    {
+      "filename": "fastasyncworldsave-1.20.1-2.6.jar",
+      "sha256": "31283f2d8ad9462cb9619cc1bd2e61afa24939b91dcf46c87d5495e3c61207f7",
+      "optional": false
+    },
+    {
+      "filename": "fasterrandom-5.1.0.jar",
+      "sha256": "40b326e9c98610b54be67751e618193e671cc907240d94a57085259b10cedf08",
+      "optional": false
+    },
+    {
+      "filename": "FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "sha256": "c9da6bf662a33cba03d4a71c145490ec10918df041222116ab7fa582aaa73752",
+      "optional": false
+    },
+    {
+      "filename": "fastpaintings-1.20-1.2.7.jar",
+      "sha256": "cb7e71c87abb53d9bf66836ff3a9036dde261594e25ecbe3e140fe3153ce4358",
+      "optional": false
+    },
+    {
+      "filename": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "optional": false
+    },
+    {
+      "filename": "flib-1.20.1-0.0.16.jar",
+      "sha256": "5736fd8a36fb3c69f99bae3127fb3743b68c801ffbab71a876c2a203a2c19e0e",
+      "optional": false
+    },
+    {
+      "filename": "foolproof-forge-1.0.4-1.20.1.jar",
+      "sha256": "76892fb03cf1e085982cafb4e8af6f6e551b526c90550acbdd7ba95184922fe4",
+      "optional": false
+    },
+    {
+      "filename": "ForgeConfigScreens-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "0e2f3e6b962071da3c98292b3836bbfe5b03b8236a83043137a7e29b530ebd8e",
+      "optional": false
+    },
+    {
+      "filename": "forgery-3.6.6+1.20.jar",
+      "sha256": "d2106fa11e69c905fb4d5b3192e8ea9d17d23bbcbb59b42ed1cdb21efc9ea0ae",
+      "optional": false
+    },
+    {
+      "filename": "formations-1.0.4-forge-mc1.20.2.jar",
+      "sha256": "2386c12440e3464a38f300faaa52a9ce00d78d0cb70b0c8115d1148053095ac8",
+      "optional": false
+    },
+    {
+      "filename": "formationsnether-1.0.5.jar",
+      "sha256": "bb40e34ccaca18d5796fce6f8484931c9002ff07bb0b9a7223d48d12e75948d9",
+      "optional": false
+    },
+    {
+      "filename": "formationsoverworld-1.0.5-mc1.20.jar",
+      "sha256": "a20bb649f0b64d1fc0c8488c36b213887d0c54e87a8ee2c0588f617b12b2ce37",
+      "optional": false
+    },
+    {
+      "filename": "framework-forge-1.20.1-0.8.0.jar",
+      "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+      "optional": false
+    },
+    {
+      "filename": "friendsandfoes-forge-5.0.4+mc1.20.1.jar",
+      "sha256": "bc2dfd2ae3a80409b5472bce6abbd764989deab1696bbe0ec77800ae59f8704e",
+      "optional": false
+    },
+    {
+      "filename": "ftb-filter-system-forge-20.0.1.jar",
+      "sha256": "fcb7b312a010986a868a6645e4e395b2635383a2387297c7c134aa4250959e24",
+      "optional": false
+    },
+    {
+      "filename": "ftb-library-forge-2001.2.13.jar",
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+      "optional": false
+    },
+    {
+      "filename": "ftb-quests-forge-2001.4.22.jar",
+      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
+      "optional": false
+    },
+    {
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+      "optional": false
+    },
+    {
+      "filename": "ftb-xmod-compat-forge-2.1.3.jar",
+      "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+      "optional": false
+    },
+    {
+      "filename": "ftbquestsfreezefix-forge-1.0.0-1.20.1.jar",
+      "sha256": "55042027ecfc50c62c178fc8766d2043a6d83bc6aa9b2f0b30eed65c33fc8aca",
+      "optional": false
+    },
+    {
+      "filename": "fzzy_config-0.7.7+1.20.1+forge.jar",
+      "sha256": "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575",
+      "optional": false
+    },
+    {
+      "filename": "gallery-1.20.1-1.0.3.jar",
+      "sha256": "92843009ee00d4407484fa8df2a813b909117553f113b35f26f57f87cabb8059",
+      "optional": false
+    },
+    {
+      "filename": "Galosphere-1.20.1-1.5.2-Forge.jar",
+      "sha256": "b9a749b0dff0c8e306f9395f7f757d05f1530cd18dcb2d984be5f46180e623f1",
+      "optional": false
+    },
+    {
+      "filename": "gardens-of-the-dead-forge-4.0.4.jar",
+      "sha256": "af38f6740678dfae7cbb58eea8c3aa137fcff869a6aba488a6547bd34ed73ab4",
+      "optional": false
+    },
+    {
+      "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+      "optional": false
+    },
+    {
+      "filename": "Geophilic v3.7.mod.jar",
+      "sha256": "9e6a98b438e078f2e4f5b79f71bfc715a730369f8cf42fd287c6e43c7441cfae",
+      "optional": false
+    },
+    {
+      "filename": "GeophilicBackported-v1.3.3 1.20.1.jar",
+      "sha256": "c8db6dc0597859a06a331cc22d339d9210d099c1d9f9822e13b268d1ff5e2290",
+      "optional": false
+    },
+    {
+      "filename": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61",
+      "optional": false
+    },
+    {
+      "filename": "gnetum-2.5.1+1.20.1-forge.jar",
+      "sha256": "bfe31dd59cc59ec5c1136d76c9c60f207e6ecbec2cd5cd95a2b191dad4b83d54",
+      "optional": false
+    },
+    {
+      "filename": "goblintraders-forge-1.20.1-1.11.5.jar",
+      "sha256": "05362605ea68a0b45a12b796a6787f30430bd55e462959f0a43ccd63ca14438a",
+      "optional": false
+    },
+    {
+      "filename": "golem_spawn_fix-1.0.2-forge-1.20.1.jar",
+      "sha256": "851f85f6d617204503bd6f9b8071ad54f12c7e4f3fb94f729ef057fc34fd10c9",
+      "optional": false
+    },
+    {
+      "filename": "gpumemleakfix-1.20.1-1.8.jar",
+      "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46",
+      "optional": false
+    },
+    {
+      "filename": "guardvillagers-1.20.1-1.6.19.jar",
+      "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3",
+      "optional": false
+    },
+    {
+      "filename": "handcrafted-forge-1.20.1-3.0.6.jar",
+      "sha256": "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79",
+      "optional": false
+    },
+    {
+      "filename": "hapi-forge-1.20.1-1.1.3.jar",
+      "sha256": "5981b3f8319969465dc168d28c6f92fd87cc7733d500917be8bfda22ab9732f9",
+      "optional": false
+    },
+    {
+      "filename": "hearth_and_home-forge-1.20.1-2.0.3.jar",
+      "sha256": "1a58e9bddfac6f1a4227af0ce2478f893905e8e81db92ca21304f272943810d6",
+      "optional": false
+    },
+    {
+      "filename": "Hearths v1.0.5.mod.jar",
+      "sha256": "97391792de6c404bf93d145cb213cdacb98cd0c0130cdb4012ba6dc63f51f3f5",
+      "optional": false
+    },
+    {
+      "filename": "Highlighter-1.20.1-forge-1.1.9.jar",
+      "sha256": "8389c409257541c06789cd2287725d3df173168d9a0ebb9ff44c9b319e8b8026",
+      "optional": false
+    },
+    {
+      "filename": "hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "sha256": "c21bc55291a4162475cb46ac742229eee65e478ccad99b58648eb898c5360baa",
+      "optional": false
+    },
+    {
+      "filename": "hybrid_birds-forge-1.20.1-1.3.0.jar",
+      "sha256": "18caa1de8e8ff7767091df9441e65f7c7c0663042f8f1a2a8380a4ac99e59087",
+      "optional": false
+    },
+    {
+      "filename": "hybrid_delights-forge-1.20.1-1.3.3.jar",
+      "sha256": "faba8eb21e4ff11a49ea2d7b57314b940ef5795f630d681189054c5bf22ae4cd",
+      "optional": false
+    },
+    {
+      "filename": "Iceberg-1.20.1-forge-1.1.25.jar",
+      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3",
+      "optional": false
+    },
+    {
+      "filename": "IllagerInvasion-v8.0.7-1.20.1-Forge.jar",
+      "sha256": "790d52067b30e85ff0dcc4131cf709f9f45c619bdc6b6ff11ed8ac4e3f61acda",
+      "optional": false
+    },
+    {
+      "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "optional": false
+    },
+    {
+      "filename": "immersivearmorhud-forge-1.0.1-1.20.1.jar",
+      "sha256": "653f95bfe8ada620aa41078c9965fefa120c91f6219358a3e1dd872259e75934",
+      "optional": false
+    },
+    {
+      "filename": "immersivelanterns-forge-1.0.6-1.20.1.jar",
+      "sha256": "a05339dde22dbb188ee79f634c4737667a983474580208010cf14ea9a74a414d",
+      "optional": false
+    },
+    {
+      "filename": "immersivemessages-forge-1.0.18-1.20.1.jar",
+      "sha256": "ae135add526bfa94a92f05be11df045d1d808a84014262cd6d771bf92ff63643",
+      "optional": false
+    },
+    {
+      "filename": "immersivetips-forge-1.0.2-1.20.1.jar",
+      "sha256": "a2ed2f8b55b56208f452782e5391a967ced81e3db89d93263866a55fa1a6f1e7",
+      "optional": false
+    },
+    {
+      "filename": "improved-village-placement-1.1.2.jar",
+      "sha256": "2d0a4d6e8c70ae342597b5d51e528c2c505658d741ba99852e16e930f186d638",
+      "optional": false
+    },
+    {
+      "filename": "incubation-1.20.1-4.0.4.jar",
+      "sha256": "1fd211be85e00b8aadd5ac07f99d5e3d7b70e1d1fe411ac49a268ee89526d8dc",
+      "optional": false
+    },
+    {
+      "filename": "ingeniumapi-1.0.2-FORGE-MC-1.20.1.jar",
+      "sha256": "f3f1a8efc2d9064b4e8f1f0b3592271038584c9822226261aed0f2b86bb2a3a8",
+      "optional": false
+    },
+    {
+      "filename": "inmis-2.7.2-2.9.4-1.20.1.jar",
+      "sha256": "09aba6d88a2a248bfc46ba04f768d35cc3841bf942088e36f3c6947110dc59fc",
+      "optional": false
+    },
+    {
+      "filename": "iris_shader_folder-1.4.3-forge.jar",
+      "sha256": "efdb73907678bad9b680a717571628b3b9c48a7044de3f25870123414d735480",
+      "optional": false
+    },
+    {
+      "filename": "IrisSearch-1.8.4-forge.jar",
+      "sha256": "55e6ca42721589602d57d1f47e82797e7ef0f6f9e903fd83e2694a8ee9f19269",
+      "optional": false
+    },
+    {
+      "filename": "irons_lib-1.20.1-2.4.0.jar",
+      "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+      "optional": false
+    },
+    {
+      "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+      "optional": false
+    },
+    {
+      "filename": "item-filters-forge-2001.1.0-build.59.jar",
+      "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
+      "optional": false
+    },
+    {
+      "filename": "item_split_bug_fix-1.20.1-1.4.jar",
+      "sha256": "cb248b87b0308662cf28c0346eca7ed64d2915c2858e020ee2e719ab662bf622",
+      "optional": false
+    },
+    {
+      "filename": "Ixeris-4.6.11-1.20.1-forge.jar",
+      "sha256": "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05",
+      "optional": false
+    },
+    {
+      "filename": "Jade-1.20.1-Forge-11.13.3.jar",
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "optional": false
+    },
+    {
+      "filename": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c",
+      "optional": false
+    },
+    {
+      "filename": "Jadens-Nether-Expansion-2.3.5.jar",
+      "sha256": "97c9c1271c3f551663592b689771e45d63098e674899596d693641b82ecf5ccb",
+      "optional": false
+    },
+    {
+      "filename": "jei-1.20.1-forge-15.21.0.138.jar",
+      "sha256": "cfa04f1b86d6f3a1aaa417747b0cc31fe47b386ef727244c69f46f666662856c",
+      "optional": false
+    },
+    {
+      "filename": "justenoughbreeding-forge-1.20.x-1.4.1.jar",
+      "sha256": "204b2d2d22220f6e563ebcfb91442044fb7f5402f0d70f0c458d1191c128a042",
+      "optional": false
+    },
+    {
+      "filename": "JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+      "sha256": "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a",
+      "optional": false
+    },
+    {
+      "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e",
+      "optional": false
+    },
+    {
+      "filename": "justzoom_forge_3.1.0_MC_1.20.1.jar",
+      "sha256": "2ff10338b7d706c379b40040265b15c7c5a530a42df4fadc5e7e5d28ffabca26",
+      "optional": false
+    },
+    {
+      "filename": "Kambrik-6.1.1+1.20.1-forge.jar",
+      "sha256": "37d0c2b03a1f3aacb30498d67c35adaca99dc9ecd30f66f383016f4cbc85be8e",
+      "optional": false
+    },
+    {
+      "filename": "Kiwi-1.20.1-Forge-11.10.3.jar",
+      "sha256": "803753d53e22124713e66c01559eb0a502e0ccba996ce7e89a9169e48a2660e2",
+      "optional": false
+    },
+    {
+      "filename": "kleeslabs-forge-1.20.1-15.0.12.jar",
+      "sha256": "21cf8288e66a77e986aa242f88e46487bef1c1d8c7feb4189aa836a2b0b89764",
+      "optional": false
+    },
+    {
+      "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+      "optional": false
+    },
+    {
+      "filename": "kotlinforforge-4.12.0-all.jar",
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "optional": false
+    },
+    {
+      "filename": "Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+      "sha256": "e0f6da577a9b4b4089a5dfa6e89f56483d7c0e8290c8339b4ac598ea3f09e6ce",
+      "optional": false
+    },
+    {
+      "filename": "L_Enders_Cataclysm-3.31.jar",
+      "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+      "optional": false
+    },
+    {
+      "filename": "leaderboards-1.20.1-Forge-2.0.4.jar",
+      "sha256": "d795729081834442ca6304aa4b2cf4b49983b4da84f6a6e8931ef79adcad3137",
+      "optional": false
+    },
+    {
+      "filename": "LeavesBeGone-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "e621c22e7107dada09298dffc04dc56144ac08e6e41e8b41c200dc939c662ac5",
+      "optional": false
+    },
+    {
+      "filename": "lionfishapi-3.0.jar",
+      "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+      "optional": false
+    },
+    {
+      "filename": "lithostitched-forge-1.20.1-1.4.12.jar",
+      "sha256": "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc",
+      "optional": false
+    },
+    {
+      "filename": "lmft-1.0.4+1.20.1-forge.jar",
+      "sha256": "e622af8d32c6a41904ceaa2da0174491c68b7acd3ec9888c47991dc9b6f591cc",
+      "optional": false
+    },
+    {
+      "filename": "loadingprotection-1.0.2-1.20.1-2.jar",
+      "sha256": "63008cdc569e2aaa82e22399360a495e27c3f93b91cfc786c8fcdb891d2bcdca",
+      "optional": false
+    },
+    {
+      "filename": "Log-Begone-Forge-1.20.1-1.0.8.jar",
+      "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc",
+      "optional": false
+    },
+    {
+      "filename": "LongerChatHistory-1.3-Forge.jar",
+      "sha256": "a7a19296d23bf01c2263d25ffc489cc4db2b6f49268781b47b5f788ab3700aa8",
+      "optional": false
+    },
+    {
+      "filename": "LongNbtKiller-Forge-1.20.1-1.0.0.jar",
+      "sha256": "8ca29e5b9707fcad074c8419070ec78873f31460b7e5467062f881a8279aa535",
+      "optional": false
+    },
+    {
+      "filename": "lootintegrations-1.20.1-4.7.jar",
+      "sha256": "88dc2701f90c04a4fa343be11ea0c21cbda1d675cba514f201946dcd8eae17ea",
+      "optional": false
+    },
+    {
+      "filename": "lootintegrations_moog-2.2.jar",
+      "sha256": "1f5f25a8deaafbd82896dc0cd9f0de2d0ddddce06b7cb3f4f017635922b17ce2",
+      "optional": false
+    },
+    {
+      "filename": "lootintegrations_yungs-1.6.jar",
+      "sha256": "15e0b2b1a6e538e2e4f14c1fa9fd272e3ea45d74b0e95d50d3f707a7cef9b9be",
+      "optional": false
+    },
+    {
+      "filename": "lootr-forge-1.20-0.7.35.94.jar",
+      "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+      "optional": false
+    },
+    {
+      "filename": "lost_aether_content-1.20.1-1.2.3.jar",
+      "sha256": "699cc6fed1ddf8f46becb169f0ffc38acf4a3e93fcdf7f7cdf1ce28deff15505",
+      "optional": false
+    },
+    {
+      "filename": "MagnumTorch-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "fa9df7fad29f50da46d5852d0ad06a0215d910ad2050da64b0996342a4489c63",
+      "optional": false
+    },
+    {
+      "filename": "mapdistancefix-forge-1.1.1+mc1.20.1.jar",
+      "sha256": "f7ec5aa54e7b4ade155c0d361d03b023e7968bb41ca414f06a27169f0755122b",
+      "optional": false
+    },
+    {
+      "filename": "mediumcore-1.0.0.jar",
+      "sha256": "c277858a756fc813ace978e8b1a555682d6a387b95597ed84c21673b075693ef",
+      "optional": false
+    },
+    {
+      "filename": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
+      "optional": false
+    },
+    {
+      "filename": "memorysettings-1.20.1-6.0.jar",
+      "sha256": "f31deb3e524d5f9f2808af5c6374a7f932a6dda02b7e08640801cad12a9ea7ff",
+      "optional": false
+    },
+    {
+      "filename": "mezz_config-1.20.1-forge-0.6.11.jar",
+      "sha256": "4f0322ba8de6e313e85a6706b1a19953c332a69979166c101e5bf3ae8f7198c7",
+      "optional": false
+    },
+    {
+      "filename": "midnightlib-forge-1.9.2+1.20.1.jar",
+      "sha256": "19af8e16930380e0669cb457a7f591c9ecac131cf3d879cc77f0fd7afe41b849",
+      "optional": false
+    },
+    {
+      "filename": "MindfulDarkness-v8.0.3-1.20.1-Forge.jar",
+      "sha256": "8d178729d8199b17d70d48561b3a37e4d3a1d867455b156379d55bccd806d62d",
+      "optional": false
+    },
+    {
+      "filename": "miningspeedtooltips-forge-1.0.0-1.20.1.jar",
+      "sha256": "453faeea1b98c94b40f9185118a94421a25d84644a9a72fdeeb30e0880afa207",
+      "optional": false
+    },
+    {
+      "filename": "misctweaks-1.1.4+1.20.1.jar",
+      "sha256": "37867833458f9dfd5ac8da95df33e7b1fcc06e0c85f9a739967282c0e84713a0",
+      "optional": false
+    },
+    {
+      "filename": "missingmodschecker-forge-1.0.1-1.20.1.jar",
+      "sha256": "1dc1188f5321144299412937f3965990d518376790bd7285b9867acce618332e",
+      "optional": false
+    },
+    {
+      "filename": "mixintracereforged-forge-1.0.0-1.20.1.jar",
+      "sha256": "f3ea75ede08479db2b6424b4a3dbcb089908b6cc41c26b82525ea9db642fdcf8",
+      "optional": false
+    },
+    {
+      "filename": "modernfix-forge-5.27.91+mc1.20.1.jar",
+      "sha256": "b42fe87fd5ffa46f7db56c6cee01b08dea362baf4cc56a70db40d928773b5000",
+      "optional": false
+    },
+    {
+      "filename": "modpack-update-checker-1.20.1-forge-0.15.6.jar",
+      "sha256": "96613321ff78a6275d6f9a10cf87e31140332425add2da4c712b92a168b527ea",
+      "optional": false
+    },
+    {
+      "filename": "MoogsEndStructures-universal-1.20-2.1.0.jar",
+      "sha256": "6d5c7f2a8773b96d00d8292e08b00ca7d32f2503be5151cf4f59e1871f57394f",
+      "optional": false
+    },
+    {
+      "filename": "MoogsGlowUp-forge-1.20.1-2.3.0.jar",
+      "sha256": "276132026fcd81e9eaab96dcbc1d24a4a7cdf4ea55be042b3fc229c6682d1666",
+      "optional": false
+    },
+    {
+      "filename": "MoogsMissingVillages-universal-1.20-2.2.0.jar",
+      "sha256": "959701aef8efacb980740a9d580c5626f6ff23aa0e66978efe11ac7e397d9fce",
+      "optional": false
+    },
+    {
+      "filename": "MoogsNetherStructures-universal-1.20-3.1.0.jar",
+      "sha256": "19168ceebea1f0877fa2e5753a28e5324ccda7cc5d3ad60dbe5a50ecc9b19627",
+      "optional": false
+    },
+    {
+      "filename": "MoogsStructureLib-forge-1.20-3.4.2.jar",
+      "sha256": "e608ce2e206b5cca513ab1b79a5eba40237e65d910998118041277909d5488b9",
+      "optional": false
+    },
+    {
+      "filename": "MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+      "sha256": "94cbcbea535729eab2f33bfb7fe27428cb18a3d294ad117a71c263857226f1ee",
+      "optional": false
+    },
+    {
+      "filename": "moonlight-1.20-2.16.38B-forge.jar",
+      "sha256": "9d8c290258a11edc6788992aba055b46791329e8ade5f8f209f28ecda2bacbcf",
+      "optional": false
+    },
+    {
+      "filename": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "optional": false
+    },
+    {
+      "filename": "mowzies_cataclysm-1.2.1.jar",
+      "sha256": "04d46a8a926f200747d834de36764382646014166b672fca0e32703842531c3a",
+      "optional": false
+    },
+    {
+      "filename": "mowziesmobs-1.8.2.jar",
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+      "optional": false
+    },
+    {
+      "filename": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "sha256": "489bd70663a71f6c54c16de6d48a8e8778969bba40108a2b9b981c3c47138db2",
+      "optional": false
+    },
+    {
+      "filename": "nanny-1.0.6.jar",
+      "sha256": "77226828193cf243ad30199b00a8084db22ba5f2a6972965f153786df924b6c8",
+      "optional": false
+    },
+    {
+      "filename": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+      "optional": false
+    },
+    {
+      "filename": "NBTac-FORGE-1.20.1-2.1.jar",
+      "sha256": "61a05c38115f9846fd4273f52a0e918aea38932092885d830b52fab216bd5bb9",
+      "optional": false
+    },
+    {
+      "filename": "neruina-3.3.5+1.20.1-forge.jar",
+      "sha256": "e8b27f7817d8e3b7ee7b46a4fb1c8efc9acb1383f8c49ac3559a36d91ffbdf97",
+      "optional": false
+    },
+    {
+      "filename": "NetherChested-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "44c49244b9f3c01bd419d4909787c131c8cd892245f33e0fed55cbde10fda025",
+      "optional": false
+    },
+    {
+      "filename": "netherite_tweaks_luna-1.2.3-forge-1.20.1.jar",
+      "sha256": "96c00b389a732e3b30233679cbd2ab877d5c903be135290fa5c2f256bf4f4cd4",
+      "optional": false
+    },
+    {
+      "filename": "netherportalfix-forge-1.20-13.0.1.jar",
+      "sha256": "06f1354664aee53d4c32c83f76ed94bb72426a75b7e0eb8e415abfba3634cf4e",
+      "optional": false
+    },
+    {
+      "filename": "NightConfigFixes-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "31758906eda7d2a254e26a5d46315131fb81e46db55ee41910c29453bd60dd38",
+      "optional": false
+    },
+    {
+      "filename": "no-report-button-forge-1.5.0.jar",
+      "sha256": "9f6a4af984632c7a7a673907303c5d69bd3016634ed48b328aa30a24cd0c0416",
+      "optional": false
+    },
+    {
+      "filename": "NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+      "sha256": "1f6505721ce6a78ce46e662f65fc81646705f82f169e9b7565951d1965d51672",
+      "optional": false
+    },
+    {
+      "filename": "notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+      "sha256": "e32732b87c6e0cf5031959c5746d1d3e8125dd39a9ba98627a2d2599d4085fb0",
+      "optional": false
+    },
+    {
+      "filename": "oceansdelight-1.0.2-1.20.jar",
+      "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d",
+      "optional": false
+    },
+    {
+      "filename": "oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "optional": false
+    },
+    {
+      "filename": "oldcannons-1.0.3.5-FORGE-MC-1.20.1.jar",
+      "sha256": "9648842d797187db1b0a5959196d6d41f921029ac45fcbabb153ff6278cfd5ba",
+      "optional": false
+    },
+    {
+      "filename": "open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+      "sha256": "dc9bac197864da55a76fd84ac5c5a5789afffcf7ea15a3831a08e651b0691e7b",
+      "optional": false
+    },
+    {
+      "filename": "OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "43304f93366c8581b51c8d5198ebb2b1b726787c3aff5d280a4ef8971bdd0ea7",
+      "optional": false
+    },
+    {
+      "filename": "packanalytics-forge-1.0.4-1.20.1.jar",
+      "sha256": "5ac000a51b4ab04611a8276499a90f6e2962dc71e7899c61dd06812ccc35b5ed",
+      "optional": false
+    },
+    {
+      "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+      "optional": false
+    },
+    {
+      "filename": "particle_core-0.3.3+1.20.1+forge.jar",
+      "sha256": "bd4023e4618333f3e6020a7d6f4db3ae7e8fe41b39a43f47e6a1da4fbd80bc1b",
+      "optional": false
+    },
+    {
+      "filename": "ParticleEffects-1.6.0+1.20.1+forge.jar",
+      "sha256": "f05dbd509a39e75ed92a5b632949b9911f738ac2e4df7cfde6c14d1884f81223",
+      "optional": false
+    },
+    {
+      "filename": "passengersportalfix-forge-0.0.2.jar",
+      "sha256": "ea1388382dfc787931fbe38884fb44aa22bd9922aa3e7ba450581bf75cd50b26",
+      "optional": false
+    },
+    {
+      "filename": "Patchouli-1.20.1-85-FORGE.jar",
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+      "optional": false
+    },
+    {
+      "filename": "Paxi-1.20-Forge-4.0.jar",
+      "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a",
+      "optional": false
+    },
+    {
+      "filename": "pet_cemetery-1.20.1-2.0.0.jar",
+      "sha256": "a6d619eebc93976af85aef788978ab4f20f2b777e77c9925e348cdc6ebac5d38",
+      "optional": false
+    },
+    {
+      "filename": "PhilipsRuins1.20.1-5.7.jar",
+      "sha256": "5cdafaca61c34ad7e38aea13033fcb5e8cadc557226be4fbcc0743db2222fbe3",
+      "optional": false
+    },
+    {
+      "filename": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "b343d2068413d895deb45417f56d2c823fe07b173879c1b03575eebfc189011d",
+      "optional": false
+    },
+    {
+      "filename": "Ping-Wheel-1.12.1-forge-1.20.1.jar",
+      "sha256": "71692ad5d2b410ebcfbe3bb6bdf151c40ea75d012c75aff3c6c1a37abf9e8057",
+      "optional": false
+    },
+    {
+      "filename": "Platform-forge-1.20.1-1.4.2.jar",
+      "sha256": "90a8dbe620614f4be677e43071cfaf01bbad382ad3354088d6caaf182fca7166",
+      "optional": false
+    },
+    {
+      "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "optional": false
+    },
+    {
+      "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+      "optional": false
+    },
+    {
+      "filename": "polymorph-forge-0.49.10+1.20.1.jar",
+      "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f",
+      "optional": false
+    },
+    {
+      "filename": "puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+      "sha256": "29dfd2b641ac68ea7b508525596a4932bf8a1460980e3fc9b074d0ef3ada6690",
+      "optional": false
+    },
+    {
+      "filename": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+      "optional": false
+    },
+    {
+      "filename": "Quark-4.0-462.jar",
+      "sha256": "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478",
+      "optional": false
+    },
+    {
+      "filename": "Quest Kill Task-0.2.0+1.20.1-forge.jar",
+      "sha256": "a8e38b9655e9ae44895de3a58615bb42cf210655cd149f293b1a36df9b863556",
+      "optional": false
+    },
+    {
+      "filename": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+      "optional": false
+    },
+    {
+      "filename": "Raided-1.20.1-0.1.6.jar",
+      "sha256": "b1550da81e20c4a8456dfbf1c05bbb4ce068258a6440ae95fdb40a3fed12b95f",
+      "optional": false
+    },
+    {
+      "filename": "rebind_narrator-1.20.1-forge-2026.08.31.jar",
+      "sha256": "917d7452f5af7e0c10eb9f629f96cedd864d109bfc75779779804519774af6eb",
+      "optional": false
+    },
+    {
+      "filename": "recipeessentials-1.20.1-4.7.jar",
+      "sha256": "1af8b5eba311c2913643a3ca4e79f643c317e948d6ddfc16e31fec86ec679b80",
+      "optional": false
+    },
+    {
+      "filename": "redirected-forge-1.0.0-1.20.1.jar",
+      "sha256": "f8968454baec53f196404fc8b01b79bd9749da35c031575babe091f2a7241e88",
+      "optional": false
+    },
+    {
+      "filename": "reintegrated_chipped-1.0.0.jar",
+      "sha256": "45600bf76016d71c31235d3bba8288c993def6776f8944dc8adc7d8684088285",
+      "optional": false
+    },
+    {
+      "filename": "repurposed_structures-7.1.25+1.20.1-forge.jar",
+      "sha256": "e252a6a5682ba9d2b362d81a429f7700bf79c7914adc51065af73cac9a581fcb",
+      "optional": false
+    },
+    {
+      "filename": "reset_controls_confirmation-forge-1.0.0-1.20.1.jar",
+      "sha256": "942211afb5cd3589a8442a540b496821980258e4d6d6dfac2e1a7f4af887abc6",
+      "optional": false
+    },
+    {
+      "filename": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+      "optional": false
+    },
+    {
+      "filename": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "optional": false
+    },
+    {
+      "filename": "ResourcePackOverrides-v8.0.3-1.20.1-Forge.jar",
+      "sha256": "fb4fa22fdc88524c93ced408a4913283e4fc07349e9ebae3dd5ea9f7599e66f6",
+      "optional": false
+    },
+    {
+      "filename": "revampedwolf-1.20.1-6.1.0.jar",
+      "sha256": "208ae4b0616af421475018df58cb01a0037ea1e03152b664aa649863cc27ad34",
+      "optional": false
+    },
+    {
+      "filename": "sawmill-1.20-1.4.11.jar",
+      "sha256": "0ab72abd82dd8a3223040e1c4b900f877967bf838ef856c081338c07c909c51e",
+      "optional": false
+    },
+    {
+      "filename": "Searchables-forge-1.20.1-1.0.3.jar",
+      "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576",
+      "optional": false
+    },
+    {
+      "filename": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "sha256": "650c35858d335d45adea5445ffaed25ccd433f5cbfe4936ac2694b250177b674",
+      "optional": false
+    },
+    {
+      "filename": "ServerBrowser-1.20.1-FORGE-1.3.3.jar",
+      "sha256": "ee4bbbc1d97d0ea6be69971b20b17e84a383669819f2744c59ef504ce3bff71c",
+      "optional": false
+    },
+    {
+      "filename": "shieldexp-forge-1.20.1-1.3.7.jar",
+      "sha256": "200d52e20c0eaf059d6975df6d428760755d883709e7c5896ce2ce00807db40d",
+      "optional": false
+    },
+    {
+      "filename": "shippy_ships-201.25.1-FORGE.jar",
+      "sha256": "11592d47c6c8c0c0f043d54becced24c3d301033b4e641b14b35faf901f33f31",
+      "optional": false
+    },
+    {
+      "filename": "simple_snowy_fix-forge-1.19-1.20.1-2.1.5.jar",
+      "sha256": "0a4ae6ddefd35194939d84d31e5d9e313c873c762904c457c14ea54538ef0633",
+      "optional": false
+    },
+    {
+      "filename": "SimpleDiscordRichPresence-forge-4.0.3-build.40+mc1.20.1.jar",
+      "sha256": "15dd4d346be150939ffe35d534a9eabfe3078f1499dc2d2d81154462f725e9eb",
+      "optional": false
+    },
+    {
+      "filename": "SimpleStorageNetwork-1.20.1-1.13.2.jar",
+      "sha256": "1db6f5595e5edc255db6800de9e0e1aa8e01e10d79d1784d549d70eb2cf53012",
+      "optional": false
+    },
+    {
+      "filename": "SkeletonAIFix-v20.1.1-1.20.1-Forge.jar",
+      "sha256": "d5ded350419f22c696287f34b826d8ac586102e284f2c01becf3436e6650ee29",
+      "optional": false
+    },
+    {
+      "filename": "skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+      "sha256": "df839af815c55fff84136136bc02868d93771f4a7fcbbf9a9f9d0e04c0d29904",
+      "optional": false
+    },
+    {
+      "filename": "smarterfarmers-1.20-2.1.2.jar",
+      "sha256": "9ee74cd1cd339529bbc15b1c2eef1a89094fa76678e04939f45477bf15d6e58a",
+      "optional": false
+    },
+    {
+      "filename": "smoothchunk-1.20.1-4.4.jar",
+      "sha256": "3230102253dac2d3d433c438071b0a55fd61e00e326e3dbf7f5bb49c88b2b111",
+      "optional": false
+    },
+    {
+      "filename": "smoothmovement-1.20.1-3.0.jar",
+      "sha256": "f508223c32bb45bfaedb44d3cc7a242c4aeaf440a8902ae083d968b19c076147",
+      "optional": false
+    },
+    {
+      "filename": "SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+      "sha256": "969b0e396dc1d5f2fd3783b3638fc49230fe143ea5329584b27e558a77a20dac",
+      "optional": false
+    },
+    {
+      "filename": "snowundertrees-1.20.1-1.4.12.jar",
+      "sha256": "5c310b07efe17072d4bd87b85a4d11b086af6d4c30217936033954e6087c4f09",
+      "optional": false
+    },
+    {
+      "filename": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
+      "optional": false
+    },
+    {
+      "filename": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415",
+      "optional": false
+    },
+    {
+      "filename": "soulfulnether-1.0.2.jar",
+      "sha256": "6406ac92070b3a4543fb2491ac3703deb028f3fad5711cc9ce133a32e648bfd0",
+      "optional": false
+    },
+    {
+      "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha256": "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c",
+      "optional": false
+    },
+    {
+      "filename": "spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+      "optional": false
+    },
+    {
+      "filename": "sparsestructures-forge-1.20.1-3.0.jar",
+      "sha256": "7cdd38cf72aa764cccc98c8626b434f05a488a23a1339c2b0a0de6a7edec5435",
+      "optional": false
+    },
+    {
+      "filename": "spawnersplus-4.3.3-1.20.1.jar",
+      "sha256": "628100c0132efbdf546bb309b38b67987a68e0c1606807f2247d08acfb974c0f",
+      "optional": false
+    },
+    {
+      "filename": "stalwart-dungeons-1.20.1-1.2.8.jar",
+      "sha256": "c0b967220e751629da248151a30d8d21f9cf3afc6c92da0aa8bd838a05f8fd7a",
+      "optional": false
+    },
+    {
+      "filename": "Stoneworks-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "8ff200d70cedec7c94bfadd911e02e19589d59cf84289ca6fee9b32db71e1d24",
+      "optional": false
+    },
+    {
+      "filename": "Stony Cliffs FML v1.1.2.jar",
+      "sha256": "f07a2db60d1e3dea51bd640fae23277df64239a09b45e919be0a47a31bec72c3",
+      "optional": false
+    },
+    {
+      "filename": "stop_rendering-forge-1.0.3.jar",
+      "sha256": "e8815eef012a889f29523180b0443c762070685a0da45754e1fac9b0950c189e",
+      "optional": false
+    },
+    {
+      "filename": "Structory_1.20.x_v1.3.5.jar",
+      "sha256": "43f4b4b88bb9caa1114928a93e787335e56171b5233a545bf2f4da1ce9fe943b",
+      "optional": false
+    },
+    {
+      "filename": "Structory_Towers_1.20.x_v1.0.7.jar",
+      "sha256": "74aa182524af55e172d7bfcf828dd1c1a3259a304980e7a94fbfbf1f0d9fac0c",
+      "optional": false
+    },
+    {
+      "filename": "structure_gel-1.20.1-2.16.2.jar",
+      "sha256": "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e",
+      "optional": false
+    },
+    {
+      "filename": "structure_layout_optimizer-forge-1.0.11.jar",
+      "sha256": "14bfc4b1e82ea24118402fccd90dffde45fa6d9e2238bfaa19a43b3fb88ee49c",
+      "optional": false
+    },
+    {
+      "filename": "structureessentials-1.20.1-5.1.jar",
+      "sha256": "e6a027c600378f26ead8f8299ebf3c64dace6565c758300a4d0b8599ad6974af",
+      "optional": false
+    },
+    {
+      "filename": "StylishEffects-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "73d63efd06519bf48e3852ae4a7686f5b2dd1a600eb1aec3947d47d16c1f0304",
+      "optional": false
+    },
+    {
+      "filename": "SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+      "sha256": "55d3d5531cb50fc33c0e041428b507cbbc92e106a23db2c4ad0b1825f9a82683",
+      "optional": false
+    },
+    {
+      "filename": "supplementaries-1.20-3.1.44-forge.jar",
+      "sha256": "13c07f2b290f9f3dc8fcab8287ad699b0af16974291ad43c7cc95f8cf235a90b",
+      "optional": false
+    },
+    {
+      "filename": "suppsquared-1.20-1.1.29.jar",
+      "sha256": "a972bcd468df4151d26bdfe5602e6e16fbd22efa23ba222e136d8b90c533d6bd",
+      "optional": false
+    },
+    {
+      "filename": "takesapillage-1.0.3-1.20.1.jar",
+      "sha256": "b8ebc7ea467637dc918ffa9c8eaa273f8723e6e81be93cf5f69618f8072baa11",
+      "optional": false
+    },
+    {
+      "filename": "temporalapi-1.6.7.jar",
+      "sha256": "4d75401d454b77a2383bf8a7e8373af873d9ef6751e0f9f44f46451ab08dceb9",
+      "optional": false
+    },
+    {
+      "filename": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "optional": false
+    },
+    {
+      "filename": "the-conjurer-1.20.1-1.1.6.jar",
+      "sha256": "13116af840e2c2a734d36cbd475bdbaf6ee3a26ff7653ea6641667a8ff937480",
+      "optional": false
+    },
+    {
+      "filename": "tidal-towns-2.0.jar",
+      "sha256": "349ab80789a83bca9dd9fc1d9f9244962b808ff358a27eba465fe93a081d35a4",
+      "optional": false
+    },
+    {
+      "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "sha256": "9c8115af7109579da990249fdd67b38323a45be70f8a3a962b61da69c7021984",
+      "optional": false
+    },
+    {
+      "filename": "TradingPost-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "6d91dd57bd388f6f99b6aed60f1590727c11955496e029d79fa7a07a94d33649",
+      "optional": false
+    },
+    {
+      "filename": "transparent-forge-8.0.1+1.20.1.jar",
+      "sha256": "5395fbe149a8e2f56e51fbfde69a2121cc3a2f76b5159b796069fe89d5a88a25",
+      "optional": false
+    },
+    {
+      "filename": "Twigs-1.20.1-3.1.0.jar",
+      "sha256": "5adc1265827dcc0534940523a57366e9d58ba72800021b667469e02d48cf6640",
+      "optional": false
+    },
+    {
+      "filename": "TwilightCaveFix-1.0.0.jar",
+      "sha256": "0e2d745bb1a6fdede11db1622ba36f4a101ab7d98d068e777d7a75e063141fb0",
+      "optional": false
+    },
+    {
+      "filename": "twilightdelight-2.2.8.jar",
+      "sha256": "9d8f2d2e4d3f7749d3c2bb1c8564bd2a8c0638f9ade27b660c3b91dcc4a95557",
+      "optional": false
+    },
+    {
+      "filename": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+      "optional": false
+    },
+    {
+      "filename": "txnilib-forge-1.0.24-1.20.1.jar",
+      "sha256": "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e",
+      "optional": false
+    },
+    {
+      "filename": "umbral_skies-1.3.jar",
+      "sha256": "fe8e074cf37b3e192f5bc62aada17f89d92caaa1d3946c695ffc26f2d3b67e1c",
+      "optional": false
+    },
+    {
+      "filename": "underlay-1.0.5-forge-mc1.20.1.jar",
+      "sha256": "0edd19354ac6b366dbd11cfc7c053cc0c84ee5d4487aba37d90e5098ad0c4a11",
+      "optional": false
+    },
+    {
+      "filename": "v_slab_compat-1.20-2.5.jar",
+      "sha256": "e1f550bc8b23198c4853552c2302ee7153479ac9887d284f4342626727afc837",
+      "optional": false
+    },
+    {
+      "filename": "VanillaBackport-forge-1.20.1-1.2.2.jar",
+      "sha256": "d009a371a86a2d0cd48a64739035213ab24e35ad67e0fa0b7b46550b930bffb5",
+      "optional": false
+    },
+    {
+      "filename": "vanillin-forge-1.20.1-1.1.3.jar",
+      "sha256": "e2c5c712c6e41d71e2184b40914504914abb56826a4e8371bb1b929ee9482164",
+      "optional": false
+    },
+    {
+      "filename": "vb-compat-2.3-1.20.1.jar",
+      "sha256": "84c57a825c114ae172f387c9a7d74488fe92cb7f6e095f7f68bed3ab9270341d",
+      "optional": false
+    },
+    {
+      "filename": "veinmining-forge-1.5.0+1.20.1.jar",
+      "sha256": "0863db13b3e13ec5fd077df1b64c21ab7637048880713c859246a6e1d7144460",
+      "optional": false
+    },
+    {
+      "filename": "villagernames-1.20.1-8.9.jar",
+      "sha256": "28a95dd6a81cf6d94afb77a6561b9a6ebb0bb85336961d7c5e2d90e7c0abca73",
+      "optional": false
+    },
+    {
+      "filename": "villagesandpillages-forge-2.0.0+mc1.20.1.jar",
+      "sha256": "76891f3a71032e255fd619ee3b42fa3efc3334a66bf7268fc540a10bf62e5b63",
+      "optional": false
+    },
+    {
+      "filename": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "915f226fa14ce274879487dd14f38af5c57e1a9ada85099501134c4c8a03897a",
+      "optional": false
+    },
+    {
+      "filename": "voicechat-forge-1.20.1-2.6.24.jar",
+      "sha256": "27836959ce2d5b6879cb9dc2b9a698fa7434c8641e46290e98fd8641b732dc4a",
+      "optional": false
+    },
+    {
+      "filename": "voidtotem-forge-1.20-3.0.1.jar",
+      "sha256": "6578e2f4322c7bf0ede69f118d6f601481e1e319ef790b097be8e724b9391947",
+      "optional": false
+    },
+    {
+      "filename": "wakes-1.20.1-Forge-1.4.1.jar",
+      "sha256": "37fd9c1a18b92d322ca79bda97b486c760e7a27bf46ba3d74506ec2a817bae52",
+      "optional": false
+    },
+    {
+      "filename": "watut-forge-1.20.1-1.2.3.jar",
+      "sha256": "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e",
+      "optional": false
+    },
+    {
+      "filename": "waystones-forge-1.20.1-14.1.21.jar",
+      "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+      "optional": false
+    },
+    {
+      "filename": "whatareyouvotingfor2023-1.20.1-1.2.5.jar",
+      "sha256": "4ebba7fb7dfd486119b16bdd9ad2fe511235a0e2d8bfa81ce3d8994d971f011c",
+      "optional": false
+    },
+    {
+      "filename": "wither_spawn_fix-1.0.0.jar",
+      "sha256": "53458a6cc0e42ce95cdc7c37550bd7ec061d1b91a2d2a02ea92c33096eb181e0",
+      "optional": false
+    },
+    {
+      "filename": "world-host-0.5.2+1.20.1-forge.jar",
+      "sha256": "c8d64ebf2656e351ff1d76d90e4559d4195696d04db406fa8fb7776c51ddb4a2",
+      "optional": false
+    },
+    {
+      "filename": "worldplaytime-1.2.3-1.20.x-FORGE.jar",
+      "sha256": "1b05cc85731f3a84afda989f8af791e112b10d9e047d7be4c2377583ecf225e5",
+      "optional": false
+    },
+    {
+      "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+      "optional": false
+    },
+    {
+      "filename": "XaeroPlus-2.37.2+forge-1.20.1-WM1.47.0-MM26.6.0.jar",
+      "sha256": "ad160bc00afd1e6b96cfb12aa4145701aac261d429d01f73ea36ac3c08ef76d1",
+      "optional": false
+    },
+    {
+      "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+      "optional": false
+    },
+    {
+      "filename": "xenon-0.3.31+mc1.20.1.jar",
+      "sha256": "1ad6300ae3b586b031846c204a126c21d94c6b07fbb19dfea9b50db2c6bf6b41",
+      "optional": false
+    },
+    {
+      "filename": "xptome-1.20.1-2.2.1.jar",
+      "sha256": "5928265b95ddf073834560c6cc3a0ca997c8d2eec134a1d7fd4f1451e92a79d9",
+      "optional": false
+    },
+    {
+      "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
+      "optional": false
+    },
+    {
+      "filename": "youre-in-grave-danger-forge-1.20.1-2.0.23.jar",
+      "sha256": "b49e5055fbab62d42e4bf89e2747746007f0b5748499f1552fe8ecac93361cbc",
+      "optional": false
+    },
+    {
+      "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+      "sha256": "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+      "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+      "sha256": "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+      "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+      "optional": false
+    },
+    {
+      "filename": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "sha256": "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71",
+      "optional": false
+    },
+    {
+      "filename": "YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+      "sha256": "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42",
+      "optional": false
+    },
+    {
+      "filename": "YungsMenuTweaks-1.20.1-Forge-1.0.2.jar",
+      "sha256": "aea6b2a1580029f376ee06025be6fe280cd1bcfa8b91199319d94e19528753f0",
+      "optional": false
+    },
+    {
+      "filename": "Zeta-1.0-31.jar",
+      "sha256": "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e",
+      "optional": false
+    }
+  ],
+  "remove": [
+    {
+      "filename": "BHMenu-Forge-1.20.1-2.4.4.jar",
+      "sha256": "269ef39031ab6d634fbcb21d5b909fa3a0c7cab4aca410fd073f4f73fa0560b6",
+      "ids": [
+        "bhmenu"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "biomemusic-1.20.1-4.1.jar",
+      "sha256": "1d50f24a5a8bed06434d42e2920c648b6a7915321512bc1ae0d526edef7749f8",
+      "ids": [
+        "biomemusic"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "sha256": "3213b0a5ae3b487360bc2cafd036a11f35c4e1465122e18e218968c0771ddc42",
+      "ids": [
+        "drippyloadingscreen"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "entity_model_features-3.3.12-1.20.1-forge.jar",
+      "sha256": "d7caedcb7c848d605a9f075c71e0d13ad5194326e55a6f45a50a97a3d8d87920",
+      "ids": [
+        "entity_model_features"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "entity_texture_features-7.2.7-1.20.1-forge.jar",
+      "sha256": "9a1a335b50026c1a2770254cd5f89f2f5c85f35a0a8ffeb1de9663c8b356c588",
+      "ids": [
+        "entity_texture_features"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "fancymenu_forge_3.9.14_MC_1.20.1.jar",
+      "sha256": "2d14bc9b0cb32e5e3f2f9661add8a78762f2b29df3fbb6db7412675786e76f16",
+      "ids": [
+        "fancymenu"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+      "sha256": "e32732b87c6e0cf5031959c5746d1d3e8125dd39a9ba98627a2d2599d4085fb0",
+      "ids": [
+        "notenoughanimations"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "ParticleEffects-1.6.0+1.20.1+forge.jar",
+      "sha256": "f05dbd509a39e75ed92a5b632949b9911f738ac2e4df7cfde6c14d1884f81223",
+      "ids": [
+        "particle_effects"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+      "sha256": "df839af815c55fff84136136bc02868d93771f4a7fcbbf9a9f9d0e04c0d29904",
+      "ids": [
+        "skinlayers3d"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha256": "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c",
+      "ids": [
+        "sound_physics_remastered"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+      "sha256": "55d3d5531cb50fc33c0e041428b507cbbc92e106a23db2c4ad0b1825f9a82683",
+      "ids": [
+        "subtle_effects"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "wakes-1.20.1-Forge-1.4.1.jar",
+      "sha256": "37fd9c1a18b92d322ca79bda97b486c760e7a27bf46ba3d74506ec2a817bae52",
+      "ids": [
+        "wakes"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "watut-forge-1.20.1-1.2.3.jar",
+      "sha256": "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e",
+      "ids": [
+        "watut"
+      ],
+      "optional": false
+    },
+    {
+      "filename": "AdventurePlus-Arachnid-Fix-0.1.2-experimental.jar",
+      "sha256": "050f7f3ec1007f29324ade02f42f2c9b8d52f01185c58e362b5e433cd8ce5be9",
+      "optional": true
+    },
+    {
+      "filename": "ARACHNID-2.0.0.jar",
+      "sha256": "45b2e0afe17cb31b21f9788383a76f8a687a313107ab811b03e58f784d59b2a2",
+      "optional": false
+    }
+  ],
+  "downloads": [
+    {
+      "filename": "sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/TZ9P1WZp/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+      "sha256": "54f50cc6ed0e31a59a4e7f1f95b0037a2be25594a4cd85bbec39c2e3564a3afc",
+      "sha512": "d61735ff888fd2b99e5ab6ea86bff5e30a44544794955e545dfe316c9aabb2e1bd7f21552dd4d173b53a2ca85aba401730d6e8cc5a39d41afbdabd9578ccdf22",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "bundled": false
+    },
+    {
+      "filename": "sophisticatedcore-1.20.1-1.5.53.2562.jar",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/YfE7Eymi/sophisticatedcore-1.20.1-1.5.53.2562.jar",
+      "sha256": "55cb6271239714a5a905096c5a97cdc1115cfa5415aea3600d2bbcb1b296ec70",
+      "sha512": "cdbd4ea161c937372602aeeb01528536f7767a5317fec192a881de6844ef4a033e7d09fda29748a60b7bc0fe49711c4568d1ed3ac66d31cf22e5ebd370ed27df",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "bundled": false
+    },
+    {
+      "filename": "trashslot-forge-1.20.1-15.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/r0K8IYd7/trashslot-forge-1.20.1-15.1.5.jar",
+      "sha256": "24836ac5f005e0c9fa5acd05fa362bb37c2ce3f4f646f8075b11b00ed1616fab",
+      "sha512": "ce2ca0171e87eebe2d048202bfaa634537dabe96b16836f8025c1f48a8509aa2ae4494e00eddab794399c630d052530982507e269b12be12282a1d017f69b2cf",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "bundled": false
+    }
+  ],
+  "fix": {
+    "filename": "AdventurePlus-Arachnid-Fix-0.2.0-experimental.jar",
+    "sha256": "166b492dea8ab398861ea800d9d319b4c62225c61a111e56cf9607d1e728764d",
+    "license": "MIT",
+    "bundled": true
+  },
+  "arachnid": {
+    "filename": "arachnid-2.5.1.jar",
+    "sha256": "22733e5ae0feb157fb0bfba6ad312a6e9ffe9e1b23319fd44bee3758c74b09d1",
+    "officialAPIHashCompared": false,
+    "waiver": "Breno authorized official website download without API hash comparison.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/arachnid/files/10531087",
+    "license": "All Rights Reserved",
+    "bundled": false
+  },
+  "target": [
+    {
+      "filename": "abridged-2.0.0-forge-1.20.1.jar",
+      "sha256": "d64f9c5d70aa808771770cc7b7f4490f225e646db3c81ae0080cbc6b4a5429af"
+    },
+    {
+      "filename": "adorabuild-structures-2.8.0-forge-1.20.1.jar",
+      "sha256": "4ebc4106aded863ea783d181731743ee99b7fce046deb6da8338731bc7337500"
+    },
+    {
+      "filename": "advancednetherite-forge-2.1.3-1.20.1.jar",
+      "sha256": "ed5098d62b7af9205b2b326a96fd8c02c99a77c6a35dad641a7ecfaaccaa66ff"
+    },
+    {
+      "filename": "AdventurePlus-Arachnid-Fix-0.2.0-experimental.jar",
+      "sha256": "166b492dea8ab398861ea800d9d319b4c62225c61a111e56cf9607d1e728764d"
+    },
+    {
+      "filename": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+      "sha256": "a47f09316c4eedd90776d8fbe59a2fbcf9c9995c9408975590a4996769b704d5"
+    },
+    {
+      "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+      "sha256": "5cb64ab1f27e78e8338fe67f9c766578904aad9bc1f8bcc90f306ea52aea3fc5"
+    },
+    {
+      "filename": "aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "sha256": "cd5103e67618d3876be3afe08e6ef101ddbffe9d4ec6e4df5f6c5987fd48d59e"
+    },
+    {
+      "filename": "aether-ruined-portal-3.0.jar",
+      "sha256": "4d4d72681558a4a0bc68eae68b281c53b6515c1551c32e37846de66964c2aa33"
+    },
+    {
+      "filename": "aether_delight_1.0.0_forge_1.20.1.jar",
+      "sha256": "831d16ff6026f331d49b816d4f4f8e63e4c8e93040985791df30c5f6376b3c04"
+    },
+    {
+      "filename": "aether_emissivity-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "9621c9156f91c77a94dbefa45cc77c89c9ce7983489a3abf5953bbd09db03fc8"
+    },
+    {
+      "filename": "aether_enhanced_extinguishing-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "b25e34e47ae339fb02b286b639828ff475fc6481e0da44771a9a3ce123fc633a"
+    },
+    {
+      "filename": "aether_overworld_ores-1.20.1-1.0.2-neoforge.jar",
+      "sha256": "93dd8f7d27d66560a3aa26f00afeaef87b23bad3665c1b8ad5b0b854406aa555"
+    },
+    {
+      "filename": "aether_protect_your_moa-1.20.1-1.0.0-neoforge.jar",
+      "sha256": "b54c130840f7d7c80bfc159b577baec1f181a392bee4d34f663dc926c757d830"
+    },
+    {
+      "filename": "aether_treasure_reforging-1.20.1-1.0.1-neoforge.jar",
+      "sha256": "26221d087c0b1db24b56a3f7f556ff2aad86a5e6b56380a313fa42ef4e816344"
+    },
+    {
+      "filename": "AetherVillages-1.20.1-1.0.7-forge.jar",
+      "sha256": "9fb12bd7cc5326ac9381ca96fe4efa5afddf4d15e4f37538ebe6f689639ee59b"
+    },
+    {
+      "filename": "alexsmobs-1.22.9.jar",
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c"
+    },
+    {
+      "filename": "alltheleaks-1.1.4+1.20.1-forge.jar",
+      "sha256": "fb72063a7d17df97740d24355444ef2f95eab97728e1256c639bb432c61b7716"
+    },
+    {
+      "filename": "alternate_current-mc1.20-1.7.0.jar",
+      "sha256": "9dfa5365ef170323612d6ada820b7cac12e05135f00f16d0f627488426f59565"
+    },
+    {
+      "filename": "amendments-1.20-2.2.6.jar",
+      "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917"
+    },
+    {
+      "filename": "another_furniture-forge-1.20.1-3.0.4.jar",
+      "sha256": "421074f4dbb3fd8a5446c03378be70f14bd95feb56b8de7f992b89a5851a8c6d"
+    },
+    {
+      "filename": "arachnid-2.5.1.jar",
+      "sha256": "22733e5ae0feb157fb0bfba6ad312a6e9ffe9e1b23319fd44bee3758c74b09d1"
+    },
+    {
+      "filename": "architectury-9.2.14-forge.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+    },
+    {
+      "filename": "ascended_quark-1.20.1-1.1.6.jar",
+      "sha256": "f161a46c10f3fb2bb5fd39034763f0d59525de4641f57bac4718026057218f99"
+    },
+    {
+      "filename": "ash_api-forge-3.0.2+1.20.1.jar",
+      "sha256": "870944c83bf567f2b838c159632e825c44b9a30efe82934b349d165adc73d935"
+    },
+    {
+      "filename": "athena-forge-1.20.1-3.1.2.jar",
+      "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab"
+    },
+    {
+      "filename": "Audio Improvements v2.0.1 (Forge 1.20.1).jar",
+      "sha256": "20d0a16c7fdb3c837081c4003f9de9879fc17dd7cc6768ab3892ca0c7f8c4fd8"
+    },
+    {
+      "filename": "AutochefsDelight-1.20.1-Forge-1.0.7.jar",
+      "sha256": "bbdafbe6533a84bc690ad7ad1be8d9584861b9c00c9f8579de782f4e61d51cbe"
+    },
+    {
+      "filename": "azurelib-neo-1.20.1-3.2.7.jar",
+      "sha256": "5853ba747daded84f48aff52ca8d5f85011fce3d10943c81fd4d146ca2a6a704"
+    },
+    {
+      "filename": "BadOptimizations-2.4.1-1.20.1.jar",
+      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8"
+    },
+    {
+      "filename": "baguettelib-1.20.1-Forge-2.0.7.jar",
+      "sha256": "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b"
+    },
+    {
+      "filename": "balm-forge-1.20.1-7.3.44.jar",
+      "sha256": "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3"
+    },
+    {
+      "filename": "BarteringStation-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "b9b3606522e1242364773bcb5a68fa241699cfbebda23d9d976ac671b91e8e59"
+    },
+    {
+      "filename": "bclib-3.0.14.jar",
+      "sha256": "391fa2a8d7e369b088c66d1f230c3951e1d83f19d60555b2efea5394d8bcfc51"
+    },
+    {
+      "filename": "BeeFix-1.20-1.0.7.jar",
+      "sha256": "5fa50cfbd0ee3d0472ba8e9162d40e9556ea930a6bbcf93de2ab751365b58566"
+    },
+    {
+      "filename": "better-end-4.0.11.jar",
+      "sha256": "285feee4a2602ac66f7b4d92f0d972ac872aec513c2b61a8f6f447ca3dc08420"
+    },
+    {
+      "filename": "better-nether-9.0.10.jar",
+      "sha256": "a516b6be2576292639ee21c495be6cae3a9e3c5e9c84c6fbab092895c314fe64"
+    },
+    {
+      "filename": "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+      "sha256": "21bb5d5541f740851d0f7cc5116708a58335acf5e76eb41209568523ff152a56"
+    },
+    {
+      "filename": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+      "sha256": "71ecffc7c33ae896d9299f392db11bd50027c2dcbd8b16593fa6b6a6a4018502"
+    },
+    {
+      "filename": "betterend-crashed-ships-1.0.0.jar",
+      "sha256": "de226bf3ca48f9907fac842c6c4805ece44f92951761b6c3c13b20fa786b7ac3"
+    },
+    {
+      "filename": "BetterModsButton-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "e1e9beeaf1385a42df43b4dca28af8e722ba4c83c8d9ff40823d1374a347fe77"
+    },
+    {
+      "filename": "betterworldloading20-1.0.jar",
+      "sha256": "47602c3616381d6d931dc89063cdd2232bea74b9391f128dcce061708a4c2eab"
+    },
+    {
+      "filename": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+      "sha256": "330f482487ac3135557b6e898d7e1ae5330321e9cfd5ba63e13a16cf2e8d8b98"
+    },
+    {
+      "filename": "blended-compat-1.1.2.jar",
+      "sha256": "33d71a2b1ddfa7cffc7c1d5a683b8f73d5e7ef6f665c0937dc1ee97992e81ab9"
+    },
+    {
+      "filename": "blossom.jar",
+      "sha256": "3efdc9164f3bed6756bcc40fd14f087784ce4ad600445116f1f286008765425a"
+    },
+    {
+      "filename": "blue_skies-1.20.1-1.3.31.jar",
+      "sha256": "dda5351a7d75f8074e9878912140fd5ab2fe4e74d7678d4f9c52c0b86bce9748"
+    },
+    {
+      "filename": "blueprint-1.20.1-7.1.5.jar",
+      "sha256": "ab6782901ffb7b08b86325897fb3a2194e0fb1a346af316d74707101c36afb9f"
+    },
+    {
+      "filename": "blueprintfix-forge-1.0.0-1.20.1.jar",
+      "sha256": "0da61bb0a3a2c20828a80b8a7fe28f705c444d0fefcfec4f9527d4dd0f13f4c2"
+    },
+    {
+      "filename": "bmcpalegardenpatcher-0.2.0.jar",
+      "sha256": "91f9d1381e94758582172125e68bc6ad71c6b729ec0fe74ffd6478b96bb925f6"
+    },
+    {
+      "filename": "boatload-1.20.1-5.0.1.jar",
+      "sha256": "54bfd2f1d3bd447f100ab1676f4489e7996c7c2ba1613a91967955160cc75beb"
+    },
+    {
+      "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+    },
+    {
+      "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+      "sha256": "ba171d8cf146faa138563b4b7114742e1589fc444fce7503a1779eb80a8a4765"
+    },
+    {
+      "filename": "bygonenether-1.3.2-1.20.x.jar",
+      "sha256": "6518399a2bf81f85488571203a2f3589a0aac976fd0c34364489b7c356000bad"
+    },
+    {
+      "filename": "caelus-forge-3.2.0+1.20.1.jar",
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+    },
+    {
+      "filename": "carryon-forge-1.20.1-2.1.2.7.jar",
+      "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613"
+    },
+    {
+      "filename": "cataclysmfortresses-1.20.1-Forge.jar",
+      "sha256": "92d6cc2811d51f375e4f751928145edc35222ad6833a3c49e5a9923a4e5cf79a"
+    },
+    {
+      "filename": "certain_questing_additions-forge-1.2.0.3+mc1.20.1.jar",
+      "sha256": "4697ebdb4153447e5b98b7adbc4d1c5cdd7c5ff2030196b3b02b06c281f4dae8"
+    },
+    {
+      "filename": "cerulean-forge-1.0.0-1.20.1.jar",
+      "sha256": "bb32352699823db6e37a3cc2fddbfecc1ae64bbbf2a0d0b422d9497f8760a0e9"
+    },
+    {
+      "filename": "charmofundying-forge-6.5.0+1.20.1.jar",
+      "sha256": "9e0dc303fe2b96db0707487bff0e1cb1173d4e54367364130655c25f2c219f2f"
+    },
+    {
+      "filename": "chat_heads-0.15.7-forge-1.20.jar",
+      "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7"
+    },
+    {
+      "filename": "chefs-delight-1.0.5-forge-1.20.1.jar",
+      "sha256": "18742969bb3efdc2ed67bb8b5915453a38c9b7a477abce38afa915729a76723f"
+    },
+    {
+      "filename": "cherishedworlds-forge-6.1.7+1.20.1.jar",
+      "sha256": "d9717f9a57562784b704764c2b040f14db68f12ef3fa17f66e4a02346f37dddd"
+    },
+    {
+      "filename": "chipped-forge-1.20.1-3.0.7.jar",
+      "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63"
+    },
+    {
+      "filename": "chunkactivitytracker-forge-1.0.1-1.20.1.jar",
+      "sha256": "e681353e3eb7614bfeea83a0ac474bdd80cb0be39394719fa43c668f7c81ef35"
+    },
+    {
+      "filename": "chunksending-1.20.1-4.1.jar",
+      "sha256": "20d958f89aa000bf5b931ad6e61953e675184ede3820f3a3ec28082e8c479636"
+    },
+    {
+      "filename": "Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+    },
+    {
+      "filename": "citadel-2.6.3-1.20.1.jar",
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+    },
+    {
+      "filename": "citresewn-1.20.1-5.jar",
+      "sha256": "b7fdf42262e9be2dd599386128ed0383d339dd4b585eea0f73f5bde5f0de5832"
+    },
+    {
+      "filename": "clientcrafting-1.20.1-2.1.jar",
+      "sha256": "2d2c37816343d390f02235086095a10a9a56949fd4346da39c1fca301d32a51f"
+    },
+    {
+      "filename": "clientsort-forge-3.82.2+1.20.1.jar",
+      "sha256": "13c4b669049ac929ea597813d6920845da9d00f4f22c8a0d4027b314d3401b8d"
+    },
+    {
+      "filename": "ClimateRivers-v20.1.0-1.20.1-Forge.jar",
+      "sha256": "4b3278657aa3f4a26def9b091807945a6c0744d2d7a07db0d788a5fb638dacb0"
+    },
+    {
+      "filename": "cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+    },
+    {
+      "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
+    },
+    {
+      "filename": "collective-1.20.1-8.82.jar",
+      "sha256": "3b1b77711ca05d36d8e08c0af7ca844443af1729c4f0ab78d4cb4351d85d9b9e"
+    },
+    {
+      "filename": "colorwheel-forge-1.3.2-mc1.20.1.jar",
+      "sha256": "a6c949775f1d51414bbeaee6330a1a4a783829c4fc628a08f417f064b77492d4"
+    },
+    {
+      "filename": "comforts-forge-6.4.0+1.20.1.jar",
+      "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
+    },
+    {
+      "filename": "ConfiguredDefaults-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "941bad1016997891fd23634397fa720a63d520c4dedbeea410270c2c039a883b"
+    },
+    {
+      "filename": "connectivity-1.20.1-7.7.jar",
+      "sha256": "c77023b250e6d7227b8c1ca92c8dd071a0d98ceadf62cfd9736cdc0eb153b4f8"
+    },
+    {
+      "filename": "Connector-1.0.0-beta.49+1.20.1.jar",
+      "sha256": "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f"
+    },
+    {
+      "filename": "ConnectorExtras-1.11.2+1.20.1.jar",
+      "sha256": "10d149fc9348b57120f50e3f82ac6f7e544ae18f0b5b7342c0cab3af38f5acd8"
+    },
+    {
+      "filename": "continuity-3.0.0+1.20.1.forge.jar",
+      "sha256": "855ee87de79b0e161713a2689f3f2d07259e9490af194b8cfb6a4400c6ea1c76"
+    },
+    {
+      "filename": "Controlling-forge-1.20.1-12.0.2.jar",
+      "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944"
+    },
+    {
+      "filename": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
+    },
+    {
+      "filename": "crabbersdelight-1.20.1-1.2.3.jar",
+      "sha256": "5b57ea850233424b7b60076d76935c18aaa3e3dbf0f84cdefb7dd87f56ac3049"
+    },
+    {
+      "filename": "CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
+    },
+    {
+      "filename": "crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+      "sha256": "3685a6eddebe66e25cabe0a96bdbe32031b0d3f21702ee9051d350c63833d09d"
+    },
+    {
+      "filename": "crawlondemand-1.20-1.20.1-1.3.0+forge.jar",
+      "sha256": "57a0e61f5cfbb8fd193eaf4ae3ac4a9311a154bb660bf944bf75b118fb99d2d9"
+    },
+    {
+      "filename": "create-1.20.1-6.0.8.jar",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "filename": "create_repair-forge-1.20.1-1.1.0-all.jar",
+      "sha256": "f5f3533b67f4b2f345abfccdbaadb82ca82e26c24e6016a1a792f5f4daf33c34"
+    },
+    {
+      "filename": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676"
+    },
+    {
+      "filename": "cristellib-1.1.6-forge.jar",
+      "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f"
+    },
+    {
+      "filename": "cupboard-1.20.1-4.2.jar",
+      "sha256": "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f"
+    },
+    {
+      "filename": "curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+    },
+    {
+      "filename": "custom-lan-1.20-1.20.1-v2.3.1.jar",
+      "sha256": "5917109eb2d6db790c03bf4a2c777e6a3f8301670711d6f6130b751cc90a9696"
+    },
+    {
+      "filename": "CutThrough-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "cb0301d2fd82b48eacbd65e841bedd2fd1523997f9e1b2ca7d54bab201634a56"
+    },
+    {
+      "filename": "darkwindowbar-forge-1.0.0-1.20.1.jar",
+      "sha256": "ea8d83820dd24a7de435097d47f815c64dbc8791783527d94cd8efdb814fbc98"
+    },
+    {
+      "filename": "decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "sha256": "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87"
+    },
+    {
+      "filename": "deep_aether-1.20.1-1.1.7.jar",
+      "sha256": "ab6bce474afa41edb53299d6ccbba6af22b881b7a7eab4988124ba6b6eff7feb"
+    },
+    {
+      "filename": "deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar",
+      "sha256": "ded36f8bdee2e3fc195ca459f57abbc7543a0639da4b411305812350370d8cfb"
+    },
+    {
+      "filename": "deeperdarker-forge-1.20.1-1.3.3.jar",
+      "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455"
+    },
+    {
+      "filename": "DeleteWorldsToTrash-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "e9cdc5225e8f654cc1430c65e62aafddc74564a90c2bdbb83243185a71915d88"
+    },
+    {
+      "filename": "Delightful-1.20.1-3.8.1.jar",
+      "sha256": "b4cc8808db58ab96440d79a509d72c52a71cc97450d8437d8072d32a278994f4"
+    },
+    {
+      "filename": "despawntweaks-forge-1.0.0-1.20.1.jar",
+      "sha256": "0b9b87b4995e0f6ee027759fa4e7210c52b6c10d88347dda8f59d21eb130017d"
+    },
+    {
+      "filename": "deuf-1.20.1-1.3.jar",
+      "sha256": "cc208a8eb0f9d3a4a4774ee190656954d93ae50b8d49886484cd955dbe8ec8b4"
+    },
+    {
+      "filename": "DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+      "sha256": "03ae31ac7f33a8c396560bf00188ec3fe78febf77d6930dd814cf18a14a29477"
+    },
+    {
+      "filename": "diagonalwallfix-1.0.0-forge-1.20.1.jar",
+      "sha256": "e0d709238fe5e4a0eaf0f819b38386fb5c0612cd0ee96384106e4e3d831b222d"
+    },
+    {
+      "filename": "DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "683d681b285167193fc6017a422c3cf08332993dda1a92f64088ca4fa9a8597c"
+    },
+    {
+      "filename": "dimensionalsycnfixes-1.20.1-0.0.1.jar",
+      "sha256": "b84db403ae5ecfee0886ed00ecff221bfe01de2f39dad47b8d470516abdaac15"
+    },
+    {
+      "filename": "distraction_free_recipes-forge-1.2.1-1.20.1.jar",
+      "sha256": "d781e40238a06c20342e8dca3b067528c8515fa930e9b134e3cc82401afeed04"
+    },
+    {
+      "filename": "does_it_tick-forge-1.1.4-1.20.1.jar",
+      "sha256": "15463bc1bbb6b40b4762837f64788a0a7dadad5ebe2f9bd00574b8170537a90e"
+    },
+    {
+      "filename": "dolphin_fix-1.0-1.20.1 (FORGE).jar",
+      "sha256": "92beb7b715c5e88fd997de626388cadb46f7c8bf275800a05609364216bd965f"
+    },
+    {
+      "filename": "dragon_mounts_patches-1.0.0.jar",
+      "sha256": "d5c5b452dc94af5f9526c846e870066600e5d4d224b116613c9eb34d956753ce"
+    },
+    {
+      "filename": "dragonloot-1.1.16-1.20.1-forge.jar",
+      "sha256": "2cc7f3e1abdb57d1a88f0ad36144e123c0342d17c0f81ca27f76a1e62696ddad"
+    },
+    {
+      "filename": "dragonmounts-1.20.1-1.2.3-beta.jar",
+      "sha256": "23aa1ba94bcf1e00766c4fab54d2e6491927e9106bfff2c2fd4db048f90ce524"
+    },
+    {
+      "filename": "dungeons-and-taverns-ancient-city-overhaul-1 [Forge].jar",
+      "sha256": "74e6e1f495a92ab6c2bb15d3df611cc19ff591fc7bab5a50b5159b9fb1e90fd7"
+    },
+    {
+      "filename": "DungeonsArise-1.20.x-2.1.58-release.jar",
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+    },
+    {
+      "filename": "dynamic-fps-3.9.5+minecraft-1.20.0-forge.jar",
+      "sha256": "181cb447aeceeab8908a31bb3b43d880134c94a8ca6d2723090bd4f5bd4f01a3"
+    },
+    {
+      "filename": "earlybedtime-forge-1.0.0-1.20.1.jar",
+      "sha256": "d89d9076ae6c1d181b36c81e7b4ec3da6f37989df7edbc318b09b4b2b2b93065"
+    },
+    {
+      "filename": "EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "a08b641e6cc1d4867e0878826ac4fb9e55b45907d0fa3429172ecad8cd678ce9"
+    },
+    {
+      "filename": "easydisenchanting-forge-1.0.1-1.20.1.jar",
+      "sha256": "f6a736386095dd91cdabf54ec3bf33bdececcf5d34b6daeba517d473b89ba93f"
+    },
+    {
+      "filename": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "235a2b0be24bc83a89253e0ee4fc973abfc7cc7caed0fdd698dd139ba91ec367"
+    },
+    {
+      "filename": "elevatorid-1.20.1-1.9.1-forge.jar",
+      "sha256": "7487c091bc8e6ae7b83c61471c97258b380fab2a0f421ed84df78f92ba630f75"
+    },
+    {
+      "filename": "ElysiumAPI-1.20.1-1.1.3.jar",
+      "sha256": "807095e7df50d25d400d07ed8bccca7ab12ea5a28cb8a99e077750ebbb8df765"
+    },
+    {
+      "filename": "elytraslot-forge-6.4.4+1.20.1.jar",
+      "sha256": "f96c26e7ac9e2dade0aa04f71b9f8708a2b7af92b9cc691103ae32c62764e6ab"
+    },
+    {
+      "filename": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "sha256": "909d1941d4ef6e4b7336738ee31380d6e1117c3c22feb70b64fed47f1cba2b07"
+    },
+    {
+      "filename": "endersdelight-1.1.4.jar",
+      "sha256": "68aefd85c9076c1ffbb404a9151c09ccb73a33d12e55e2585cbf6e5e442fbf81"
+    },
+    {
+      "filename": "entityculling-forge-1.11.3-mc1.20.1.jar",
+      "sha256": "86de2a9fc6538bc26e71e5393ae72018eb9bb349a5dbaa0645fd194da5654b66"
+    },
+    {
+      "filename": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
+      "sha256": "8924a015f28348c806e6680addc2d5a8bcaf8439dd51ce48ce3b2f2b0e522407"
+    },
+    {
+      "filename": "Epic Jungle Temples v1.0.2.jar",
+      "sha256": "2cbec91d588216260b146aaaa4087ed6b157e84949c6455c137e338573300fdb"
+    },
+    {
+      "filename": "Epic Witch Huts v1.3.1.jar",
+      "sha256": "10969ae4e5a94c073dc3060e9af676cf194587ac588cbe1d01449f5b3b5cf749"
+    },
+    {
+      "filename": "epic-structures-igloo-1.0.5 1.20+.jar",
+      "sha256": "52db6994354b524b461cb0350672ba73d470f327021b6f8847e251552782dd0b"
+    },
+    {
+      "filename": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+      "sha256": "65f7437bbfc2474f5c3208e5280cd898f0623c451af541d8a5777cfb21d44c78"
+    },
+    {
+      "filename": "everycomp-1.20-2.9.29-forge.jar",
+      "sha256": "914d3b305fd4a7fe31793c3f7b7591eb23577197a95894c1890a1b1009182c8e"
+    },
+    {
+      "filename": "explorations-forge-1.20.1-1.6.5.jar",
+      "sha256": "e64294c8154073208761592e7b4f8db06f8bc56867390893f16a3dcd2d19d302"
+    },
+    {
+      "filename": "explore_ruins_aether-1.0.0-forge-1.20.1.jar",
+      "sha256": "b5a9152d08e721f27ab9dc4e5677d193854498ebb9f0e7acdc6498a02af2f13c"
+    },
+    {
+      "filename": "extra_compat-1.5.25.jar",
+      "sha256": "50fb6382f3fd59d7995d732c5eeedbbf4f9a59813d7d23470ee97532a61ce1b9"
+    },
+    {
+      "filename": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+      "sha256": "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194"
+    },
+    {
+      "filename": "fakedate-1.1.1+1.20.1-forge.jar",
+      "sha256": "f7019d232fd47043efb1eca03e6952ddc095813afa47168f740146e5ed92d7ec"
+    },
+    {
+      "filename": "FallingTree-1.20.1-4.3.6.jar",
+      "sha256": "3ecc00200276cf5f57e991232292c23c242f3bf32186ef7c7aa5df89d81677a7"
+    },
+    {
+      "filename": "farmers-cutting-the-aether-1.20.1-1.0.jar",
+      "sha256": "50c83b154af3ce513980589f81f333671828ef99d290ed6ed0522c6e74614752"
+    },
+    {
+      "filename": "FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+    },
+    {
+      "filename": "FarmersStructures-1.0.4-1.20.jar",
+      "sha256": "f2b928394535398a609ec91858fbc63d2233fa957db83fda3372eefa645d02df"
+    },
+    {
+      "filename": "farsight-1.20.1-5.8.jar",
+      "sha256": "7d1de17e7c144df2a26ea0f6ec7e679ea2d290e8afa843452dac22ee20de1d49"
+    },
+    {
+      "filename": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+      "sha256": "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a"
+    },
+    {
+      "filename": "fastasyncworldsave-1.20.1-2.6.jar",
+      "sha256": "31283f2d8ad9462cb9619cc1bd2e61afa24939b91dcf46c87d5495e3c61207f7"
+    },
+    {
+      "filename": "fasterrandom-5.1.0.jar",
+      "sha256": "40b326e9c98610b54be67751e618193e671cc907240d94a57085259b10cedf08"
+    },
+    {
+      "filename": "FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "sha256": "c9da6bf662a33cba03d4a71c145490ec10918df041222116ab7fa582aaa73752"
+    },
+    {
+      "filename": "fastpaintings-1.20-1.2.7.jar",
+      "sha256": "cb7e71c87abb53d9bf66836ff3a9036dde261594e25ecbe3e140fe3153ce4358"
+    },
+    {
+      "filename": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+    },
+    {
+      "filename": "flib-1.20.1-0.0.16.jar",
+      "sha256": "5736fd8a36fb3c69f99bae3127fb3743b68c801ffbab71a876c2a203a2c19e0e"
+    },
+    {
+      "filename": "foolproof-forge-1.0.4-1.20.1.jar",
+      "sha256": "76892fb03cf1e085982cafb4e8af6f6e551b526c90550acbdd7ba95184922fe4"
+    },
+    {
+      "filename": "ForgeConfigScreens-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "0e2f3e6b962071da3c98292b3836bbfe5b03b8236a83043137a7e29b530ebd8e"
+    },
+    {
+      "filename": "forgery-3.6.6+1.20.jar",
+      "sha256": "d2106fa11e69c905fb4d5b3192e8ea9d17d23bbcbb59b42ed1cdb21efc9ea0ae"
+    },
+    {
+      "filename": "formations-1.0.4-forge-mc1.20.2.jar",
+      "sha256": "2386c12440e3464a38f300faaa52a9ce00d78d0cb70b0c8115d1148053095ac8"
+    },
+    {
+      "filename": "formationsnether-1.0.5.jar",
+      "sha256": "bb40e34ccaca18d5796fce6f8484931c9002ff07bb0b9a7223d48d12e75948d9"
+    },
+    {
+      "filename": "formationsoverworld-1.0.5-mc1.20.jar",
+      "sha256": "a20bb649f0b64d1fc0c8488c36b213887d0c54e87a8ee2c0588f617b12b2ce37"
+    },
+    {
+      "filename": "framework-forge-1.20.1-0.8.0.jar",
+      "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+    },
+    {
+      "filename": "friendsandfoes-forge-5.0.4+mc1.20.1.jar",
+      "sha256": "bc2dfd2ae3a80409b5472bce6abbd764989deab1696bbe0ec77800ae59f8704e"
+    },
+    {
+      "filename": "ftb-filter-system-forge-20.0.1.jar",
+      "sha256": "fcb7b312a010986a868a6645e4e395b2635383a2387297c7c134aa4250959e24"
+    },
+    {
+      "filename": "ftb-library-forge-2001.2.13.jar",
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+    },
+    {
+      "filename": "ftb-quests-forge-2001.4.22.jar",
+      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+    },
+    {
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+    },
+    {
+      "filename": "ftb-xmod-compat-forge-2.1.3.jar",
+      "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72"
+    },
+    {
+      "filename": "ftbquestsfreezefix-forge-1.0.0-1.20.1.jar",
+      "sha256": "55042027ecfc50c62c178fc8766d2043a6d83bc6aa9b2f0b30eed65c33fc8aca"
+    },
+    {
+      "filename": "fzzy_config-0.7.7+1.20.1+forge.jar",
+      "sha256": "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575"
+    },
+    {
+      "filename": "gallery-1.20.1-1.0.3.jar",
+      "sha256": "92843009ee00d4407484fa8df2a813b909117553f113b35f26f57f87cabb8059"
+    },
+    {
+      "filename": "Galosphere-1.20.1-1.5.2-Forge.jar",
+      "sha256": "b9a749b0dff0c8e306f9395f7f757d05f1530cd18dcb2d984be5f46180e623f1"
+    },
+    {
+      "filename": "gardens-of-the-dead-forge-4.0.4.jar",
+      "sha256": "af38f6740678dfae7cbb58eea8c3aa137fcff869a6aba488a6547bd34ed73ab4"
+    },
+    {
+      "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+    },
+    {
+      "filename": "Geophilic v3.7.mod.jar",
+      "sha256": "9e6a98b438e078f2e4f5b79f71bfc715a730369f8cf42fd287c6e43c7441cfae"
+    },
+    {
+      "filename": "GeophilicBackported-v1.3.3 1.20.1.jar",
+      "sha256": "c8db6dc0597859a06a331cc22d339d9210d099c1d9f9822e13b268d1ff5e2290"
+    },
+    {
+      "filename": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61"
+    },
+    {
+      "filename": "gnetum-2.5.1+1.20.1-forge.jar",
+      "sha256": "bfe31dd59cc59ec5c1136d76c9c60f207e6ecbec2cd5cd95a2b191dad4b83d54"
+    },
+    {
+      "filename": "goblintraders-forge-1.20.1-1.11.5.jar",
+      "sha256": "05362605ea68a0b45a12b796a6787f30430bd55e462959f0a43ccd63ca14438a"
+    },
+    {
+      "filename": "golem_spawn_fix-1.0.2-forge-1.20.1.jar",
+      "sha256": "851f85f6d617204503bd6f9b8071ad54f12c7e4f3fb94f729ef057fc34fd10c9"
+    },
+    {
+      "filename": "gpumemleakfix-1.20.1-1.8.jar",
+      "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46"
+    },
+    {
+      "filename": "guardvillagers-1.20.1-1.6.19.jar",
+      "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
+    },
+    {
+      "filename": "handcrafted-forge-1.20.1-3.0.6.jar",
+      "sha256": "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79"
+    },
+    {
+      "filename": "hapi-forge-1.20.1-1.1.3.jar",
+      "sha256": "5981b3f8319969465dc168d28c6f92fd87cc7733d500917be8bfda22ab9732f9"
+    },
+    {
+      "filename": "hearth_and_home-forge-1.20.1-2.0.3.jar",
+      "sha256": "1a58e9bddfac6f1a4227af0ce2478f893905e8e81db92ca21304f272943810d6"
+    },
+    {
+      "filename": "Hearths v1.0.5.mod.jar",
+      "sha256": "97391792de6c404bf93d145cb213cdacb98cd0c0130cdb4012ba6dc63f51f3f5"
+    },
+    {
+      "filename": "Highlighter-1.20.1-forge-1.1.9.jar",
+      "sha256": "8389c409257541c06789cd2287725d3df173168d9a0ebb9ff44c9b319e8b8026"
+    },
+    {
+      "filename": "hybrid_aquatic-forge-1.20.1-1.7.4.jar",
+      "sha256": "c21bc55291a4162475cb46ac742229eee65e478ccad99b58648eb898c5360baa"
+    },
+    {
+      "filename": "hybrid_birds-forge-1.20.1-1.3.0.jar",
+      "sha256": "18caa1de8e8ff7767091df9441e65f7c7c0663042f8f1a2a8380a4ac99e59087"
+    },
+    {
+      "filename": "hybrid_delights-forge-1.20.1-1.3.3.jar",
+      "sha256": "faba8eb21e4ff11a49ea2d7b57314b940ef5795f630d681189054c5bf22ae4cd"
+    },
+    {
+      "filename": "Iceberg-1.20.1-forge-1.1.25.jar",
+      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+    },
+    {
+      "filename": "IllagerInvasion-v8.0.7-1.20.1-Forge.jar",
+      "sha256": "790d52067b30e85ff0dcc4131cf709f9f45c619bdc6b6ff11ed8ac4e3f61acda"
+    },
+    {
+      "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
+    },
+    {
+      "filename": "immersivearmorhud-forge-1.0.1-1.20.1.jar",
+      "sha256": "653f95bfe8ada620aa41078c9965fefa120c91f6219358a3e1dd872259e75934"
+    },
+    {
+      "filename": "immersivelanterns-forge-1.0.6-1.20.1.jar",
+      "sha256": "a05339dde22dbb188ee79f634c4737667a983474580208010cf14ea9a74a414d"
+    },
+    {
+      "filename": "immersivemessages-forge-1.0.18-1.20.1.jar",
+      "sha256": "ae135add526bfa94a92f05be11df045d1d808a84014262cd6d771bf92ff63643"
+    },
+    {
+      "filename": "immersivetips-forge-1.0.2-1.20.1.jar",
+      "sha256": "a2ed2f8b55b56208f452782e5391a967ced81e3db89d93263866a55fa1a6f1e7"
+    },
+    {
+      "filename": "improved-village-placement-1.1.2.jar",
+      "sha256": "2d0a4d6e8c70ae342597b5d51e528c2c505658d741ba99852e16e930f186d638"
+    },
+    {
+      "filename": "incubation-1.20.1-4.0.4.jar",
+      "sha256": "1fd211be85e00b8aadd5ac07f99d5e3d7b70e1d1fe411ac49a268ee89526d8dc"
+    },
+    {
+      "filename": "ingeniumapi-1.0.2-FORGE-MC-1.20.1.jar",
+      "sha256": "f3f1a8efc2d9064b4e8f1f0b3592271038584c9822226261aed0f2b86bb2a3a8"
+    },
+    {
+      "filename": "inmis-2.7.2-2.9.4-1.20.1.jar",
+      "sha256": "09aba6d88a2a248bfc46ba04f768d35cc3841bf942088e36f3c6947110dc59fc"
+    },
+    {
+      "filename": "iris_shader_folder-1.4.3-forge.jar",
+      "sha256": "efdb73907678bad9b680a717571628b3b9c48a7044de3f25870123414d735480"
+    },
+    {
+      "filename": "IrisSearch-1.8.4-forge.jar",
+      "sha256": "55e6ca42721589602d57d1f47e82797e7ef0f6f9e903fd83e2694a8ee9f19269"
+    },
+    {
+      "filename": "irons_lib-1.20.1-2.4.0.jar",
+      "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d"
+    },
+    {
+      "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c"
+    },
+    {
+      "filename": "item-filters-forge-2001.1.0-build.59.jar",
+      "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49"
+    },
+    {
+      "filename": "item_split_bug_fix-1.20.1-1.4.jar",
+      "sha256": "cb248b87b0308662cf28c0346eca7ed64d2915c2858e020ee2e719ab662bf622"
+    },
+    {
+      "filename": "Ixeris-4.6.11-1.20.1-forge.jar",
+      "sha256": "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05"
+    },
+    {
+      "filename": "Jade-1.20.1-Forge-11.13.3.jar",
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+    },
+    {
+      "filename": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c"
+    },
+    {
+      "filename": "Jadens-Nether-Expansion-2.3.5.jar",
+      "sha256": "97c9c1271c3f551663592b689771e45d63098e674899596d693641b82ecf5ccb"
+    },
+    {
+      "filename": "jei-1.20.1-forge-15.21.0.138.jar",
+      "sha256": "cfa04f1b86d6f3a1aaa417747b0cc31fe47b386ef727244c69f46f666662856c"
+    },
+    {
+      "filename": "justenoughbreeding-forge-1.20.x-1.4.1.jar",
+      "sha256": "204b2d2d22220f6e563ebcfb91442044fb7f5402f0d70f0c458d1191c128a042"
+    },
+    {
+      "filename": "JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+      "sha256": "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a"
+    },
+    {
+      "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+    },
+    {
+      "filename": "justzoom_forge_3.1.0_MC_1.20.1.jar",
+      "sha256": "2ff10338b7d706c379b40040265b15c7c5a530a42df4fadc5e7e5d28ffabca26"
+    },
+    {
+      "filename": "Kambrik-6.1.1+1.20.1-forge.jar",
+      "sha256": "37d0c2b03a1f3aacb30498d67c35adaca99dc9ecd30f66f383016f4cbc85be8e"
+    },
+    {
+      "filename": "Kiwi-1.20.1-Forge-11.10.3.jar",
+      "sha256": "803753d53e22124713e66c01559eb0a502e0ccba996ce7e89a9169e48a2660e2"
+    },
+    {
+      "filename": "kleeslabs-forge-1.20.1-15.0.12.jar",
+      "sha256": "21cf8288e66a77e986aa242f88e46487bef1c1d8c7feb4189aa836a2b0b89764"
+    },
+    {
+      "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+    },
+    {
+      "filename": "kotlinforforge-4.12.0-all.jar",
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+    },
+    {
+      "filename": "Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+      "sha256": "e0f6da577a9b4b4089a5dfa6e89f56483d7c0e8290c8339b4ac598ea3f09e6ce"
+    },
+    {
+      "filename": "L_Enders_Cataclysm-3.31.jar",
+      "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362"
+    },
+    {
+      "filename": "leaderboards-1.20.1-Forge-2.0.4.jar",
+      "sha256": "d795729081834442ca6304aa4b2cf4b49983b4da84f6a6e8931ef79adcad3137"
+    },
+    {
+      "filename": "LeavesBeGone-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "e621c22e7107dada09298dffc04dc56144ac08e6e41e8b41c200dc939c662ac5"
+    },
+    {
+      "filename": "lionfishapi-3.0.jar",
+      "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
+    },
+    {
+      "filename": "lithostitched-forge-1.20.1-1.4.12.jar",
+      "sha256": "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc"
+    },
+    {
+      "filename": "lmft-1.0.4+1.20.1-forge.jar",
+      "sha256": "e622af8d32c6a41904ceaa2da0174491c68b7acd3ec9888c47991dc9b6f591cc"
+    },
+    {
+      "filename": "loadingprotection-1.0.2-1.20.1-2.jar",
+      "sha256": "63008cdc569e2aaa82e22399360a495e27c3f93b91cfc786c8fcdb891d2bcdca"
+    },
+    {
+      "filename": "Log-Begone-Forge-1.20.1-1.0.8.jar",
+      "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc"
+    },
+    {
+      "filename": "LongerChatHistory-1.3-Forge.jar",
+      "sha256": "a7a19296d23bf01c2263d25ffc489cc4db2b6f49268781b47b5f788ab3700aa8"
+    },
+    {
+      "filename": "LongNbtKiller-Forge-1.20.1-1.0.0.jar",
+      "sha256": "8ca29e5b9707fcad074c8419070ec78873f31460b7e5467062f881a8279aa535"
+    },
+    {
+      "filename": "lootintegrations-1.20.1-4.7.jar",
+      "sha256": "88dc2701f90c04a4fa343be11ea0c21cbda1d675cba514f201946dcd8eae17ea"
+    },
+    {
+      "filename": "lootintegrations_moog-2.2.jar",
+      "sha256": "1f5f25a8deaafbd82896dc0cd9f0de2d0ddddce06b7cb3f4f017635922b17ce2"
+    },
+    {
+      "filename": "lootintegrations_yungs-1.6.jar",
+      "sha256": "15e0b2b1a6e538e2e4f14c1fa9fd272e3ea45d74b0e95d50d3f707a7cef9b9be"
+    },
+    {
+      "filename": "lootr-forge-1.20-0.7.35.94.jar",
+      "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+    },
+    {
+      "filename": "lost_aether_content-1.20.1-1.2.3.jar",
+      "sha256": "699cc6fed1ddf8f46becb169f0ffc38acf4a3e93fcdf7f7cdf1ce28deff15505"
+    },
+    {
+      "filename": "MagnumTorch-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "fa9df7fad29f50da46d5852d0ad06a0215d910ad2050da64b0996342a4489c63"
+    },
+    {
+      "filename": "mapdistancefix-forge-1.1.1+mc1.20.1.jar",
+      "sha256": "f7ec5aa54e7b4ade155c0d361d03b023e7968bb41ca414f06a27169f0755122b"
+    },
+    {
+      "filename": "mediumcore-1.0.0.jar",
+      "sha256": "c277858a756fc813ace978e8b1a555682d6a387b95597ed84c21673b075693ef"
+    },
+    {
+      "filename": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
+    },
+    {
+      "filename": "memorysettings-1.20.1-6.0.jar",
+      "sha256": "f31deb3e524d5f9f2808af5c6374a7f932a6dda02b7e08640801cad12a9ea7ff"
+    },
+    {
+      "filename": "mezz_config-1.20.1-forge-0.6.11.jar",
+      "sha256": "4f0322ba8de6e313e85a6706b1a19953c332a69979166c101e5bf3ae8f7198c7"
+    },
+    {
+      "filename": "midnightlib-forge-1.9.2+1.20.1.jar",
+      "sha256": "19af8e16930380e0669cb457a7f591c9ecac131cf3d879cc77f0fd7afe41b849"
+    },
+    {
+      "filename": "MindfulDarkness-v8.0.3-1.20.1-Forge.jar",
+      "sha256": "8d178729d8199b17d70d48561b3a37e4d3a1d867455b156379d55bccd806d62d"
+    },
+    {
+      "filename": "miningspeedtooltips-forge-1.0.0-1.20.1.jar",
+      "sha256": "453faeea1b98c94b40f9185118a94421a25d84644a9a72fdeeb30e0880afa207"
+    },
+    {
+      "filename": "misctweaks-1.1.4+1.20.1.jar",
+      "sha256": "37867833458f9dfd5ac8da95df33e7b1fcc06e0c85f9a739967282c0e84713a0"
+    },
+    {
+      "filename": "missingmodschecker-forge-1.0.1-1.20.1.jar",
+      "sha256": "1dc1188f5321144299412937f3965990d518376790bd7285b9867acce618332e"
+    },
+    {
+      "filename": "mixintracereforged-forge-1.0.0-1.20.1.jar",
+      "sha256": "f3ea75ede08479db2b6424b4a3dbcb089908b6cc41c26b82525ea9db642fdcf8"
+    },
+    {
+      "filename": "modernfix-forge-5.27.91+mc1.20.1.jar",
+      "sha256": "b42fe87fd5ffa46f7db56c6cee01b08dea362baf4cc56a70db40d928773b5000"
+    },
+    {
+      "filename": "modpack-update-checker-1.20.1-forge-0.15.6.jar",
+      "sha256": "96613321ff78a6275d6f9a10cf87e31140332425add2da4c712b92a168b527ea"
+    },
+    {
+      "filename": "MoogsEndStructures-universal-1.20-2.1.0.jar",
+      "sha256": "6d5c7f2a8773b96d00d8292e08b00ca7d32f2503be5151cf4f59e1871f57394f"
+    },
+    {
+      "filename": "MoogsGlowUp-forge-1.20.1-2.3.0.jar",
+      "sha256": "276132026fcd81e9eaab96dcbc1d24a4a7cdf4ea55be042b3fc229c6682d1666"
+    },
+    {
+      "filename": "MoogsMissingVillages-universal-1.20-2.2.0.jar",
+      "sha256": "959701aef8efacb980740a9d580c5626f6ff23aa0e66978efe11ac7e397d9fce"
+    },
+    {
+      "filename": "MoogsNetherStructures-universal-1.20-3.1.0.jar",
+      "sha256": "19168ceebea1f0877fa2e5753a28e5324ccda7cc5d3ad60dbe5a50ecc9b19627"
+    },
+    {
+      "filename": "MoogsStructureLib-forge-1.20-3.4.2.jar",
+      "sha256": "e608ce2e206b5cca513ab1b79a5eba40237e65d910998118041277909d5488b9"
+    },
+    {
+      "filename": "MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+      "sha256": "94cbcbea535729eab2f33bfb7fe27428cb18a3d294ad117a71c263857226f1ee"
+    },
+    {
+      "filename": "moonlight-1.20-2.16.38B-forge.jar",
+      "sha256": "9d8c290258a11edc6788992aba055b46791329e8ade5f8f209f28ecda2bacbcf"
+    },
+    {
+      "filename": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+    },
+    {
+      "filename": "mowzies_cataclysm-1.2.1.jar",
+      "sha256": "04d46a8a926f200747d834de36764382646014166b672fca0e32703842531c3a"
+    },
+    {
+      "filename": "mowziesmobs-1.8.2.jar",
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c"
+    },
+    {
+      "filename": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "sha256": "489bd70663a71f6c54c16de6d48a8e8778969bba40108a2b9b981c3c47138db2"
+    },
+    {
+      "filename": "nanny-1.0.6.jar",
+      "sha256": "77226828193cf243ad30199b00a8084db22ba5f2a6972965f153786df924b6c8"
+    },
+    {
+      "filename": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197"
+    },
+    {
+      "filename": "NBTac-FORGE-1.20.1-2.1.jar",
+      "sha256": "61a05c38115f9846fd4273f52a0e918aea38932092885d830b52fab216bd5bb9"
+    },
+    {
+      "filename": "neruina-3.3.5+1.20.1-forge.jar",
+      "sha256": "e8b27f7817d8e3b7ee7b46a4fb1c8efc9acb1383f8c49ac3559a36d91ffbdf97"
+    },
+    {
+      "filename": "NetherChested-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "44c49244b9f3c01bd419d4909787c131c8cd892245f33e0fed55cbde10fda025"
+    },
+    {
+      "filename": "netherite_tweaks_luna-1.2.3-forge-1.20.1.jar",
+      "sha256": "96c00b389a732e3b30233679cbd2ab877d5c903be135290fa5c2f256bf4f4cd4"
+    },
+    {
+      "filename": "netherportalfix-forge-1.20-13.0.1.jar",
+      "sha256": "06f1354664aee53d4c32c83f76ed94bb72426a75b7e0eb8e415abfba3634cf4e"
+    },
+    {
+      "filename": "NightConfigFixes-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "31758906eda7d2a254e26a5d46315131fb81e46db55ee41910c29453bd60dd38"
+    },
+    {
+      "filename": "no-report-button-forge-1.5.0.jar",
+      "sha256": "9f6a4af984632c7a7a673907303c5d69bd3016634ed48b328aa30a24cd0c0416"
+    },
+    {
+      "filename": "NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+      "sha256": "1f6505721ce6a78ce46e662f65fc81646705f82f169e9b7565951d1965d51672"
+    },
+    {
+      "filename": "oceansdelight-1.0.2-1.20.jar",
+      "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d"
+    },
+    {
+      "filename": "oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+    },
+    {
+      "filename": "oldcannons-1.0.3.5-FORGE-MC-1.20.1.jar",
+      "sha256": "9648842d797187db1b0a5959196d6d41f921029ac45fcbabb153ff6278cfd5ba"
+    },
+    {
+      "filename": "open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+      "sha256": "dc9bac197864da55a76fd84ac5c5a5789afffcf7ea15a3831a08e651b0691e7b"
+    },
+    {
+      "filename": "OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "43304f93366c8581b51c8d5198ebb2b1b726787c3aff5d280a4ef8971bdd0ea7"
+    },
+    {
+      "filename": "packanalytics-forge-1.0.4-1.20.1.jar",
+      "sha256": "5ac000a51b4ab04611a8276499a90f6e2962dc71e7899c61dd06812ccc35b5ed"
+    },
+    {
+      "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+    },
+    {
+      "filename": "particle_core-0.3.3+1.20.1+forge.jar",
+      "sha256": "bd4023e4618333f3e6020a7d6f4db3ae7e8fe41b39a43f47e6a1da4fbd80bc1b"
+    },
+    {
+      "filename": "passengersportalfix-forge-0.0.2.jar",
+      "sha256": "ea1388382dfc787931fbe38884fb44aa22bd9922aa3e7ba450581bf75cd50b26"
+    },
+    {
+      "filename": "Patchouli-1.20.1-85-FORGE.jar",
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+    },
+    {
+      "filename": "Paxi-1.20-Forge-4.0.jar",
+      "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a"
+    },
+    {
+      "filename": "pet_cemetery-1.20.1-2.0.0.jar",
+      "sha256": "a6d619eebc93976af85aef788978ab4f20f2b777e77c9925e348cdc6ebac5d38"
+    },
+    {
+      "filename": "PhilipsRuins1.20.1-5.7.jar",
+      "sha256": "5cdafaca61c34ad7e38aea13033fcb5e8cadc557226be4fbcc0743db2222fbe3"
+    },
+    {
+      "filename": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "b343d2068413d895deb45417f56d2c823fe07b173879c1b03575eebfc189011d"
+    },
+    {
+      "filename": "Ping-Wheel-1.12.1-forge-1.20.1.jar",
+      "sha256": "71692ad5d2b410ebcfbe3bb6bdf151c40ea75d012c75aff3c6c1a37abf9e8057"
+    },
+    {
+      "filename": "Platform-forge-1.20.1-1.4.2.jar",
+      "sha256": "90a8dbe620614f4be677e43071cfaf01bbad382ad3354088d6caaf182fca7166"
+    },
+    {
+      "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+    },
+    {
+      "filename": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+    },
+    {
+      "filename": "polymorph-forge-0.49.10+1.20.1.jar",
+      "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f"
+    },
+    {
+      "filename": "puffish_biome_dither-1.0.0-1.19.2-forge.jar",
+      "sha256": "29dfd2b641ac68ea7b508525596a4932bf8a1460980e3fc9b074d0ef3ada6690"
+    },
+    {
+      "filename": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd"
+    },
+    {
+      "filename": "Quark-4.0-462.jar",
+      "sha256": "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478"
+    },
+    {
+      "filename": "Quest Kill Task-0.2.0+1.20.1-forge.jar",
+      "sha256": "a8e38b9655e9ae44895de3a58615bb42cf210655cd149f293b1a36df9b863556"
+    },
+    {
+      "filename": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0"
+    },
+    {
+      "filename": "Raided-1.20.1-0.1.6.jar",
+      "sha256": "b1550da81e20c4a8456dfbf1c05bbb4ce068258a6440ae95fdb40a3fed12b95f"
+    },
+    {
+      "filename": "rebind_narrator-1.20.1-forge-2026.08.31.jar",
+      "sha256": "917d7452f5af7e0c10eb9f629f96cedd864d109bfc75779779804519774af6eb"
+    },
+    {
+      "filename": "recipeessentials-1.20.1-4.7.jar",
+      "sha256": "1af8b5eba311c2913643a3ca4e79f643c317e948d6ddfc16e31fec86ec679b80"
+    },
+    {
+      "filename": "redirected-forge-1.0.0-1.20.1.jar",
+      "sha256": "f8968454baec53f196404fc8b01b79bd9749da35c031575babe091f2a7241e88"
+    },
+    {
+      "filename": "reintegrated_chipped-1.0.0.jar",
+      "sha256": "45600bf76016d71c31235d3bba8288c993def6776f8944dc8adc7d8684088285"
+    },
+    {
+      "filename": "repurposed_structures-7.1.25+1.20.1-forge.jar",
+      "sha256": "e252a6a5682ba9d2b362d81a429f7700bf79c7914adc51065af73cac9a581fcb"
+    },
+    {
+      "filename": "reset_controls_confirmation-forge-1.0.0-1.20.1.jar",
+      "sha256": "942211afb5cd3589a8442a540b496821980258e4d6d6dfac2e1a7f4af887abc6"
+    },
+    {
+      "filename": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded"
+    },
+    {
+      "filename": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8"
+    },
+    {
+      "filename": "ResourcePackOverrides-v8.0.3-1.20.1-Forge.jar",
+      "sha256": "fb4fa22fdc88524c93ced408a4913283e4fc07349e9ebae3dd5ea9f7599e66f6"
+    },
+    {
+      "filename": "revampedwolf-1.20.1-6.1.0.jar",
+      "sha256": "208ae4b0616af421475018df58cb01a0037ea1e03152b664aa649863cc27ad34"
+    },
+    {
+      "filename": "sawmill-1.20-1.4.11.jar",
+      "sha256": "0ab72abd82dd8a3223040e1c4b900f877967bf838ef856c081338c07c909c51e"
+    },
+    {
+      "filename": "Searchables-forge-1.20.1-1.0.3.jar",
+      "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+    },
+    {
+      "filename": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "sha256": "650c35858d335d45adea5445ffaed25ccd433f5cbfe4936ac2694b250177b674"
+    },
+    {
+      "filename": "ServerBrowser-1.20.1-FORGE-1.3.3.jar",
+      "sha256": "ee4bbbc1d97d0ea6be69971b20b17e84a383669819f2744c59ef504ce3bff71c"
+    },
+    {
+      "filename": "shieldexp-forge-1.20.1-1.3.7.jar",
+      "sha256": "200d52e20c0eaf059d6975df6d428760755d883709e7c5896ce2ce00807db40d"
+    },
+    {
+      "filename": "shippy_ships-201.25.1-FORGE.jar",
+      "sha256": "11592d47c6c8c0c0f043d54becced24c3d301033b4e641b14b35faf901f33f31"
+    },
+    {
+      "filename": "simple_snowy_fix-forge-1.19-1.20.1-2.1.5.jar",
+      "sha256": "0a4ae6ddefd35194939d84d31e5d9e313c873c762904c457c14ea54538ef0633"
+    },
+    {
+      "filename": "SimpleDiscordRichPresence-forge-4.0.3-build.40+mc1.20.1.jar",
+      "sha256": "15dd4d346be150939ffe35d534a9eabfe3078f1499dc2d2d81154462f725e9eb"
+    },
+    {
+      "filename": "SimpleStorageNetwork-1.20.1-1.13.2.jar",
+      "sha256": "1db6f5595e5edc255db6800de9e0e1aa8e01e10d79d1784d549d70eb2cf53012"
+    },
+    {
+      "filename": "SkeletonAIFix-v20.1.1-1.20.1-Forge.jar",
+      "sha256": "d5ded350419f22c696287f34b826d8ac586102e284f2c01becf3436e6650ee29"
+    },
+    {
+      "filename": "smarterfarmers-1.20-2.1.2.jar",
+      "sha256": "9ee74cd1cd339529bbc15b1c2eef1a89094fa76678e04939f45477bf15d6e58a"
+    },
+    {
+      "filename": "smoothchunk-1.20.1-4.4.jar",
+      "sha256": "3230102253dac2d3d433c438071b0a55fd61e00e326e3dbf7f5bb49c88b2b111"
+    },
+    {
+      "filename": "smoothmovement-1.20.1-3.0.jar",
+      "sha256": "f508223c32bb45bfaedb44d3cc7a242c4aeaf440a8902ae083d968b19c076147"
+    },
+    {
+      "filename": "SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+      "sha256": "969b0e396dc1d5f2fd3783b3638fc49230fe143ea5329584b27e558a77a20dac"
+    },
+    {
+      "filename": "snowundertrees-1.20.1-1.4.12.jar",
+      "sha256": "5c310b07efe17072d4bd87b85a4d11b086af6d4c30217936033954e6087c4f09"
+    },
+    {
+      "filename": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4"
+    },
+    {
+      "filename": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415"
+    },
+    {
+      "filename": "sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+      "sha256": "54f50cc6ed0e31a59a4e7f1f95b0037a2be25594a4cd85bbec39c2e3564a3afc"
+    },
+    {
+      "filename": "sophisticatedcore-1.20.1-1.5.53.2562.jar",
+      "sha256": "55cb6271239714a5a905096c5a97cdc1115cfa5415aea3600d2bbcb1b296ec70"
+    },
+    {
+      "filename": "soulfulnether-1.0.2.jar",
+      "sha256": "6406ac92070b3a4543fb2491ac3703deb028f3fad5711cc9ce133a32e648bfd0"
+    },
+    {
+      "filename": "spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+    },
+    {
+      "filename": "sparsestructures-forge-1.20.1-3.0.jar",
+      "sha256": "7cdd38cf72aa764cccc98c8626b434f05a488a23a1339c2b0a0de6a7edec5435"
+    },
+    {
+      "filename": "spawnersplus-4.3.3-1.20.1.jar",
+      "sha256": "628100c0132efbdf546bb309b38b67987a68e0c1606807f2247d08acfb974c0f"
+    },
+    {
+      "filename": "stalwart-dungeons-1.20.1-1.2.8.jar",
+      "sha256": "c0b967220e751629da248151a30d8d21f9cf3afc6c92da0aa8bd838a05f8fd7a"
+    },
+    {
+      "filename": "Stoneworks-v8.0.0-1.20.1-Forge.jar",
+      "sha256": "8ff200d70cedec7c94bfadd911e02e19589d59cf84289ca6fee9b32db71e1d24"
+    },
+    {
+      "filename": "Stony Cliffs FML v1.1.2.jar",
+      "sha256": "f07a2db60d1e3dea51bd640fae23277df64239a09b45e919be0a47a31bec72c3"
+    },
+    {
+      "filename": "stop_rendering-forge-1.0.3.jar",
+      "sha256": "e8815eef012a889f29523180b0443c762070685a0da45754e1fac9b0950c189e"
+    },
+    {
+      "filename": "Structory_1.20.x_v1.3.5.jar",
+      "sha256": "43f4b4b88bb9caa1114928a93e787335e56171b5233a545bf2f4da1ce9fe943b"
+    },
+    {
+      "filename": "Structory_Towers_1.20.x_v1.0.7.jar",
+      "sha256": "74aa182524af55e172d7bfcf828dd1c1a3259a304980e7a94fbfbf1f0d9fac0c"
+    },
+    {
+      "filename": "structure_gel-1.20.1-2.16.2.jar",
+      "sha256": "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e"
+    },
+    {
+      "filename": "structure_layout_optimizer-forge-1.0.11.jar",
+      "sha256": "14bfc4b1e82ea24118402fccd90dffde45fa6d9e2238bfaa19a43b3fb88ee49c"
+    },
+    {
+      "filename": "structureessentials-1.20.1-5.1.jar",
+      "sha256": "e6a027c600378f26ead8f8299ebf3c64dace6565c758300a4d0b8599ad6974af"
+    },
+    {
+      "filename": "StylishEffects-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "73d63efd06519bf48e3852ae4a7686f5b2dd1a600eb1aec3947d47d16c1f0304"
+    },
+    {
+      "filename": "supplementaries-1.20-3.1.44-forge.jar",
+      "sha256": "13c07f2b290f9f3dc8fcab8287ad699b0af16974291ad43c7cc95f8cf235a90b"
+    },
+    {
+      "filename": "suppsquared-1.20-1.1.29.jar",
+      "sha256": "a972bcd468df4151d26bdfe5602e6e16fbd22efa23ba222e136d8b90c533d6bd"
+    },
+    {
+      "filename": "takesapillage-1.0.3-1.20.1.jar",
+      "sha256": "b8ebc7ea467637dc918ffa9c8eaa273f8723e6e81be93cf5f69618f8072baa11"
+    },
+    {
+      "filename": "temporalapi-1.6.7.jar",
+      "sha256": "4d75401d454b77a2383bf8a7e8373af873d9ef6751e0f9f44f46451ab08dceb9"
+    },
+    {
+      "filename": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+    },
+    {
+      "filename": "the-conjurer-1.20.1-1.1.6.jar",
+      "sha256": "13116af840e2c2a734d36cbd475bdbaf6ee3a26ff7653ea6641667a8ff937480"
+    },
+    {
+      "filename": "tidal-towns-2.0.jar",
+      "sha256": "349ab80789a83bca9dd9fc1d9f9244962b808ff358a27eba465fe93a081d35a4"
+    },
+    {
+      "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "sha256": "9c8115af7109579da990249fdd67b38323a45be70f8a3a962b61da69c7021984"
+    },
+    {
+      "filename": "TradingPost-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "6d91dd57bd388f6f99b6aed60f1590727c11955496e029d79fa7a07a94d33649"
+    },
+    {
+      "filename": "transparent-forge-8.0.1+1.20.1.jar",
+      "sha256": "5395fbe149a8e2f56e51fbfde69a2121cc3a2f76b5159b796069fe89d5a88a25"
+    },
+    {
+      "filename": "trashslot-forge-1.20.1-15.1.5.jar",
+      "sha256": "24836ac5f005e0c9fa5acd05fa362bb37c2ce3f4f646f8075b11b00ed1616fab"
+    },
+    {
+      "filename": "Twigs-1.20.1-3.1.0.jar",
+      "sha256": "5adc1265827dcc0534940523a57366e9d58ba72800021b667469e02d48cf6640"
+    },
+    {
+      "filename": "TwilightCaveFix-1.0.0.jar",
+      "sha256": "0e2d745bb1a6fdede11db1622ba36f4a101ab7d98d068e777d7a75e063141fb0"
+    },
+    {
+      "filename": "twilightdelight-2.2.8.jar",
+      "sha256": "9d8f2d2e4d3f7749d3c2bb1c8564bd2a8c0638f9ade27b660c3b91dcc4a95557"
+    },
+    {
+      "filename": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+    },
+    {
+      "filename": "txnilib-forge-1.0.24-1.20.1.jar",
+      "sha256": "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e"
+    },
+    {
+      "filename": "umbral_skies-1.3.jar",
+      "sha256": "fe8e074cf37b3e192f5bc62aada17f89d92caaa1d3946c695ffc26f2d3b67e1c"
+    },
+    {
+      "filename": "underlay-1.0.5-forge-mc1.20.1.jar",
+      "sha256": "0edd19354ac6b366dbd11cfc7c053cc0c84ee5d4487aba37d90e5098ad0c4a11"
+    },
+    {
+      "filename": "v_slab_compat-1.20-2.5.jar",
+      "sha256": "e1f550bc8b23198c4853552c2302ee7153479ac9887d284f4342626727afc837"
+    },
+    {
+      "filename": "VanillaBackport-forge-1.20.1-1.2.2.jar",
+      "sha256": "d009a371a86a2d0cd48a64739035213ab24e35ad67e0fa0b7b46550b930bffb5"
+    },
+    {
+      "filename": "vanillin-forge-1.20.1-1.1.3.jar",
+      "sha256": "e2c5c712c6e41d71e2184b40914504914abb56826a4e8371bb1b929ee9482164"
+    },
+    {
+      "filename": "vb-compat-2.3-1.20.1.jar",
+      "sha256": "84c57a825c114ae172f387c9a7d74488fe92cb7f6e095f7f68bed3ab9270341d"
+    },
+    {
+      "filename": "veinmining-forge-1.5.0+1.20.1.jar",
+      "sha256": "0863db13b3e13ec5fd077df1b64c21ab7637048880713c859246a6e1d7144460"
+    },
+    {
+      "filename": "villagernames-1.20.1-8.9.jar",
+      "sha256": "28a95dd6a81cf6d94afb77a6561b9a6ebb0bb85336961d7c5e2d90e7c0abca73"
+    },
+    {
+      "filename": "villagesandpillages-forge-2.0.0+mc1.20.1.jar",
+      "sha256": "76891f3a71032e255fd619ee3b42fa3efc3334a66bf7268fc540a10bf62e5b63"
+    },
+    {
+      "filename": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+      "sha256": "915f226fa14ce274879487dd14f38af5c57e1a9ada85099501134c4c8a03897a"
+    },
+    {
+      "filename": "voicechat-forge-1.20.1-2.6.24.jar",
+      "sha256": "27836959ce2d5b6879cb9dc2b9a698fa7434c8641e46290e98fd8641b732dc4a"
+    },
+    {
+      "filename": "voidtotem-forge-1.20-3.0.1.jar",
+      "sha256": "6578e2f4322c7bf0ede69f118d6f601481e1e319ef790b097be8e724b9391947"
+    },
+    {
+      "filename": "waystones-forge-1.20.1-14.1.21.jar",
+      "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80"
+    },
+    {
+      "filename": "whatareyouvotingfor2023-1.20.1-1.2.5.jar",
+      "sha256": "4ebba7fb7dfd486119b16bdd9ad2fe511235a0e2d8bfa81ce3d8994d971f011c"
+    },
+    {
+      "filename": "wither_spawn_fix-1.0.0.jar",
+      "sha256": "53458a6cc0e42ce95cdc7c37550bd7ec061d1b91a2d2a02ea92c33096eb181e0"
+    },
+    {
+      "filename": "world-host-0.5.2+1.20.1-forge.jar",
+      "sha256": "c8d64ebf2656e351ff1d76d90e4559d4195696d04db406fa8fb7776c51ddb4a2"
+    },
+    {
+      "filename": "worldplaytime-1.2.3-1.20.x-FORGE.jar",
+      "sha256": "1b05cc85731f3a84afda989f8af791e112b10d9e047d7be4c2377583ecf225e5"
+    },
+    {
+      "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"
+    },
+    {
+      "filename": "XaeroPlus-2.37.2+forge-1.20.1-WM1.47.0-MM26.6.0.jar",
+      "sha256": "ad160bc00afd1e6b96cfb12aa4145701aac261d429d01f73ea36ac3c08ef76d1"
+    },
+    {
+      "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
+    },
+    {
+      "filename": "xenon-0.3.31+mc1.20.1.jar",
+      "sha256": "1ad6300ae3b586b031846c204a126c21d94c6b07fbb19dfea9b50db2c6bf6b41"
+    },
+    {
+      "filename": "xptome-1.20.1-2.2.1.jar",
+      "sha256": "5928265b95ddf073834560c6cc3a0ca997c8d2eec134a1d7fd4f1451e92a79d9"
+    },
+    {
+      "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
+    },
+    {
+      "filename": "youre-in-grave-danger-forge-1.20.1-2.0.23.jar",
+      "sha256": "b49e5055fbab62d42e4bf89e2747746007f0b5748499f1552fe8ecac93361cbc"
+    },
+    {
+      "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
+    },
+    {
+      "filename": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16"
+    },
+    {
+      "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5"
+    },
+    {
+      "filename": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+      "sha256": "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83"
+    },
+    {
+      "filename": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d"
+    },
+    {
+      "filename": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc"
+    },
+    {
+      "filename": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+      "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51"
+    },
+    {
+      "filename": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+      "sha256": "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae"
+    },
+    {
+      "filename": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+      "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4"
+    },
+    {
+      "filename": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "sha256": "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71"
+    },
+    {
+      "filename": "YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+      "sha256": "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42"
+    },
+    {
+      "filename": "YungsMenuTweaks-1.20.1-Forge-1.0.2.jar",
+      "sha256": "aea6b2a1580029f376ee06025be6fe280cd1bcfa8b91199319d94e19528753f0"
+    },
+    {
+      "filename": "Zeta-1.0-31.jar",
+      "sha256": "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e"
+    }
+  ],
+  "options": {
+    "renderDistance": "8",
+    "simulationDistance": "5",
+    "maxFps": "60",
+    "graphicsMode": "0",
+    "particles": "1",
+    "biomeBlendRadius": "0",
+    "mipmapLevels": "2",
+    "entityDistanceScaling": "0.65",
+    "entityShadows": "false"
+  }
+}

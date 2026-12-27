@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+[[mods]]
+modId="adventureplus_arachnid_fix"
+version="0.2.0"
+displayName="Adventure+ Arachnid Fix (Experimental)"
+description="Independent runtime compatibility and balance patch for ARACHNID 2.5.1."
+[[dependencies.adventureplus_arachnid_fix]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.adventureplus_arachnid_fix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.adventureplus_arachnid_fix]]
+modId="arachnid"
+mandatory=true
+versionRange="[2.5.1]"
+ordering="AFTER"
+side="BOTH"

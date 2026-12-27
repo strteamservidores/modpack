@@ -1,0 +1,17 @@
+
+[display]
+	#How detailed the spiders and the titanoboa look: LOW, MEDIUM, HIGH or CINEMATIC
+	#Allowed Values: LOW, MEDIUM, HIGH, CINEMATIC
+	graphicsQuality = "LOW"
+	#Spiders crawl across the menu screens now and then
+	menuSpiders = false
+	#Show a short message above the hotbar when a spider event begins
+	eventMessages = true
+	#The game sets this to true once it has shown its hint about a low frame rate. Set it to false to see the hint again
+	lagHintShown = false
+
+[gameplay]
+	#The titanoboa can appear in spider events
+	titanoboaSpawning = true
+	#The Kukulcania can rip off a player's arms and legs
+	limbRipping = true
