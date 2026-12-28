@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0-rc.1",
+  "version": "2.3.0-rc.2",
   "prerelease": true,
   "base": [
     {
@@ -2143,7 +2143,8 @@
     "waiver": "Breno authorized official website download without API hash comparison.",
     "page": "https://www.curseforge.com/minecraft/mc-mods/arachnid/files/10531087",
     "license": "All Rights Reserved",
-    "bundled": false
+    "bundled": false,
+    "url": "https://mediafilez.forgecdn.net/files/10531/87/arachnid-2.5.1.jar"
   },
   "target": [
     {
@@ -3705,5 +3706,6 @@
     "mipmapLevels": "2",
     "entityDistanceScaling": "0.65",
     "entityShadows": "false"
-  }
+  },
+  "gameContentVersion": "2.3.0-rc.1"
 }

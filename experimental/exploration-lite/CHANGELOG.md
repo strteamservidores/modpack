@@ -1,3 +1,11 @@
+# 2.3.0-rc.2 — Instalador automático
+
+- Encontra automaticamente a instância compatível do Prism, inclusive em pastas ocultas.
+- Usa menu por número quando necessário e aceita endereço de pasta digitado/colado.
+- Baixa ARACHNID diretamente da CDN oficial e mantém a conferência dos arquivos.
+- Reconhece a Lite já instalada e preserva mundos e opções ao executar novamente.
+- Mantém exatamente os mesmos 387 JARs e a compatibilidade multiplayer da rc.1.
+
 # 2.3.0-rc.1 — Exploração Lite
 
 - ARACHNID 2.5.1 com Adventure+ Arachnid Fix 0.2.0, adaptado às classes e à visão da versão nova.

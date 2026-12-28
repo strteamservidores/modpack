@@ -16,7 +16,6 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'strteamservidores/modpack'
-TAG = 'v2.3.0-rc.1'
 API = 'https://api.github.com/repos/' + REPO
 
 def sha(path):
@@ -27,16 +26,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--publish', action='store_true')
     args = parser.parse_args()
+    version = json.loads((ROOT / 'experimental/exploration-lite/manifest.json').read_text(encoding='utf-8'))['version']
+    tag = 'v' + version
     branch = subprocess.check_output(['git', 'branch', '--show-current'], cwd=ROOT, text=True).strip()
     assert branch == 'feature/adventureplus-2.3.0-expansion', branch
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
-    package = ROOT / 'dist/exploration-lite-release/AdventurePlus.zip'
+    release_dir = ROOT / 'dist/exploration-lite-release' / version
+    package = release_dir / 'AdventurePlus.zip'
     checksum = package.with_suffix('.zip.sha256')
     digest = sha(package)
     assert checksum.read_text().split()[0] == digest
     with zipfile.ZipFile(package) as archive:
         manifest = json.loads(archive.read('manifest.json'))
-        assert manifest['prerelease'] is True and 'v' + manifest['version'] == TAG
+        assert manifest['prerelease'] is True and 'v' + manifest['version'] == tag
         assert [n for n in archive.namelist() if n.endswith('.jar')] == [manifest['fix']['filename']]
         assert hashlib.sha256(archive.read(manifest['fix']['filename'])).hexdigest() == manifest['fix']['sha256']
     env = dict(os.environ, GIT_TERMINAL_PROMPT='0', GCM_INTERACTIVE='never')
@@ -60,14 +62,14 @@ def main():
             return json.load(response)
 
     try:
-        request(API + '/releases/tags/' + TAG)
+        request(API + '/releases/tags/' + tag)
     except urllib.error.HTTPError as error:
         if error.code != 404:
             raise
     else:
         raise RuntimeError('Tag/release already exists; refusing reuse or overwrite.')
     try:
-        request(API + '/git/ref/tags/' + TAG)
+        request(API + '/git/ref/tags/' + tag)
     except urllib.error.HTTPError as error:
         if error.code != 404:
             raise
@@ -77,14 +79,14 @@ def main():
     assert remote_branch['object']['sha'] == commit, 'Push the feature branch before publishing.'
     main_before = request(API + '/git/ref/heads/main')['object']['sha']
     stable_before = request(API + '/releases/latest')['tag_name']
-    print(json.dumps({'tag': TAG, 'commit': commit, 'sha256': digest, 'bytes': package.stat().st_size,
+    print(json.dumps({'tag': tag, 'commit': commit, 'sha256': digest, 'bytes': package.stat().st_size,
                       'prerelease': True, 'latestBefore': stable_before, 'thirdPartyJarsBundled': False}))
     if not args.publish:
         print('DRY RUN: no release or tag created.')
         return
     notes = (ROOT / 'experimental/exploration-lite/RELEASE-NOTES.md').read_text(encoding='utf-8')
     release = request(API + '/releases', 'POST', {
-        'tag_name': TAG, 'target_commitish': commit, 'name': 'Adventure+ 2.3.0-rc.1 — Exploração Lite',
+        'tag_name': tag, 'target_commitish': commit, 'name': 'Adventure+ ' + version + ' — Exploração Lite',
         'body': notes, 'draft': True, 'prerelease': True, 'make_latest': 'false'})
     upload = release['upload_url'].split('{', 1)[0]
     assets = []
@@ -105,10 +107,10 @@ def main():
     with urllib.request.urlopen(url, timeout=45) as response:
         actual = hashlib.sha256(response.read()).hexdigest()
     assert actual == digest, 'Published download hash differs.'
-    receipt = {'url': published['html_url'], 'tag': TAG, 'commit': commit, 'sha256': digest,
+    receipt = {'url': published['html_url'], 'tag': tag, 'commit': commit, 'sha256': digest,
                'assets': assets, 'publicDownloadVerified': True, 'latestUnchanged': stable_before,
                'mainUnchanged': main_before}
-    (ROOT / 'dist/exploration-lite-release/publication-receipt.json').write_text(json.dumps(receipt, indent=2), encoding='utf-8')
+    (release_dir / 'publication-receipt.json').write_text(json.dumps(receipt, indent=2), encoding='utf-8')
     print(json.dumps(receipt, indent=2))
 
 if __name__ == '__main__':

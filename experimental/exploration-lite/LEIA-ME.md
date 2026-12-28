@@ -1,61 +1,50 @@
-# Adventure+ Exploração Lite 2.3.0-rc.1
+# Adventure+ Exploração Lite 2.3.0-rc.2
 
-**Pré-release para Breno e amigos testarem. Não substitui a versão estável 2.2.1.**
+Esta versão simplifica a instalação. **Os mods são exatamente os mesmos da rc.1**:
+quem já joga na rc.1 pode continuar junto e não precisa reinstalar o Minecraft.
 
-Inclui a seleção Lite (13 efeitos/menus retirados), Sophisticated Backpacks + Core,
-TrashSlot, ARACHNID 2.5.1 e Adventure+ Arachnid Fix 0.2.0. Mantém Aether, Twilight
-Forest, Create, magias e os conteúdos existentes. Os três jogadores precisam da
-mesma seleção para jogar juntos.
+## Instalar no Prism
 
-## Preparar no Prism
+1. Feche o Minecraft.
+2. Baixe AdventurePlus.zip. Clique com o botão direito nele e escolha **Extrair tudo**.
+3. Abra a pasta extraída e dê dois cliques em **Preparar-Lite.bat**.
+4. Aguarde a mensagem **PRONTO**. Depois reabra o Prism e inicie a instância indicada.
+   Numa instalação nova, ela se chama **AdventurePlus-Exploracao-Lite-2.3.0-rc.2**.
 
-1. Feche o Minecraft. Baixe **arachnid-2.5.1.jar** pelo botão Download do
-   [arquivo oficial 10531087](https://www.curseforge.com/minecraft/mc-mods/arachnid/files/10531087).
-   Deixe o arquivo na pasta Downloads.
-2. Extraia AdventurePlus.zip numa pasta e execute **Preparar-Lite.bat**.
-3. Selecione a pasta da instância Import2 original (a pasta que contém
-   `instance.cfg` e `mmc-pack.json`; no Prism, use o botão Pasta para localizá-la).
-4. Aguarde. O instalador confere a base testada e cria **outra instância**, chamada
-   `AdventurePlus-Exploracao-Lite-2.3.0-rc.1`, ao lado da original. Atualize/reabra o
-   Prism e inicie a nova. Os mundos são copiados, e o original permanece intacto.
+**Não importe este ZIP diretamente no Prism.** Ele é um atualizador de uma instância
+Adventure+ Import já instalada; não instala o pack inteiro do zero.
 
-Breno: a instância **AdventurePlus-Exploracao-Lite-TESTE** já recebeu os mesmos
-JARs e ajustes neste computador. Não é necessário aplicar o instalador nela.
+O instalador encontra a instância automaticamente no Prism, inclusive em AppData
+e pastas ocultas. Não é necessário ativar arquivos ocultos ou navegar por uma janela
+de pastas. Ele baixa ARACHNID e as dependências automaticamente dos servidores oficiais.
 
-Se a base não for a mesma testada, a preparação para antes de alterar o original.
-Não force a continuação nem misture JARs de versões diferentes. Se a pasta de destino
-já existir, ela é preservada e o instalador pede outro destino; não apaga nada.
+Se houver mais de uma opção compatível, basta digitar o **número** mostrado.
+Se não localizar uma instalação portátil/personalizada, você pode **colar o endereço**
+da pasta no terminal. O endereço da pasta minecraft ou .minecraft também é aceito.
 
-Os JARs Sophisticated/TrashSlot são baixados do Modrinth com versões fixadas.
-O ARACHNID é baixado manualmente do CurseForge. **Nenhum desses JARs de terceiros
-está neste ZIP.** O único JAR incluído é nosso fix independente, MIT, com fonte no repositório.
-O SHA-256 do ARACHNID é calculado localmente a partir do download oficial usado no
-teste; a conferência pela API foi dispensada pelo Breno. Isso está registrado no manifesto.
+Se encontrar uma Lite já pronta, ele informa qual instância usar e encerra sem
+alterar os mundos, sem recriar a cópia e sem redefinir suas opções gráficas.
 
-## Ajustes e testes de vocês
+## O que é preservado
 
-Renderização 8 chunks, simulação 5, limite 60 FPS, gráficos rápidos, partículas
-reduzidas, sombras de entidades desligadas, menor mistura de biomas e mipmaps 2.
-ARACHNID em qualidade LOW. Não aumenta a RAM alocada; o host tem 16 GB no total.
-Mantenha shaders desativados e feche aplicativos pesados antes de abrir o jogo.
+A atualização cria outra instância e copia os mundos; a original permanece intacta.
+Uma pasta de destino incompleta ou diferente nunca é sobrescrita automaticamente.
+Se der erro, envie uma foto da mensagem ao Breno.
 
-Primeiro testem a cópia do mundo: abrir mochila, colocar e retirar itens, salvar,
-reconectar, correr juntos e conversar por voz. Não descartem itens valiosos no
-TrashSlot até verificarem o comportamento. Eventos do ARACHNID e os saltos/ataques
-precisam de teste real de gameplay com vocês; os testes automáticos não cobrem tudo.
+Continuam os mesmos 387 JARs da rc.1: Aether/Twilight e demais conteúdos preservados,
+Sophisticated Backpacks + Core, TrashSlot e ARACHNID 2.5.1 + nosso fix 0.2.0.
+Não há alteração de configuração de rede nem do jogo para quem já instalou a rc.1.
 
-Esta versão não comprova correção do limbo pelo Hamachi nem aprovação no limite
-de regressão de 10%. Anotem travadas, horário e situação para comparação dos logs.
-As configurações de rede foram preservadas. Nenhuma mensagem é enviada aos amigos
-pelo instalador.
+ARACHNID vem diretamente da CDN do CurseForge; os três mods adicionais vêm do
+Modrinth. Os arquivos são conferidos contra os hashes fixados da seleção testada.
+Não é necessário obter CF_API_KEY. Nenhum JAR de terceiros está neste ZIP; o único
+JAR incluído é nosso fix MIT, com fonte no repositório.
 
-## Rollback
+## Rollback e testes
 
-Feche o jogo e volte à **instância original**, que o instalador não altera.
-Os JARs retirados da cópia ficam em `antes-do-lite`, com as opções gráficas anteriores.
-Para reverter um mundo que já recebeu mochilas/itens novos, use a cópia anterior
-ao Lite. Não abra esse mundo numa instalação sem os mods que guardam seus itens.
-Mantenha a instância original e seus mundos até concluir os testes.
+Para voltar, feche o jogo e abra a instância original. Não mova um mundo que recebeu
+mochilas/itens novos para uma instalação que não tenha os respectivos mods.
 
-O bootstrap estável e seu `current.json` não são usados nem alterados por este
-instalador separado. Não use o bootstrap `latest` para instalar esta pré-release.
+Esta continua sendo uma pré-release. Rede Hamachi, voz e gameplay com os três amigos
+dependem dos testes de vocês. O instalador novo não modifica o desempenho do jogo;
+consulte VALIDACAO.md para evidências e pendências do conjunto da rc.1.

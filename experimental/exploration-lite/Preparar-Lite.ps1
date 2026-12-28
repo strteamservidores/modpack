@@ -4,32 +4,40 @@ param(
     [string]$Destination,
     [string]$ArachnidJar,
     [string]$DownloadCache,
+    [string[]]$PrismDataRoot,
     [switch]$NonInteractive
 )
 $ErrorActionPreference = 'Stop'
-$manifest = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Raw | ConvertFrom-Json
-function HashOf([string]$Path) { (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant() }
-function CheckHash([string]$Path, [string]$Expected) {
-    if (-not (Test-Path -LiteralPath $Path -PathType Leaf) -or (HashOf $Path) -ne $Expected) { throw "Arquivo diferente do testado: $Path" }
-}
+$manifest = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+. (Join-Path $PSScriptRoot 'Installer-Helpers.ps1')
 if (-not $SourceInstance) {
-    if ($NonInteractive) { throw 'Informe SourceInstance.' }
-    Add-Type -AssemblyName System.Windows.Forms
-    $picker = New-Object System.Windows.Forms.FolderBrowserDialog
-    $picker.Description = 'Selecione a pasta da instancia Adventure+ Import2. Uma NOVA copia sera criada.'
-    $picker.SelectedPath = Join-Path $env:APPDATA 'PrismLauncher\instances'
-    if ($picker.ShowDialog() -ne 'OK') { throw 'Selecao cancelada; nada alterado.' }
-    $SourceInstance = $picker.SelectedPath
+    $roots = @(Get-PrismInstanceRoots -DataRoots $PrismDataRoot)
+    $candidates = @(Find-LiteInstances -Roots $roots -Manifest $manifest)
+    $SourceInstance = Select-LiteInstance -Candidates $candidates -NonInteractive:$NonInteractive
 }
-$sourceRoot = (Resolve-Path -LiteralPath $SourceInstance).Path.TrimEnd('\')
+$sourceRoot = (Resolve-Path -LiteralPath $SourceInstance.Trim().Trim('"')).Path.TrimEnd('\')
+if ((Test-Path -LiteralPath (Join-Path $sourceRoot 'mods')) -and (Test-Path -LiteralPath (Join-Path (Split-Path $sourceRoot -Parent) 'mmc-pack.json'))) { $sourceRoot = Split-Path $sourceRoot -Parent }
 if (-not (Test-Path -LiteralPath (Join-Path $sourceRoot 'mmc-pack.json'))) { throw 'Escolha a pasta da instancia, que contem mmc-pack.json e instance.cfg.' }
-$sourceGame = Join-Path $sourceRoot 'minecraft'
-if (-not (Test-Path -LiteralPath $sourceGame)) { $sourceGame = Join-Path $sourceRoot '.minecraft' }
-if (-not (Test-Path -LiteralPath (Join-Path $sourceGame 'mods'))) { throw 'Pasta mods nao encontrada.' }
-if (-not $Destination) { $Destination = Join-Path (Split-Path $sourceRoot -Parent) 'AdventurePlus-Exploracao-Lite-2.3.0-rc.1' }
+$sourceGame = Get-LiteGameDirectory $sourceRoot
+if (-not $sourceGame) { throw 'Pasta mods nao encontrada.' }
+if (Confirm-LiteTarget $sourceGame $manifest) {
+    Write-Host 'PRONTO: esta instancia ja tem todos os mods e correcoes desta selecao.' -ForegroundColor Green
+    Write-Host ('Pode jogar na instancia: '+$sourceRoot)
+    Write-Host 'Nenhum mundo, configuracao ou arquivo foi alterado. Nao precisa reinstalar.'
+    return
+}
+if (-not $Destination) { $Destination = Join-Path (Split-Path $sourceRoot -Parent) ('AdventurePlus-Exploracao-Lite-'+$manifest.version) }
 $targetRoot = [IO.Path]::GetFullPath($Destination).TrimEnd('\')
 if ($targetRoot.Equals($sourceRoot,[StringComparison]::OrdinalIgnoreCase) -or $targetRoot.StartsWith($sourceRoot+'\',[StringComparison]::OrdinalIgnoreCase) -or $sourceRoot.StartsWith($targetRoot+'\',[StringComparison]::OrdinalIgnoreCase)) { throw 'A copia precisa ficar fora da pasta original.' }
-if (Test-Path -LiteralPath $targetRoot) { throw 'Destino ja existe. Nao sera sobrescrito; escolha outro nome para preservar mundos e rollback.' }
+if (Test-Path -LiteralPath $targetRoot) {
+    $existingGame = Get-LiteGameDirectory $targetRoot
+    if ($existingGame -and (Confirm-LiteTarget $existingGame $manifest)) {
+        Write-Host ('PRONTO: a copia ja esta instalada em '+$targetRoot) -ForegroundColor Green
+        Write-Host 'Seus mundos e configuracoes foram preservados. Nao precisa reinstalar.'
+        return
+    }
+    throw 'O destino ja existe e nao corresponde a uma instalacao concluida. Nada foi sobrescrito; envie esta mensagem ao Breno.'
+}
 # Abort if a world in the source is currently open. Opening the lock never truncates it.
 foreach ($lock in Get-ChildItem -LiteralPath $sourceGame -Filter session.lock -Recurse -File -ErrorAction SilentlyContinue) {
     try { $handle = [IO.File]::Open($lock.FullName,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::None); $handle.Dispose() }
@@ -45,24 +53,20 @@ foreach ($entry in $manifest.base) {
     CheckHash $path $entry.sha256
 }
 foreach ($file in $sourceFiles) { if (-not $known.ContainsKey($file.Name)) { throw "Mod adicional nao homologado nesta base: $($file.Name). Use uma copia da Import2 original." } }
-if (-not $ArachnidJar) { $ArachnidJar = Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Downloads\arachnid-2.5.1.jar' }
-if (-not (Test-Path -LiteralPath $ArachnidJar -PathType Leaf)) {
-    if ($NonInteractive) { throw 'Baixe arachnid-2.5.1.jar pelo site oficial e informe ArachnidJar.' }
-    Start-Process $manifest.arachnid.page
-    Write-Host 'Baixe o ARACHNID pelo botao Download do site oficial, na pasta Downloads.'
-    [void](Read-Host 'Depois que terminar, pressione Enter')
-}
-CheckHash $ArachnidJar $manifest.arachnid.sha256
 if (-not $DownloadCache) { $DownloadCache = Join-Path $env:TEMP ('AdventurePlus-Lite-'+[guid]::NewGuid().ToString('N')) }
 New-Item -ItemType Directory -Path $DownloadCache -Force | Out-Null
+if ($ArachnidJar) { CheckHash $ArachnidJar $manifest.arachnid.sha256 }
+else {
+    $previousDownload = Join-Path ([Environment]::GetFolderPath('UserProfile')) ('Downloads\'+$manifest.arachnid.filename)
+    if ((Test-Path -LiteralPath $previousDownload -PathType Leaf) -and (HashOf $previousDownload) -eq $manifest.arachnid.sha256) { $ArachnidJar = $previousDownload }
+    else {
+        $ArachnidJar = Join-Path $DownloadCache $manifest.arachnid.filename
+        Save-LiteDownload -Url $manifest.arachnid.url -Path $ArachnidJar -Sha256 $manifest.arachnid.sha256
+    }
+}
 foreach ($entry in $manifest.downloads) {
     $path = Join-Path $DownloadCache $entry.filename
-    if (-not (Test-Path -LiteralPath $path)) {
-        if ($entry.url -notlike 'https://cdn.modrinth.com/*') { throw 'URL inesperada no manifesto.' }
-        Invoke-WebRequest -UseBasicParsing -Uri $entry.url -OutFile $path
-    }
-    CheckHash $path $entry.sha256
-    if ($entry.sha512 -and (Get-FileHash -LiteralPath $path -Algorithm SHA512).Hash.ToLowerInvariant() -ne $entry.sha512) { throw "SHA512 diferente: $($entry.filename)" }
+    Save-LiteDownload -Url $entry.url -Path $path -Sha256 $entry.sha256 -Sha512 $entry.sha512
 }
 $fix = Join-Path $PSScriptRoot $manifest.fix.filename
 CheckHash $fix $manifest.fix.sha256
@@ -73,8 +77,8 @@ $targetGame = Join-Path $targetRoot 'minecraft'
 & robocopy.exe $sourceGame $targetGame /E /XJ /R:1 /W:1 /NFL /NDL /NJH /NJS /NP /XD logs screenshots crash-reports .cache /XF session.lock | Out-Null
 if ($LASTEXITCODE -ge 8) { throw "Falha ao copiar a instancia: robocopy $LASTEXITCODE. Origem preservada; destino incompleto nao deve ser usado." }
 Copy-Item -LiteralPath (Join-Path $sourceRoot 'mmc-pack.json') -Destination $targetRoot
-$cfg = Get-Content -LiteralPath (Join-Path $sourceRoot 'instance.cfg') -Raw
-$cfg = [regex]::Replace($cfg,'(?m)^name=.*$','name=AdventurePlus-Exploracao-Lite-2.3.0-rc.1')
+$cfg = Get-Content -LiteralPath (Join-Path $sourceRoot 'instance.cfg') -Raw -Encoding UTF8
+$cfg = [regex]::Replace($cfg,'(?m)^name=.*$',('name=AdventurePlus-Exploracao-Lite-'+$manifest.version))
 $cfg = [regex]::Replace($cfg,'(?m)^uuid=.*$','uuid='+[guid]::NewGuid().ToString('N'))
 $cfg = [regex]::Replace($cfg,'(?m)^ManagedPack=.*$','ManagedPack=false')
 [IO.File]::WriteAllText((Join-Path $targetRoot 'instance.cfg'),$cfg,(New-Object Text.UTF8Encoding($false)))
@@ -95,7 +99,7 @@ Copy-Item -LiteralPath $fix -Destination $targetMods
 $options = Join-Path $targetGame 'options.txt'
 if (Test-Path -LiteralPath $options) {
     Copy-Item -LiteralPath $options -Destination (Join-Path $backup 'options.txt')
-    $text = Get-Content -LiteralPath $options -Raw
+    $text = Get-Content -LiteralPath $options -Raw -Encoding UTF8
     foreach ($property in $manifest.options.PSObject.Properties) {
         $pattern = '(?m)^'+[regex]::Escape($property.Name)+':.*$'
         if ($text -match $pattern) { $text = [regex]::Replace($text,$pattern,$property.Name+':'+$property.Value) }
@@ -106,7 +110,7 @@ if (Test-Path -LiteralPath $options) {
 $xenon = Join-Path $targetGame 'config\xenon-options.json'
 if (Test-Path -LiteralPath $xenon) {
     Copy-Item -LiteralPath $xenon -Destination (Join-Path $backup 'xenon-options.json')
-    $settings = Get-Content -LiteralPath $xenon -Raw | ConvertFrom-Json
+    $settings = Get-Content -LiteralPath $xenon -Raw -Encoding UTF8 | ConvertFrom-Json
     $settings.quality.weather_quality='FAST'; $settings.quality.leaves_quality='FAST'
     [IO.File]::WriteAllText($xenon,($settings | ConvertTo-Json -Depth 10),(New-Object Text.UTF8Encoding($false)))
 }

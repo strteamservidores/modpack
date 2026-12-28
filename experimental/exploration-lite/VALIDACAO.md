@@ -1,4 +1,25 @@
-# Validação local da 2.3.0-rc.1
+# Validação do instalador 2.3.0-rc.2
+
+- Detecção sem interface de pastas testada com pasta oculta, minecraft/.minecraft,
+  caminhos com espaços, pasta personalizada em InstanceDir e instância não relacionada.
+- Uma instância compatível é escolhida sem entrada do usuário. Havendo várias,
+  seleção por número e endereço colado foram testados; execução não interativa
+  ambígua é recusada.
+- Download automático real de 386.873.760 bytes da CDN oficial do CurseForge pelo
+  Windows PowerShell concluído, com SHA-256 igual ao ARACHNID utilizado na rc.1.
+- ZIP extraído testado de ponta a ponta com detecção automática, downloads do
+  Modrinth e preparação de cópia com todos os 387 hashes conferidos.
+- Reexecução escolheu a Lite já pronta e não modificou os hashes de mundos,
+  configurações ou opções. Distância personalizada de renderização 6 foi preservada.
+- Todos os mods, mundos e configurações originais permaneceram idênticos por hash.
+- BAT final extraído do ZIP executado pelo CMD com sucesso. Conferência SHA-256 e
+  SHA-512 usa as bibliotecas .NET do Windows, sem depender do comando Get-FileHash;
+  interoperabilidade com os hashes oficiais do Modrinth verificada também pelo CMD.
+- Os 387 JARs da seleção final são exatamente iguais aos da rc.1. Não houve
+  alteração de gameplay, rede ou motor estável. Não foi necessário repetir o
+  teste do jogo para uma alteração exclusivamente no instalador.
+
+## Histórico: validação local do conteúdo da 2.3.0-rc.1
 
 Pré-release autorizada por Breno para teste com os amigos em 27/12/2026.
 Não constitui homologação estável nem medição comparativa completa de desempenho.
